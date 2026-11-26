@@ -1,0 +1,9 @@
+{
+ "file": "water.glb",
+ "triangles": 4960,
+ "flat_ponds": 1,
+ "draped_pools": 13,
+ "streams": 1,
+ "sources": "OpenStreetMap water polygons and waterways (ODbL); 2025 land-cover map water classes (KOGL type 1)",
+ "note": "water levels are estimated from the terrain model, not surveyed; the pond is flat, cascade pools and the stream follow the terrain"
+}

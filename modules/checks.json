@@ -1,0 +1,520 @@
+{
+ "E1": {
+  "roundtrip_max_error_m": 1.5258789289873675e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 47
+  },
+  "materials_renamed": 22,
+  "model_base_minus_origin_m": -7.157,
+  "external_uris": []
+ },
+ "E14": {
+  "roundtrip_max_error_m": 4.577636616431846e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 4
+  },
+  "materials_renamed": 3,
+  "model_base_minus_origin_m": -1.15,
+  "external_uris": []
+ },
+ "E15": {
+  "roundtrip_max_error_m": 3.0517577442878974e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 12
+  },
+  "materials_renamed": 5,
+  "model_base_minus_origin_m": -0.05,
+  "external_uris": []
+ },
+ "E16": {
+  "roundtrip_max_error_m": 6.103515630684342e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 34
+  },
+  "materials_renamed": 14,
+  "model_base_minus_origin_m": -1.606,
+  "external_uris": []
+ },
+ "E2": {
+  "roundtrip_max_error_m": 1.5258789005656581e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 28
+  },
+  "materials_renamed": 12,
+  "model_base_minus_origin_m": -5.127,
+  "external_uris": []
+ },
+ "E3": {
+  "roundtrip_max_error_m": 1.7929077138489902e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 26
+  },
+  "materials_renamed": 13,
+  "model_base_minus_origin_m": -2.541,
+  "external_uris": []
+ },
+ "E4": {
+  "roundtrip_max_error_m": 1.2207031261368684e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 35
+  },
+  "materials_renamed": 20,
+  "model_base_minus_origin_m": -3.811,
+  "external_uris": []
+ },
+ "E5": {
+  "roundtrip_max_error_m": 1.1596679740932814e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 34
+  },
+  "materials_renamed": 20,
+  "model_base_minus_origin_m": -1.785,
+  "external_uris": []
+ },
+ "E6": {
+  "roundtrip_max_error_m": 1.0681152389224735e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 28
+  },
+  "materials_renamed": 19,
+  "model_base_minus_origin_m": -0.674,
+  "external_uris": []
+ },
+ "E7": {
+  "roundtrip_max_error_m": 5.187988278976263e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 40
+  },
+  "materials_renamed": 25,
+  "model_base_minus_origin_m": -6.73,
+  "external_uris": []
+ },
+ "E8": {
+  "roundtrip_max_error_m": 7.820129397373421e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 33
+  },
+  "materials_renamed": 22,
+  "model_base_minus_origin_m": -1.988,
+  "external_uris": []
+ },
+ "GUEST": {
+  "roundtrip_max_error_m": 3.433227533378158e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 19
+  },
+  "materials_renamed": 13,
+  "model_base_minus_origin_m": -1.857,
+  "external_uris": []
+ },
+ "H101": {
+  "roundtrip_max_error_m": 4.5776369006489404e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 25
+  },
+  "materials_renamed": 14,
+  "model_base_minus_origin_m": -1.605,
+  "external_uris": []
+ },
+ "H201": {
+  "roundtrip_max_error_m": 1.4648437485220711e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 30
+  },
+  "materials_renamed": 19,
+  "model_base_minus_origin_m": -1.666,
+  "external_uris": []
+ },
+ "H202": {
+  "roundtrip_max_error_m": 1.6479492188636868e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 29
+  },
+  "materials_renamed": 17,
+  "model_base_minus_origin_m": -1.512,
+  "external_uris": []
+ },
+ "H203": {
+  "roundtrip_max_error_m": 1.3732910133512632e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 31
+  },
+  "materials_renamed": 20,
+  "model_base_minus_origin_m": -1.909,
+  "external_uris": []
+ },
+ "H204": {
+  "roundtrip_max_error_m": 5.340576194612368e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 28
+  },
+  "materials_renamed": 17,
+  "model_base_minus_origin_m": -1.816,
+  "external_uris": []
+ },
+ "H205": {
+  "roundtrip_max_error_m": 1.8615722723325234e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 35
+  },
+  "materials_renamed": 21,
+  "model_base_minus_origin_m": -1.845,
+  "external_uris": []
+ },
+ "H206": {
+  "roundtrip_max_error_m": 1.8310546892053026e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 36
+  },
+  "materials_renamed": 22,
+  "model_base_minus_origin_m": -2.143,
+  "external_uris": []
+ },
+ "H207": {
+  "roundtrip_max_error_m": 8.544921854536369e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 35
+  },
+  "materials_renamed": 21,
+  "model_base_minus_origin_m": -1.965,
+  "external_uris": []
+ },
+ "H301": {
+  "roundtrip_max_error_m": 1.3122558613076762e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 37
+  },
+  "materials_renamed": 27,
+  "model_base_minus_origin_m": -1.779,
+  "external_uris": []
+ },
+ "H302": {
+  "roundtrip_max_error_m": 7.629394644936838e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 39
+  },
+  "materials_renamed": 25,
+  "model_base_minus_origin_m": -1.783,
+  "external_uris": []
+ },
+ "H401": {
+  "roundtrip_max_error_m": 1.8615722723325234e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 33
+  },
+  "materials_renamed": 23,
+  "model_base_minus_origin_m": -1.668,
+  "external_uris": []
+ },
+ "H402": {
+  "roundtrip_max_error_m": 6.103515630684342e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 38
+  },
+  "materials_renamed": 24,
+  "model_base_minus_origin_m": -2.045,
+  "external_uris": []
+ },
+ "H403": {
+  "roundtrip_max_error_m": 8.392333938900265e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 30
+  },
+  "materials_renamed": 16,
+  "model_base_minus_origin_m": -7.554,
+  "external_uris": []
+ },
+ "H404": {
+  "roundtrip_max_error_m": 8.239746023264161e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 32
+  },
+  "materials_renamed": 18,
+  "model_base_minus_origin_m": -7.157,
+  "external_uris": []
+ },
+ "H405": {
+  "roundtrip_max_error_m": 7.629392939634272e-08,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 31
+  },
+  "materials_renamed": 17,
+  "model_base_minus_origin_m": -7.267,
+  "external_uris": []
+ },
+ "H501": {
+  "roundtrip_max_error_m": 1.403808596478484e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 42
+  },
+  "materials_renamed": 36,
+  "model_base_minus_origin_m": -4.48,
+  "external_uris": []
+ },
+ "POND-SMALL": {
+  "roundtrip_max_error_m": 6.294250454175199e-08,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 10
+  },
+  "materials_renamed": 6,
+  "model_base_minus_origin_m": -0.899,
+  "external_uris": []
+ },
+ "R1": {
+  "roundtrip_max_error_m": 1.8119811997507895e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 63
+  },
+  "materials_renamed": 51,
+  "model_base_minus_origin_m": -5.714,
+  "external_uris": []
+ },
+ "R2": {
+  "roundtrip_max_error_m": 9.155273374972239e-07,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 64
+  },
+  "materials_renamed": 54,
+  "model_base_minus_origin_m": -3.66,
+  "external_uris": []
+ },
+ "R3": {
+  "roundtrip_max_error_m": 1.602172851278283e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 67
+  },
+  "materials_renamed": 58,
+  "model_base_minus_origin_m": -1.95,
+  "external_uris": []
+ },
+ "R4": {
+  "roundtrip_max_error_m": 1.8615722723325234e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 57
+  },
+  "materials_renamed": 48,
+  "model_base_minus_origin_m": -2.63,
+  "external_uris": []
+ },
+ "R5": {
+  "roundtrip_max_error_m": 1.3732910133512632e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 45
+  },
+  "materials_renamed": 35,
+  "model_base_minus_origin_m": -2.194,
+  "external_uris": []
+ },
+ "R6": {
+  "roundtrip_max_error_m": 1.8644332868689162e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 54
+  },
+  "materials_renamed": 50,
+  "model_base_minus_origin_m": -2.309,
+  "external_uris": []
+ },
+ "R7": {
+  "roundtrip_max_error_m": 1.8310546892053026e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 41
+  },
+  "materials_renamed": 37,
+  "model_base_minus_origin_m": -2.811,
+  "external_uris": []
+ },
+ "S1": {
+  "roundtrip_max_error_m": 1.8310546465727384e-06,
+  "bounds_vs_viewer_max_m": 0.0,
+  "private_hits_json": [],
+  "private_hits_bin": [],
+  "removed": {
+   "asset.extras": true,
+   "root.extras": false,
+   "object.extras": 38
+  },
+  "materials_renamed": 31,
+  "model_base_minus_origin_m": -5.594,
+  "external_uris": []
+ }
+}

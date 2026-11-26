@@ -1,0 +1,848 @@
+{
+ "spec": "dgist-campus-module/0",
+ "version": "0.1.1",
+ "count": 37,
+ "exported": "2026-11-26T17:38:13+09:00",
+ "viewer_rev": "1150",
+ "campus_frame": {
+  "origin_wgs84": [
+   128.457,
+   35.7062
+  ],
+  "axes": "glTF +X east, +Y EGM2008 height, +Z south; metres",
+  "conversion": "common/geo.py (WGS84 tangent plane; see README)"
+ },
+ "attribution": [
+  "대구경북과학기술원, 공식 사이버투어·캠퍼스 안내 및 브로슈어. 실제 사진은 외형 대조용. https://www.dgist.ac.kr/cyber/tour/index.html",
+  "연구개발특구진흥재단, 대구경북과학기술원 드론 항공영상 (3), 2024, 공공누리 제1유형, E1 남측 입면 원근보정 및 하부 재구성. https://www.kogl.or.kr/recommend/recommendDivView.do?division=video&recommendIdx=168798",
+  "국토교통부 건축HUB 2026-10, 건축물대장 표제부. https://www.data.go.kr/data/15044720/fileData.do",
+  "기후에너지환경부 2025 세분류 토지피복도, 공공누리 제1유형. https://egis.me.go.kr/",
+  "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "국토교통부 브이월드 항공사진 실시간 육안 대조, GIS건물통합정보(AL_D010) 비교. 비영리 내부 연구용. 항공 원화소 미저장. https://www.vworld.kr/",
+  "GEDTM30, CC BY 4.0. Shared EGM2008 terrain ground. https://doi.org/10.5281/zenodo.14927396",
+  "DGIST 캠퍼스팀, 2026, 기타 외장 패턴·재질과 모델 자체 제작. 사진별 원저작자·라이선스는 ref/INDEX.md 및 개별 비교 자료 참조.",
+  "연구개발특구진흥재단, 2024, DGIST 드론 항공영상 (4). 공공누리 제1유형. 외형·옥상 형태·촬영 방향 대조. https://www.kogl.or.kr/recommend/recommendDivView.do?division=video&recommendIdx=168799",
+  "DGIST 사이버투어 및 2027 대학원 모집요강, 대구경북과학기술원. 건물명·위치·색 대조, 각 공식 사진은 내부 비교용. https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf",
+  "FICS·DGIST DNA, 비슬창의융합관 사진. 고령군, 야외음악당 공연 보도사진. 건물 외형을 내부 비교. https://dgistdna.com/385",
+  "푸른뫼의 세상읽기, 대구경북과학기술원(DGIST), 2017. 영빈관과 기숙사 외관 현장 대조. https://oneshot102.tistory.com/1318",
+  "갈대의 산 이야기, 비봉산 남쪽 아래 등로 확인, 2023. 상동지 주변 외관을 사진·EXIF 및 공개 촬영 경로와 대조. https://galdae803.tistory.com/103",
+  "Wikimedia Commons의 Irtofdgist 및 Sonhye1 등 원저작자, 파일별 CC BY-SA 3.0 또는 4.0. 외형 대조 및 사진별 저작자·허락은 ref/INDEX.md. https://commons.wikimedia.org/wiki/Category:DGIST",
+  "외부 원화소를 모델에 올린 E1 남측 입면과 공공누리 프레임의 저작자 표기·변형 내역은 ref/INDEX.md 참조. 그 밖의 사진은 모델 외형을 판독하고 사내 비교표를 만드는 데 사용."
+ ],
+ "modules": [
+  {
+   "id": "E1",
+   "name": "대학본부",
+   "path": "E1/",
+   "glb": "E1/E1.glb",
+   "sha256": "e5e757162ca7f56e99e72ac05ce22b0cf86eafd044e90f37eeb69b9eb97921d1",
+   "bytes": 2624728,
+   "triangles": 16613,
+   "materials": 48,
+   "placement_translation": [
+    -339.65,
+    69.977,
+    157.72
+   ],
+   "origin_wgs84": {
+    "lon": 128.4532469,
+    "lat": 35.70477845,
+    "height_egm2008_m": 69.977
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "E14",
+   "name": "유리온실",
+   "path": "E14/",
+   "glb": "E14/E14.glb",
+   "sha256": "32fb1333bd7f0afd1bc5848f43ef70a4595f3eab6a06008e18f7f3316992d155",
+   "bytes": 228608,
+   "triangles": 1631,
+   "materials": 4,
+   "placement_translation": [
+    213.95,
+    80.266,
+    151.98
+   ],
+   "origin_wgs84": {
+    "lon": 128.45936413,
+    "lat": 35.70483021,
+    "height_egm2008_m": 80.266
+   },
+   "license_class": "A",
+   "stages_passed": 0
+  },
+  {
+   "id": "E15",
+   "name": "야외음악당",
+   "path": "E15/",
+   "glb": "E15/E15.glb",
+   "sha256": "74aa8266a0225e99bd850af584165c36617e7c6817674dcc9687feecee8bc154",
+   "bytes": 727032,
+   "triangles": 2512,
+   "materials": 12,
+   "placement_translation": [
+    239.68,
+    80.836,
+    124.17
+   ],
+   "origin_wgs84": {
+    "lon": 128.45964845,
+    "lat": 35.70508085,
+    "height_egm2008_m": 80.836
+   },
+   "license_class": "A",
+   "stages_passed": 0
+  },
+  {
+   "id": "E16",
+   "name": "비슬창의융합관",
+   "path": "E16/",
+   "glb": "E16/E16.glb",
+   "sha256": "2992f156ecb9c41e93ea8bc7c14f03f74dabe346f3ed6406263225466c6b877a",
+   "bytes": 1679240,
+   "triangles": 12722,
+   "materials": 34,
+   "placement_translation": [
+    104.36,
+    80.926,
+    -5.27
+   ],
+   "origin_wgs84": {
+    "lon": 128.45815319,
+    "lat": 35.70624749,
+    "height_egm2008_m": 80.926
+   },
+   "license_class": "A",
+   "stages_passed": 0
+  },
+  {
+   "id": "E2",
+   "name": "화학물리학관",
+   "path": "E2/",
+   "glb": "E2/E2.glb",
+   "sha256": "c44c2c24f20370df362f53bac4e8de9d2387565e41ef2a1e551de52ca5a5f9fb",
+   "bytes": 2963876,
+   "triangles": 23174,
+   "materials": 29,
+   "placement_translation": [
+    -369.94,
+    76.737,
+    87.9
+   ],
+   "origin_wgs84": {
+    "lon": 128.45291217,
+    "lat": 35.70540771,
+    "height_egm2008_m": 76.737
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "E3",
+   "name": "전기전자컴퓨터공학관",
+   "path": "E3/",
+   "glb": "E3/E3.glb",
+   "sha256": "3d1ed7326f755ed19da0afd8671067430d2b8f1de08b8ec22c4124e081a7dc8d",
+   "bytes": 2816476,
+   "triangles": 21027,
+   "materials": 27,
+   "placement_translation": [
+    -351.77,
+    76.298,
+    26.12
+   ],
+   "origin_wgs84": {
+    "lon": 128.45311292,
+    "lat": 35.70596452,
+    "height_egm2008_m": 76.298
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "E4",
+   "name": "뇌과학관",
+   "path": "E4/",
+   "glb": "E4/E4.glb",
+   "sha256": "9ebc27b5816490afb45df59f1df54d6f7e12d1390a19e4b9c5ae8584473bc73e",
+   "bytes": 3005112,
+   "triangles": 27571,
+   "materials": 36,
+   "placement_translation": [
+    -346.57,
+    78.937,
+    -47.22
+   ],
+   "origin_wgs84": {
+    "lon": 128.45317035,
+    "lat": 35.70662552,
+    "height_egm2008_m": 78.937
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "E5",
+   "name": "로봇및기계전자공학관",
+   "path": "E5/",
+   "glb": "E5/E5.glb",
+   "sha256": "ea0e9d4c068077ff7d2e283015ef745c0146c4117e5e4cfc7e2f8cd8c720fd1e",
+   "bytes": 2638804,
+   "triangles": 22343,
+   "materials": 35,
+   "placement_translation": [
+    -321.11,
+    82.984,
+    -113.47
+   ],
+   "origin_wgs84": {
+    "lon": 128.45345166,
+    "lat": 35.70722263,
+    "height_egm2008_m": 82.984
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "E6",
+   "name": "에너지시스템공학관",
+   "path": "E6/",
+   "glb": "E6/E6.glb",
+   "sha256": "95b48093b6165d509ec65ddee066730f3b84880d621d91cd51d1f54d4c6002e9",
+   "bytes": 3916184,
+   "triangles": 31057,
+   "materials": 29,
+   "placement_translation": [
+    -296.12,
+    87.998,
+    -177.8
+   ],
+   "origin_wgs84": {
+    "lon": 128.45372778,
+    "lat": 35.70780243,
+    "height_egm2008_m": 87.998
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "E7",
+   "name": "컨실리언스홀",
+   "path": "E7/",
+   "glb": "E7/E7.glb",
+   "sha256": "747b296f96540be686bd6a35c1ecf69a263b10f6027553580305a1003383240f",
+   "bytes": 3387760,
+   "triangles": 46876,
+   "materials": 41,
+   "placement_translation": [
+    -288.59,
+    73.96,
+    11.94
+   ],
+   "origin_wgs84": {
+    "lon": 128.45381106,
+    "lat": 35.70609235,
+    "height_egm2008_m": 73.96
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "E8",
+   "name": "학술정보관",
+   "path": "E8/",
+   "glb": "E8/E8.glb",
+   "sha256": "4e778b439298cadd627a2da7151d890b06b2bd865abea9084eadb707f81a0171",
+   "bytes": 4838600,
+   "triangles": 36546,
+   "materials": 34,
+   "placement_translation": [
+    -166.5,
+    80.009,
+    -38.32
+   ],
+   "origin_wgs84": {
+    "lon": 128.45516015,
+    "lat": 35.70654536,
+    "height_egm2008_m": 80.009
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "GUEST",
+   "name": "영빈관",
+   "path": "GUEST/",
+   "glb": "GUEST/GUEST.glb",
+   "sha256": "24768800fc0213011325d5ef8f948e71365919b8a22f9185d5a4d76defbcaae0",
+   "bytes": 1095224,
+   "triangles": 1580,
+   "materials": 20,
+   "placement_translation": [
+    -145.26,
+    95.14,
+    -227.45
+   ],
+   "origin_wgs84": {
+    "lon": 128.45539482,
+    "lat": 35.70824995,
+    "height_egm2008_m": 95.14
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H101",
+   "name": "비슬빌리지 H101",
+   "path": "H101/",
+   "glb": "H101/H101.glb",
+   "sha256": "37b66c3387771cfc7c1f4531ddf5ec6cdf892b0a76cbc8606eb070061695076c",
+   "bytes": 1402920,
+   "triangles": 7250,
+   "materials": 26,
+   "placement_translation": [
+    406.77,
+    77.455,
+    165.07
+   ],
+   "origin_wgs84": {
+    "lon": 128.46149476,
+    "lat": 35.70471218,
+    "height_egm2008_m": 77.455
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H201",
+   "name": "학생생활관 H201",
+   "path": "H201/",
+   "glb": "H201/H201.glb",
+   "sha256": "6dcca10d8ac65d764b2b373f34701cf49229aae549a2d02cadfff707658a65a1",
+   "bytes": 2400424,
+   "triangles": 17421,
+   "materials": 31,
+   "placement_translation": [
+    414.79,
+    78.836,
+    256.53
+   ],
+   "origin_wgs84": {
+    "lon": 128.46158334,
+    "lat": 35.70388786,
+    "height_egm2008_m": 78.836
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H202",
+   "name": "학생생활관 H202",
+   "path": "H202/",
+   "glb": "H202/H202.glb",
+   "sha256": "b37e8c1204c12448f5f45a05a342e7b0e2f51ad041ffcb77d9b9d296a0e0a201",
+   "bytes": 2086632,
+   "triangles": 16469,
+   "materials": 30,
+   "placement_translation": [
+    467.54,
+    82.753,
+    256.03
+   ],
+   "origin_wgs84": {
+    "lon": 128.46216621,
+    "lat": 35.70389235,
+    "height_egm2008_m": 82.753
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H203",
+   "name": "학생생활관 H203",
+   "path": "H203/",
+   "glb": "H203/H203.glb",
+   "sha256": "7ef6cb01a1bf104143df1639bb7a3038aa2e5a9512d8120a9d0851f87b789f4f",
+   "bytes": 2262028,
+   "triangles": 17254,
+   "materials": 32,
+   "placement_translation": [
+    470.0,
+    77.419,
+    315.94
+   ],
+   "origin_wgs84": {
+    "lon": 128.46219336,
+    "lat": 35.70335239,
+    "height_egm2008_m": 77.419
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H204",
+   "name": "학생생활관 H204",
+   "path": "H204/",
+   "glb": "H204/H204.glb",
+   "sha256": "f6c8d20b17d745156c8e962b5a94cd0f461930e29b03e15fe79fd9a301521c1b",
+   "bytes": 2079644,
+   "triangles": 16258,
+   "materials": 29,
+   "placement_translation": [
+    419.23,
+    75.84,
+    316.56
+   ],
+   "origin_wgs84": {
+    "lon": 128.46163237,
+    "lat": 35.70334682,
+    "height_egm2008_m": 75.84
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H205",
+   "name": "학생생활관 H205",
+   "path": "H205/",
+   "glb": "H205/H205.glb",
+   "sha256": "e802c891c5bb0b436cdb0cb42eb56779506af354311a82878ccfdf829de9ed3b",
+   "bytes": 2238216,
+   "triangles": 18430,
+   "materials": 36,
+   "placement_translation": [
+    529.02,
+    85.302,
+    270.77
+   ],
+   "origin_wgs84": {
+    "lon": 128.46284554,
+    "lat": 35.70375947,
+    "height_egm2008_m": 85.302
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H206",
+   "name": "학생생활관 H206",
+   "path": "H206/",
+   "glb": "H206/H206.glb",
+   "sha256": "70a385da85afbd11dbee039a281f47810c2f0fd1b866807f5606882651f0173e",
+   "bytes": 2096196,
+   "triangles": 17738,
+   "materials": 37,
+   "placement_translation": [
+    569.31,
+    86.83,
+    271.69
+   ],
+   "origin_wgs84": {
+    "lon": 128.46329074,
+    "lat": 35.70375115,
+    "height_egm2008_m": 86.83
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H207",
+   "name": "학생생활관 H207",
+   "path": "H207/",
+   "glb": "H207/H207.glb",
+   "sha256": "882b8c652b7d3b1f03b3b9cfb56ceff4dfb3068fe1df71eff826ed9527cb2f69",
+   "bytes": 2493052,
+   "triangles": 19748,
+   "materials": 36,
+   "placement_translation": [
+    534.18,
+    81.321,
+    316.12
+   ],
+   "origin_wgs84": {
+    "lon": 128.46290253,
+    "lat": 35.70335073,
+    "height_egm2008_m": 81.321
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H301",
+   "name": "비슬빌리지 H301",
+   "path": "H301/",
+   "glb": "H301/H301.glb",
+   "sha256": "3aa126116fda50a4c498e5fc371d3eade63e7e589dcf9a5c1b3f0d6d3a5b5432",
+   "bytes": 3544888,
+   "triangles": 29029,
+   "materials": 39,
+   "placement_translation": [
+    407.17,
+    71.699,
+    388.23
+   ],
+   "origin_wgs84": {
+    "lon": 128.46149907,
+    "lat": 35.70270088,
+    "height_egm2008_m": 71.699
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H302",
+   "name": "비슬빌리지 H302",
+   "path": "H302/",
+   "glb": "H302/H302.glb",
+   "sha256": "899f3e5af321d41e633993f86f329531972a9cd8bf7a4d46bd21aadd28ec9632",
+   "bytes": 3416288,
+   "triangles": 27761,
+   "materials": 41,
+   "placement_translation": [
+    502.68,
+    73.383,
+    386.95
+   ],
+   "origin_wgs84": {
+    "lon": 128.46255442,
+    "lat": 35.70271238,
+    "height_egm2008_m": 73.383
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H401",
+   "name": "비슬빌리지 H401",
+   "path": "H401/",
+   "glb": "H401/H401.glb",
+   "sha256": "48faf0efde8c82df30810fd8ea4a8f02f76e921ce32c03afc5678147103adce7",
+   "bytes": 3134604,
+   "triangles": 25184,
+   "materials": 35,
+   "placement_translation": [
+    393.86,
+    69.198,
+    445.97
+   ],
+   "origin_wgs84": {
+    "lon": 128.46135197,
+    "lat": 35.70218049,
+    "height_egm2008_m": 69.198
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H402",
+   "name": "비슬빌리지 H402",
+   "path": "H402/",
+   "glb": "H402/H402.glb",
+   "sha256": "5162d0bf62d8419739e917a39eb3729051d89147bf984bfb083b70ba436f0bae",
+   "bytes": 2208976,
+   "triangles": 15232,
+   "materials": 40,
+   "placement_translation": [
+    457.36,
+    69.735,
+    436.19
+   ],
+   "origin_wgs84": {
+    "lon": 128.46205362,
+    "lat": 35.70226861,
+    "height_egm2008_m": 69.735
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H403",
+   "name": "비슬빌리지 H403",
+   "path": "H403/",
+   "glb": "H403/H403.glb",
+   "sha256": "112e60322cc28c63c630d8753b73d2dc93808f412f7de969e991df123daaf032",
+   "bytes": 2610072,
+   "triangles": 20769,
+   "materials": 31,
+   "placement_translation": [
+    359.93,
+    77.306,
+    331.37
+   ],
+   "origin_wgs84": {
+    "lon": 128.46097711,
+    "lat": 35.70321337,
+    "height_egm2008_m": 77.306
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H404",
+   "name": "비슬빌리지 H404",
+   "path": "H404/",
+   "glb": "H404/H404.glb",
+   "sha256": "47e3c99278c0ee5a89f64e2fb1fb90e153cb2e8bf7b5f531c888f9ee6c6b7dce",
+   "bytes": 2265420,
+   "triangles": 16607,
+   "materials": 33,
+   "placement_translation": [
+    356.86,
+    74.311,
+    380.34
+   ],
+   "origin_wgs84": {
+    "lon": 128.46094317,
+    "lat": 35.70277201,
+    "height_egm2008_m": 74.311
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H405",
+   "name": "비슬빌리지 H405",
+   "path": "H405/",
+   "glb": "H405/H405.glb",
+   "sha256": "8d9d33e8c064a521aa61a2ab9fa03586dd17a574d39cbb4722796b1deee51532",
+   "bytes": 1712928,
+   "triangles": 12409,
+   "materials": 32,
+   "placement_translation": [
+    343.79,
+    73.441,
+    426.08
+   ],
+   "origin_wgs84": {
+    "lon": 128.46079873,
+    "lat": 35.70235977,
+    "height_egm2008_m": 73.441
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "H501",
+   "name": "국제관",
+   "path": "H501/",
+   "glb": "H501/H501.glb",
+   "sha256": "d8d251424ab1d839d9d04efae3f9f37a27c4ed58b56069dd3719a7b8ce33d7bc",
+   "bytes": 1851852,
+   "triangles": 17419,
+   "materials": 47,
+   "placement_translation": [
+    348.23,
+    65.178,
+    505.31
+   ],
+   "origin_wgs84": {
+    "lon": 128.46084776,
+    "lat": 35.70164569,
+    "height_egm2008_m": 65.178
+   },
+   "license_class": "A",
+   "stages_passed": 0
+  },
+  {
+   "id": "POND-SMALL",
+   "name": "상동지 동측 소형 부속동",
+   "path": "POND-SMALL/",
+   "glb": "POND-SMALL/POND-SMALL.glb",
+   "sha256": "55ced6cdaffe4db2e4a1f763f509f2214c38cf179feb128f608f126cc7a7a618",
+   "bytes": 564896,
+   "triangles": 1050,
+   "materials": 10,
+   "placement_translation": [
+    197.56,
+    108.509,
+    -245.52
+   ],
+   "origin_wgs84": {
+    "lon": 128.45918312,
+    "lat": 35.7084128,
+    "height_egm2008_m": 108.509
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "R1",
+   "name": "연구행정동",
+   "path": "R1/",
+   "glb": "R1/R1.glb",
+   "sha256": "457debdc0922c8688beefd5f5a63f09846e543275bbed3e81f9b7517c621cff7",
+   "bytes": 2287108,
+   "triangles": 18453,
+   "materials": 65,
+   "placement_translation": [
+    28.65,
+    73.104,
+    171.39
+   ],
+   "origin_wgs84": {
+    "lon": 128.45731658,
+    "lat": 35.7046553,
+    "height_egm2008_m": 73.104
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "R2",
+   "name": "나노바이오연구동",
+   "path": "R2/",
+   "glb": "R2/R2.glb",
+   "sha256": "d3db6c76045ba174a6c4ca4696d344d861302b24608b57979688aa58fb10cb37",
+   "bytes": 3616768,
+   "triangles": 29059,
+   "materials": 66,
+   "placement_translation": [
+    -66.21,
+    74.104,
+    148.8
+   ],
+   "origin_wgs84": {
+    "lon": 128.45626839,
+    "lat": 35.7048589,
+    "height_egm2008_m": 74.104
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "R3",
+   "name": "에너지연구동",
+   "path": "R3/",
+   "glb": "R3/R3.glb",
+   "sha256": "9829e1a258bcb34ce7915d2d98367d2a9cc09601924127c41523c8507758a0f8",
+   "bytes": 4289560,
+   "triangles": 34513,
+   "materials": 69,
+   "placement_translation": [
+    -52.57,
+    76.164,
+    95.59
+   ],
+   "origin_wgs84": {
+    "lon": 128.4564191,
+    "lat": 35.70533847,
+    "height_egm2008_m": 76.164
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "R4",
+   "name": "로봇시스템·IT융합연구동",
+   "path": "R4/",
+   "glb": "R4/R4.glb",
+   "sha256": "1cee8c196ccd31e1775d8c4fea30e3ce3b946355e179d3b110f2da7d8c4797dc",
+   "bytes": 4314404,
+   "triangles": 36163,
+   "materials": 59,
+   "placement_translation": [
+    27.65,
+    76.427,
+    116.88
+   ],
+   "origin_wgs84": {
+    "lon": 128.45730553,
+    "lat": 35.70514659,
+    "height_egm2008_m": 76.427
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "R5",
+   "name": "차세대융복합연구센터",
+   "path": "R5/",
+   "glb": "R5/R5.glb",
+   "sha256": "f7501be2b37e1f054005d4b10c48750d7c29c7171f4a6dae03ab48319e056d01",
+   "bytes": 2215832,
+   "triangles": 9784,
+   "materials": 47,
+   "placement_translation": [
+    90.44,
+    77.957,
+    63.11
+   ],
+   "origin_wgs84": {
+    "lon": 128.45799936,
+    "lat": 35.7056312,
+    "height_egm2008_m": 77.957
+   },
+   "license_class": "A",
+   "stages_passed": 2
+  },
+  {
+   "id": "R6",
+   "name": "차세대반도체융합연구소",
+   "path": "R6/",
+   "glb": "R6/R6.glb",
+   "sha256": "a6830b842fb1a8251073e5707ab34a35b1ab1fc7e8c58c0ffed3dc8e5970e599",
+   "bytes": 1603200,
+   "triangles": 10538,
+   "materials": 59,
+   "placement_translation": [
+    -47.58,
+    77.829,
+    34.93
+   ],
+   "origin_wgs84": {
+    "lon": 128.45647424,
+    "lat": 35.70588518,
+    "height_egm2008_m": 77.829
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "R7",
+   "name": "산학협력관",
+   "path": "R7/",
+   "glb": "R7/R7.glb",
+   "sha256": "933221b4ebe86fa379ea97b7e05de5f00e6a49990ec22f972625b7a0470fcd0a",
+   "bytes": 2167064,
+   "triangles": 13788,
+   "materials": 42,
+   "placement_translation": [
+    -45.17,
+    66.167,
+    368.82
+   ],
+   "origin_wgs84": {
+    "lon": 128.45650089,
+    "lat": 35.7028759,
+    "height_egm2008_m": 66.167
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  },
+  {
+   "id": "S1",
+   "name": "종합체육관",
+   "path": "S1/",
+   "glb": "S1/S1.glb",
+   "sha256": "f1f1b3b0aa0e1c0520d5cc463842352ce2852140e77a8d4bd67d8851cbd412e0",
+   "bytes": 3225008,
+   "triangles": 17282,
+   "materials": 39,
+   "placement_translation": [
+    229.22,
+    50.377,
+    546.58
+   ],
+   "origin_wgs84": {
+    "lon": 128.45953275,
+    "lat": 35.70127377,
+    "height_egm2008_m": 50.377
+   },
+   "license_class": "A",
+   "stages_passed": 1
+  }
+ ]
+}

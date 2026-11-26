@@ -1,0 +1,47 @@
+{
+ "frame": "glTF X=east, Y=EGM2008 height (m), Z=south; origin WGS84 128.457E 35.7062N",
+ "campus": {
+  "file": "terrain-campus.glb",
+  "extent": "campus boundary (boundary-enu.geojson) buffered by 150 m, plus an 8 m skirt along the edge",
+  "mesh_spacing_m": 5.859375,
+  "triangles": 70546,
+  "texture_px": [
+   4081,
+   3680
+  ],
+  "texture_m_per_px": 0.34,
+  "water_carving": "pond basin (Sangdong-ji) and the Hyeonpung stream channel are cut into this mesh only; height-grid.f32 is not carved"
+ },
+ "backdrop": {
+  "file": "terrain-backdrop.glb",
+  "note": "surroundings for context only (no buildings or roads): mid ring on the 23.4 m lattice, far ring to +-6 km on a 93.75 m lattice",
+  "triangles": 54872,
+  "mid_extent_enu": [
+   -1335.9375,
+   -1546.875,
+   1453.125,
+   1125.0
+  ],
+  "far_extent_enu": [
+   -6000,
+   -6000,
+   6000,
+   6000
+  ],
+  "mid_m_per_px": 1.362,
+  "far_m_per_px": 5.859
+ },
+ "height_source": "GEDTM30 (CC BY 4.0) + drone-DTM correction fields (2024 DGIST drone footage, KOGL type 1)",
+ "colour": "procedural: 2025 land-cover map classes (KOGL type 1) rasterised to clean per-class colours with low-frequency variation; Sentinel-2 L2A 2026-06-12 is used only as a subtle local brightness modulation and, beyond the land-cover map extent, to choose the class palette (Contains modified Copernicus Sentinel data 2026). No aerial or satellite photo pixels are pasted as texture.",
+ "height_grid": {
+  "file": "height-grid.f32",
+  "dtype": "float32 little-endian",
+  "rows": 55,
+  "cols": 60,
+  "east0_m": -632.8125,
+  "north0_m": -843.75,
+  "step_m": 23.4375,
+  "row0": "south",
+  "interp": "bilinear"
+ }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DGIST 캠퍼스 3D — 중간본 미리보기</title>
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#d3e3f0;font:13px/1.45 system-ui,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;color:#1c2530}
+#c{position:fixed;inset:0;width:100%;height:100%}
+#ui{position:fixed;left:12px;top:12px;background:rgba(255,255,255,.9);padding:10px 12px;border-radius:10px;max-width:318px;box-shadow:0 2px 12px #0002;backdrop-filter:blur(6px)}
+#ui h1{font-size:15px;margin:0 0 6px;font-weight:650}#ui h1 small{font-weight:400;color:#667;font-size:12px}
+button{font:12px system-ui,"Noto Sans KR",sans-serif;padding:4px 9px;margin:2px 2px 0 0;border:1px solid #c5ccd6;border-radius:6px;background:#fff;color:#1c2530;cursor:pointer}
+button:hover{background:#eef3f9}button.on{background:#2f7de1;color:#fff;border-color:#2f7de1}
+#toggles{margin-top:6px;display:flex;flex-wrap:wrap;gap:2px 10px}#toggles label{font-size:12px;white-space:nowrap;cursor:pointer}#toggles input{margin:0 3px 0 0;vertical-align:-2px}
+#help{font-size:11px;color:#566;margin-top:6px}#stat{margin-top:4px;color:#566;font-size:11px}
+#load{position:fixed;left:0;right:0;top:0;height:3px;background:#fff6;transition:opacity .8s}#load.done{opacity:0}#bar{height:100%;width:0;background:#2f7de1;transition:width .2s}
+#bartext{position:fixed;left:50%;top:10px;transform:translateX(-50%);background:rgba(20,30,45,.72);color:#fff;font-size:12px;padding:3px 10px;border-radius:12px}#bartext:empty{display:none}
+#hint{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);background:rgba(20,30,45,.8);color:#fff;font-size:12px;padding:6px 12px;border-radius:8px;display:none}#hint.show{display:block}#hint a{color:#9cc8ff}
+#credit{position:fixed;right:8px;bottom:6px;font-size:10.5px;color:#234;background:rgba(255,255,255,.6);padding:1px 6px;border-radius:4px}
+.lbl{font-size:12px;color:#16202b;background:rgba(255,255,255,.88);padding:2px 7px;border-radius:10px;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px #0003}
+.lbl b{font-weight:650}
+#info{position:fixed;right:12px;top:12px;width:270px;background:rgba(255,255,255,.94);padding:10px 12px;border-radius:10px;box-shadow:0 2px 12px #0003;display:none}#info.show{display:block}
+#info .t{font-size:15px;margin:0 22px 6px 0}#info .r{margin-top:4px}#info .s{color:#566;font-size:11.5px}#info-x{position:absolute;right:6px;top:6px;border:0;background:none;font-size:14px}
+#info .chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}#info .chips span{font-size:11px;padding:1px 6px;border-radius:8px;background:#eef1f5;color:#667}#info .chips span.ok{background:#dff3e4;color:#1d6b35}
+#upd{color:#566;font-size:11px}
+.noui #ui,.noui #info,.noui #credit,.noui #bartext,.noui #hint,.noui #load{display:none!important}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three/build/three.module.min.js","three/addons/":"./lib/three/examples/jsm/"}}</script>
+</head><body><canvas id="c"></canvas>
+<div id="load"><div id="bar"></div></div><div id="bartext">불러오는 중…</div>
+<div id="ui"><h1>DGIST 캠퍼스 3D <small>중간본 · 작업 진행 중</small></h1>
+<div id="views"></div>
+<div id="toggles"></div>
+<div style="margin-top:6px"><button id="mode">걷기 모드</button><button id="lite">가벼운 모드</button><button id="share" title="지금 보는 시점(과 고른 건물)을 주소로 복사">링크 복사</button></div>
+<div id="help">건물을 누르면 정보 · 궤도: 드래그 회전 · 우클릭 이동 · 휠 확대<br>걷기: 드래그로 둘러보기 · W/A/S/D 이동 · Shift 빠르게</div>
+<div id="stat"></div><div id="upd"></div></div>
+<div id="info"></div>
+<div id="hint">화면이 느리면 <a href="?lite=1">가벼운 모드</a>로 열어 보세요 (원거리 모델·그림자 없음).</div>
+<div id="credit">DGIST 공식 자료가 아닌 개인 연구 프로젝트 · 출처는 SOURCES.md</div>
+<script type="module" src="./app.js"></script>
+</body></html>

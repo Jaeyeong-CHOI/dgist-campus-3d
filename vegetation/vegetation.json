@@ -1,0 +1,48 @@
+{
+ "models": "procedural low-poly trees and shrubs made for this project (no third-party meshes or textures); EXT_mesh_gpu_instancing; crown tint per instance in _COLOR_0 (linear)",
+ "layers": {
+  "campus": {
+   "file": "vegetation/trees-campus.glb",
+   "bytes": 118080,
+   "instances": 1596,
+   "triangles": 202364
+  },
+  "shrubs": {
+   "file": "vegetation/shrubs.glb",
+   "bytes": 57868,
+   "instances": 1011,
+   "triangles": 20220
+  },
+  "forest": {
+   "file": "vegetation/forest.glb",
+   "bytes": 729656,
+   "instances": 13352,
+   "triangles": 446512,
+   "near_instances": 4187
+  },
+  "forest_backdrop": {
+   "file": "vegetation/forest-backdrop.glb",
+   "bytes": 519696,
+   "instances": 9689,
+   "triangles": 201122
+  }
+ },
+ "campus_tree_position_sources": {
+  "photo-anchor": 61,
+  "o13-e1": 15,
+  "osm-node": 1,
+  "landcover-roadside": 200,
+  "landcover-green": 225,
+  "landcover-park": 25,
+  "street-row-estimated": 665,
+  "lawn-estimated": 404
+ },
+ "notes": [
+  "photo-anchor / o13-e1: positions and sizes read from official tour photos by eye (no pixels used), +-3 m",
+  "osm-node: OpenStreetMap tree nodes (ODbL)",
+  "landcover-*: placed inside green / roadside / park classes of the 2025 land-cover map (KOGL type 1)",
+  "street-row-estimated, lawn-estimated, shrubs: plausible fill, not surveyed",
+  "forest: jittered 5 m lattice inside land-cover forest classes; species mix by class (broadleaf / conifer / mixed)",
+  "season: early autumn palette (mostly green with some yellow and russet crowns)"
+ ]
+}

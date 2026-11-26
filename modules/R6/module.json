@@ -1,0 +1,352 @@
+{
+ "spec": "dgist-campus-module/0",
+ "module_version": "0.1.1",
+ "id": "R6",
+ "code": "R6",
+ "name": {
+  "ko": "차세대반도체융합연구소",
+  "register": "5연구동(R6)"
+ },
+ "register_id": "10521100193304",
+ "use": "research",
+ "floors_above_ground": 3,
+ "height_m": 17.4,
+ "height_source": "MOLIT_register",
+ "parts": [],
+ "files": {
+  "lod0": {
+   "file": "R6.glb",
+   "sha256": "a6830b842fb1a8251073e5707ab34a35b1ab1fc7e8c58c0ffed3dc8e5970e599",
+   "bytes": 1603200,
+   "triangles": 10538,
+   "materials": 59,
+   "textures": 14,
+   "images": 14,
+   "primitives": 58,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": []
+  },
+  "lod1": {
+   "file": "R6.lod1.glb",
+   "sha256": "2024827d6a88bb22dd60a2286d7e5deec780fd36ddb8a86b2dcbd1e276ddac1b",
+   "bytes": 56204,
+   "triangles": 724,
+   "roundtrip_max_error_m": 1.8310546892053026e-06,
+   "source_note": "far-field LOD from city/terrain layer"
+  },
+  "preview": "preview.jpg",
+  "grounds_layer": null
+ },
+ "module_parts": {
+  "plinth_band": true,
+  "plinth_band_triangles": 0,
+  "grounds_split": false,
+  "optional_viewer_effects": {}
+ },
+ "frame": {
+  "units": "metre",
+  "up": "+Y",
+  "axes": "glTF: +X east, +Y up, +Z south (right-handed)",
+  "local_origin": "footprint centroid (campus metadata center_enu) at base height (EGM2008 orthometric)",
+  "base_height_rule": "metadata base_height_m + b9_z_shift_m (terrain re-fit already baked into GLB)",
+  "metadata_base_height_m": 77.829,
+  "terrain_shift_m": 0.0,
+  "origin_enu_m": [
+   -47.58,
+   -34.93,
+   77.829
+  ],
+  "origin_wgs84": {
+   "lon": 128.45647424,
+   "lat": 35.70588518,
+   "height_egm2008_m": 77.829
+  },
+  "campus_frame": "DGIST project ENU: tangent plane at 128.4570E 35.7062N; glTF X=E, Y=EGM2008 height, Z=-N",
+  "placement_matrix_colmajor": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   -47.58,
+   77.829,
+   34.93,
+   1
+  ],
+  "bbox_local": [
+   [
+    -54.718,
+    -2.309,
+    -36.27
+   ],
+   [
+    47.445,
+    25.371,
+    29.682
+   ]
+  ],
+  "bbox_campus_gltf": [
+   [
+    -102.298,
+    75.52,
+    -1.34
+   ],
+   [
+    -0.135,
+    103.2,
+    64.612
+   ]
+  ]
+ },
+ "footprint_local_xz": [
+  [
+   -17.184,
+   -26.045
+  ],
+  [
+   -8.884,
+   -23.965
+  ],
+  [
+   -8.46,
+   -25.653
+  ],
+  [
+   19.388,
+   -18.371
+  ],
+  [
+   18.764,
+   -16.737
+  ],
+  [
+   39.929,
+   -11.241
+  ],
+  [
+   39.985,
+   -11.227
+  ],
+  [
+   39.361,
+   -8.855
+  ],
+  [
+   30.381,
+   25.3
+  ],
+  [
+   29.406,
+   29.008
+  ],
+  [
+   29.306,
+   29.39
+  ],
+  [
+   21.55,
+   27.264
+  ],
+  [
+   9.688,
+   24.013
+  ],
+  [
+   9.09,
+   23.85
+  ],
+  [
+   9.088,
+   23.861
+  ],
+  [
+   8.476,
+   26.091
+  ],
+  [
+   -0.767,
+   23.47
+  ],
+  [
+   -13.253,
+   19.932
+  ],
+  [
+   -19.594,
+   18.134
+  ],
+  [
+   -19.26,
+   16.681
+  ],
+  [
+   -19.197,
+   16.411
+  ],
+  [
+   -39.504,
+   11.17
+  ],
+  [
+   -39.927,
+   11.06
+  ],
+  [
+   -39.817,
+   10.626
+  ],
+  [
+   -39.516,
+   9.447
+  ],
+  [
+   -39.465,
+   9.248
+  ],
+  [
+   -39.07,
+   7.703
+  ],
+  [
+   -34.927,
+   -8.512
+  ],
+  [
+   -29.649,
+   -29.171
+  ],
+  [
+   -29.193,
+   -29.056
+  ],
+  [
+   -17.184,
+   -26.045
+  ]
+ ],
+ "footprint_source": "MCEE EGIS landcover 2025",
+ "quality": {
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "summary_ko": {
+   "매스": "미통과/근거 부족",
+   "주요 입면(창)": "통과",
+   "전 면 디테일": "미통과/근거 부족",
+   "색 ΔE≤8": "미통과/근거 부족",
+   "★ 종합": "미통과/근거 부족"
+  },
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
+  "last_geometry_round": "o41_fix3",
+  "evidence": {
+   "stage_table": "STATUS/b15-audit.md#동별-판정",
+   "face_check": "STATUS/b16-facecheck.md#동별-요약",
+   "audit_loop": "STATUS/r7-campus-audit.md",
+   "dashboard": "review/r7/campus/audit/",
+   "criteria": "agents/r7/CAMPUS-R7.md (★)",
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+  },
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "stages": {
+   "mass": false,
+   "main_facade": true,
+   "all_facade_detail": false,
+   "colour_dE_le_8": false,
+   "star_overall": false
+  },
+  "stage_definitions": {
+   "mass": "독립 근거 2개 이상 일치·상충 없음",
+   "main_facade": "대표 면 창 배열 일치",
+   "all_facade_detail": "보이는 모든 면을 사진과 대조한 감사 근거",
+   "colour_dE_le_8": "검증 전용 프레임 ΔE ≤ 8",
+   "star_overall": "IoU≥0.97·모서리≤3px·창 일치·ΔE≤8 (agents/r7/CAMPUS-R7.md ★)"
+  },
+  "basis": "매스 경계 .933, 185 프레임 동측 끝·탱크 잔차 미설명; 창 일치(a8 범위 유지); 디테일 작업 기록 있음·감사 전 면 확인 없음; ΔE 10.96",
+  "face_check": {
+   "faces": "12",
+   "judged": "6",
+   "match": "3",
+   "mismatch": "3",
+   "observed_ratio": "50%"
+  },
+  "certified": false
+ },
+ "provenance": {
+  "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
+  "texture_pixels_from": [
+   "procedural tiling textures generated by scripts/release/clean_materials.py (no photo pixels); slot colours = authored colours + colour statistics of KOGL1 drone bake / registered photos (numbers only)"
+  ],
+  "restricted_source_rgb_embedded": false,
+  "official_vr_used_as_statistic_only": false,
+  "viewer_rev": "1150",
+  "source_sha256_lod0": "4e3696452dcaa3460fd687964494db3cd9d38dc9fbffcb5f2d0dccd9ee876bae",
+  "bake_snapshot": "a1877d3eb5dee4fb",
+  "bake_release": "campus-r8-bake8-7a3dcb3eea1a",
+  "bake_parent_geometry_sha256": "7e3a9bf5385cdb0927338b41a380128d7c765c74bf64a268a45031c30a7cad71",
+  "live_geometry_sha256": "65d2afbf3cded15f971471442d5b95af5b6e293ab2a119c1e96c80596df1a212",
+  "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
+  "sources": [
+   {
+    "url": "https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf",
+    "label": "DGIST 공식 자료(캠퍼스 안내·브로슈어 PDF)",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   },
+   {
+    "url": "https://keid-or-kr-attachments-prod.s3.eu-central-1.amazonaws.com/e3814243-e16e-496d-a0f7-9b58344e1421.%5BDGIST%5D2025%20GRADUATE%20ADMISSIONS%20GUIDE%20FOR%20INTERNATIONAL%20STUDENTS.pdf",
+    "label": "DGIST 대학원 모집요강 PDF",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   },
+   {
+    "url": "https://www.data.go.kr/data/15044720/fileData.do",
+    "label": "국토교통부 건축HUB 건축물대장 표제부",
+    "license": "공공데이터(이용허락범위 제한 없음)",
+    "class": "A"
+   },
+   {
+    "url": "https://egis.me.go.kr/",
+    "label": "기후에너지환경부 세분류 토지피복도",
+    "license": "KOGL Type 1",
+    "class": "A"
+   },
+   {
+    "url": "https://www.dgist.ac.kr/cyber/tour/json/data.json",
+    "label": "DGIST 공식 사이버투어(사진·VR)",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   }
+  ],
+  "license_class": "A",
+  "license_class_ko": "재배포 가능(출처 표시)"
+ },
+ "exported": "2026-11-26T17:32:13+09:00",
+ "style": "clean",
+ "clean_materials": {
+  "generator": "scripts/release/clean_materials.py",
+  "source_geometry_sha256": "65d2afbf3cded15f971471442d5b95af5b6e293ab2a119c1e96c80596df1a212",
+  "geometry_digest": "9d615b046df009422a52cd65480525d732a77fb0ba9aec8ecd5e2ef762b64fab",
+  "texture_bytes": 535537,
+  "classes_m2": {
+   "cladding": 1009.5,
+   "concrete": 1217.0,
+   "glass": 302.4,
+   "green": 87.3,
+   "joint": 722.0,
+   "keep": 23.0,
+   "louver": 875.5,
+   "metal": 1028.9,
+   "panel": 3821.7,
+   "roof": 5907.5,
+   "roofmetal": 674.1
+  },
+  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+ }
+}

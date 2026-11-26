@@ -1,0 +1,398 @@
+{
+ "spec": "dgist-campus-module/0",
+ "module_version": "0.1.1",
+ "id": "E8",
+ "code": "E8",
+ "name": {
+  "ko": "학술정보관",
+  "register": "학술정보관(E8)"
+ },
+ "register_id": "10521100220179",
+ "use": "academic",
+ "floors_above_ground": 7,
+ "height_m": 25.39,
+ "height_source": "b27_massfix: main slab/rooftop matched to drone DSM/3DGS + independent photo roofline (register height kept as reference)",
+ "parts": [],
+ "files": {
+  "lod0": {
+   "file": "E8.glb",
+   "sha256": "4e778b439298cadd627a2da7151d890b06b2bd865abea9084eadb707f81a0171",
+   "bytes": 4838600,
+   "triangles": 36546,
+   "materials": 34,
+   "textures": 17,
+   "images": 17,
+   "primitives": 42,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": []
+  },
+  "lod1": {
+   "file": "E8.lod1.glb",
+   "sha256": "874b2dff05d47920ad22a2beebfc50ad5a89202ebb3e74ed272102e9e8e35b01",
+   "bytes": 296588,
+   "triangles": 4588,
+   "roundtrip_max_error_m": 7.781982418464395e-07,
+   "source_note": "far-field LOD from city/terrain layer"
+  },
+  "preview": "preview.jpg",
+  "grounds_layer": null
+ },
+ "module_parts": {
+  "plinth_band": true,
+  "plinth_band_triangles": 0,
+  "grounds_split": false,
+  "optional_viewer_effects": {
+   "e8_glass": {
+    "materials": [
+     "e8-flow-main.r7",
+     "e8-flow-high.r7",
+     "e8-flow-low.r7"
+    ],
+    "in_gltf": "roughnessFactor <= 0.31 (baked here)",
+    "viewer_only_optional": "envMapIntensity 1.35 + Fresnel/sky-reflection shader injection on e8-flow-* glass (reference viewer scene-v4.js); not required to display the module"
+   }
+  }
+ },
+ "frame": {
+  "units": "metre",
+  "up": "+Y",
+  "axes": "glTF: +X east, +Y up, +Z south (right-handed)",
+  "local_origin": "footprint centroid (campus metadata center_enu) at base height (EGM2008 orthometric)",
+  "base_height_rule": "metadata base_height_m + b9_z_shift_m (terrain re-fit already baked into GLB)",
+  "metadata_base_height_m": 80.009,
+  "terrain_shift_m": 0.0,
+  "origin_enu_m": [
+   -166.5,
+   38.32,
+   80.009
+  ],
+  "origin_wgs84": {
+   "lon": 128.45516015,
+   "lat": 35.70654536,
+   "height_egm2008_m": 80.009
+  },
+  "campus_frame": "DGIST project ENU: tangent plane at 128.4570E 35.7062N; glTF X=E, Y=EGM2008 height, Z=-N",
+  "placement_matrix_colmajor": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   -166.5,
+   80.009,
+   -38.32,
+   1
+  ],
+  "bbox_local": [
+   [
+    -63.706,
+    -1.988,
+    -57.75
+   ],
+   [
+    33.37,
+    31.274,
+    31.568
+   ]
+  ],
+  "bbox_campus_gltf": [
+   [
+    -230.206,
+    78.021,
+    -96.07
+   ],
+   [
+    -133.13,
+    111.283,
+    -6.752
+   ]
+  ]
+ },
+ "footprint_local_xz": [
+  [
+   27.355,
+   5.8
+  ],
+  [
+   18.105,
+   24.379
+  ],
+  [
+   16.226,
+   26.825
+  ],
+  [
+   14.007,
+   28.507
+  ],
+  [
+   11.699,
+   29.377
+  ],
+  [
+   9.351,
+   29.717
+  ],
+  [
+   7.224,
+   29.581
+  ],
+  [
+   4.956,
+   29.066
+  ],
+  [
+   3.479,
+   28.41
+  ],
+  [
+   -18.142,
+   17.735
+  ],
+  [
+   -18.518,
+   18.207
+  ],
+  [
+   -22.433,
+   15.849
+  ],
+  [
+   -24.33,
+   13.981
+  ],
+  [
+   -25.572,
+   12.046
+  ],
+  [
+   -27.264,
+   8.71
+  ],
+  [
+   -27.593,
+   7.206
+  ],
+  [
+   -28.249,
+   -7.115
+  ],
+  [
+   -28.638,
+   -15.617
+  ],
+  [
+   -28.248,
+   -18.172
+  ],
+  [
+   -27.256,
+   -20.577
+  ],
+  [
+   -26.219,
+   -22.117
+  ],
+  [
+   -23.881,
+   -24.224
+  ],
+  [
+   -21.471,
+   -25.549
+  ],
+  [
+   -19.113,
+   -26.17
+  ],
+  [
+   -15.654,
+   -26.536
+  ],
+  [
+   -14.664,
+   -26.431
+  ],
+  [
+   -13.686,
+   -26.271
+  ],
+  [
+   0.457,
+   -22.593
+  ],
+  [
+   14.983,
+   -18.816
+  ],
+  [
+   22.738,
+   -16.8
+  ],
+  [
+   26.91,
+   -15.375
+  ],
+  [
+   29.593,
+   -13.403
+  ],
+  [
+   31.616,
+   -10.477
+  ],
+  [
+   32.52,
+   -8.343
+  ],
+  [
+   32.618,
+   -6.697
+  ],
+  [
+   32.542,
+   -6.126
+  ],
+  [
+   32.369,
+   -5.21
+  ],
+  [
+   31.617,
+   -2.76
+  ],
+  [
+   30.444,
+   -0.404
+  ],
+  [
+   27.355,
+   5.8
+  ]
+ ],
+ "footprint_source": "MCEE EGIS landcover 2025",
+ "quality": {
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "summary_ko": {
+   "매스": "미통과/근거 부족",
+   "주요 입면(창)": "통과",
+   "전 면 디테일": "미통과/근거 부족",
+   "색 ΔE≤8": "미통과/근거 부족",
+   "★ 종합": "미통과/근거 부족"
+  },
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
+  "last_geometry_round": "o34_fixrest",
+  "evidence": {
+   "stage_table": "STATUS/b15-audit.md#동별-판정",
+   "face_check": "STATUS/b16-facecheck.md#동별-요약",
+   "audit_loop": "STATUS/r7-campus-audit.md",
+   "dashboard": "review/r7/campus/audit/",
+   "criteria": "agents/r7/CAMPUS-R7.md (★)",
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+  },
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "stages": {
+   "mass": false,
+   "main_facade": true,
+   "all_facade_detail": false,
+   "colour_dE_le_8": false,
+   "star_overall": false
+  },
+  "stage_definitions": {
+   "mass": "독립 근거 2개 이상 일치·상충 없음",
+   "main_facade": "대표 면 창 배열 일치",
+   "all_facade_detail": "보이는 모든 면을 사진과 대조한 감사 근거",
+   "colour_dE_le_8": "검증 전용 프레임 ΔE ≤ 8",
+   "star_overall": "IoU≥0.97·모서리≤3px·창 일치·ΔE≤8 (agents/r7/CAMPUS-R7.md ★)"
+  },
+  "basis": "매스 a7 다중 근거 있으나 남서 곡률 15.5 vs 18.6m 미해결; 창 일치(a8 범위 유지); 디테일 전 면 확인 없음; ΔE 검증 프레임 없음",
+  "face_check": {
+   "faces": "17",
+   "judged": "10",
+   "match": "4",
+   "mismatch": "6",
+   "observed_ratio": "59%"
+  },
+  "certified": false
+ },
+ "provenance": {
+  "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
+  "texture_pixels_from": [
+   "procedural tiling textures generated by scripts/release/clean_materials.py (no photo pixels); slot colours = authored colours + colour statistics of KOGL1 drone bake / registered photos (numbers only)"
+  ],
+  "restricted_source_rgb_embedded": false,
+  "official_vr_used_as_statistic_only": false,
+  "viewer_rev": "1150",
+  "source_sha256_lod0": "804023142f3039d17a8cb331ddf58e16331afbfa90e13334617816e61fd4815e",
+  "bake_snapshot": "c274f8662f196ffa",
+  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
+  "bake_parent_geometry_sha256": "b618641c6a33300eece52415a9bfd2de224266de31a418eac2743692e7c16432",
+  "live_geometry_sha256": "08433526016f15fa83bcaf447c7a748f823320a986eb17b9c7bc5f7cc48d656c",
+  "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
+  "sources": [
+   {
+    "url": "https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf",
+    "label": "DGIST 공식 자료(캠퍼스 안내·브로슈어 PDF)",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   },
+   {
+    "url": "https://keid-or-kr-attachments-prod.s3.eu-central-1.amazonaws.com/e3814243-e16e-496d-a0f7-9b58344e1421.%5BDGIST%5D2025%20GRADUATE%20ADMISSIONS%20GUIDE%20FOR%20INTERNATIONAL%20STUDENTS.pdf",
+    "label": "DGIST 대학원 모집요강 PDF",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   },
+   {
+    "url": "https://www.data.go.kr/data/15044720/fileData.do",
+    "label": "국토교통부 건축HUB 건축물대장 표제부",
+    "license": "공공데이터(이용허락범위 제한 없음)",
+    "class": "A"
+   },
+   {
+    "url": "https://egis.me.go.kr/",
+    "label": "기후에너지환경부 세분류 토지피복도",
+    "license": "KOGL Type 1",
+    "class": "A"
+   },
+   {
+    "url": "https://www.dgist.ac.kr/cyber/tour/json/data.json",
+    "label": "DGIST 공식 사이버투어(사진·VR)",
+    "license": "DGIST 저작물 — 이용 허락 미확인",
+    "class": "R"
+   }
+  ],
+  "license_class": "A",
+  "license_class_ko": "재배포 가능(출처 표시)"
+ },
+ "exported": "2026-11-26T16:37:39+09:00",
+ "style": "clean",
+ "clean_materials": {
+  "generator": "scripts/release/clean_materials.py",
+  "source_geometry_sha256": "08433526016f15fa83bcaf447c7a748f823320a986eb17b9c7bc5f7cc48d656c",
+  "geometry_digest": "2436889eeaaacc4fb1bbce572ddad1c271e843ca6307dcd4e7237847c7cc6d7f",
+  "texture_bytes": 771349,
+  "classes_m2": {
+   "brick": 219.7,
+   "cladding": 402.4,
+   "concrete": 2753.1,
+   "dark": 387.5,
+   "glass": 6359.7,
+   "green": 2276.7,
+   "keep": 7.3,
+   "metal": 6977.7,
+   "roofmetal": 597.6,
+   "spandrel": 42.0,
+   "wood": 202.6
+  },
+  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+ }
+}

@@ -1,0 +1,314 @@
+// DGIST campus 3D interim viewer — static files only (no server API, no external CDN).
+// Reads ../index.json, places each building module at its translation (glTF frame: X east, Y height, Z south).
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const ROOT = new URL('../', import.meta.url);
+const q = new URLSearchParams(location.search);
+const lite = q.get('lite') === '1' || q.get('lod') === '1';
+const $ = id => document.getElementById(id);
+const canvas = $('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: q.has('capture'), powerPreference: 'high-performance' });
+renderer.setPixelRatio(lite ? 1 : Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = q.get('tm') === 'neutral' ? THREE.NeutralToneMapping : THREE.ACESFilmicToneMapping; renderer.info.autoReset = false;
+renderer.shadowMap.enabled = !lite; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, 1, 1, 20000);
+const labels = new CSS2DRenderer(); labels.domElement.style.cssText = 'position:fixed;inset:0;pointer-events:none';
+document.body.appendChild(labels.domElement);
+
+const idx = await (await fetch(new URL('index.json', ROOT), { cache: 'no-cache' })).json();   // always revalidated; every file below carries ?v=<content hash>
+const withV = (rel, v) => v ? `${rel}?v=${v}` : rel;
+
+// ---- sky, sun, image-based light ----
+const az = THREE.MathUtils.degToRad(+(q.get('az') ?? idx.sun?.azimuth_deg ?? 222)), el = THREE.MathUtils.degToRad(+(q.get('el') ?? idx.sun?.elevation_deg ?? 40));
+const sunDir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), -Math.cos(az) * Math.cos(el)); // azimuth from north, clockwise
+const HORIZON = new THREE.Color(0xd3e3f0), ZENITH = new THREE.Color(0x3f7fcf), HAZE = new THREE.Color(0xc4d6e6);
+function skyMaterial() {
+  return new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false,
+    uniforms: { top: { value: ZENITH }, hor: { value: HORIZON }, low: { value: HAZE }, sun: { value: sunDir } },
+    vertexShader: 'varying vec3 d; void main(){ d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `uniform vec3 top, hor, low, sun; varying vec3 d;
+      void main(){ vec3 n = normalize(d); float h = n.y;
+        vec3 c = h > 0.0 ? mix(hor, top, pow(h, 0.55)) : mix(hor, low, clamp(-h * 6.0, 0.0, 1.0));
+        float s = max(dot(n, sun), 0.0); c += vec3(1.0, 0.93, 0.8) * (pow(s, 900.0) * 6.0 + pow(s, 24.0) * 0.16 + pow(s, 4.0) * 0.05);
+        gl_FragColor = vec4(c, 1.0);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }` });
+}
+const sky = new THREE.Mesh(new THREE.SphereGeometry(15000, 32, 16), skyMaterial()); sky.frustumCulled = false; sky.renderOrder = -1; scene.add(sky);
+// o36_light: image-based light from a CC0 sky HDRI (viewer/env/sky-1k.hdr, sun disk removed — the DirectionalLight is the sun),
+// lower hemisphere = sunlit ground (bounce light onto shaded walls), rebuilt after a WebGL context loss (headless Chromium and some GPUs drop the
+// first context once; the PMREM render target was lost and shaded walls went black). Values matched to photos (review o36_light): sunlit white stone ~226, shaded ~155 sRGB.
+// Tuning for tests only: ?exp= ?envI= ?sun= ?rho= ?tm=neutral ?env=proc
+const LIGHT = { exp: +(q.get('exp') ?? 0.75), envI: +(q.get('envI') ?? 0.8), sun: +(q.get('sun') ?? 2.8), rho: +(q.get('rho') ?? 0.3), hemi: +(q.get('hemi') ?? 0),
+  ground: (q.get('gt') || '1.06,1.0,0.86').split(',').map(Number), sky: q.get('env') !== 'proc' };
+renderer.toneMappingExposure = LIGHT.exp;
+const ENV_URL = 'viewer/env/sky-1k.hdr?v=d4e151b579a2';
+let skyTex = null;
+function procEnv(pm) { const es = new THREE.Scene(); es.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), skyMaterial()));
+  const g = new THREE.Mesh(new THREE.CircleGeometry(50, 24), new THREE.MeshBasicMaterial({ color: 0x8f957e })); g.rotation.x = -Math.PI / 2; g.position.y = -4; es.add(g);
+  return pm.fromScene(es, 0.02).texture; }
+function buildEnv() {
+  const pm = new THREE.PMREMGenerator(renderer), old = scene.environment;
+  scene.environment = skyTex ? pm.fromEquirectangular(skyTex).texture : procEnv(pm); pm.dispose(); if (old) old.dispose();
+  // the HDRI sun sits at u = 0.5 (+X); turn it to the viewer's sun azimuth
+  scene.environmentRotation.set(0, skyTex ? -Math.atan2(sunDir.z, sunDir.x) : 0, 0); renderer.shadowMap.needsUpdate = true;
+}
+function fillGround(t) {   // radiance of sunlit ground in sky-map units (horizontal sky irradiance = pi there, scaled by envI at render time)
+  const d = t.image.data, w = t.image.width, h = t.image.height, Lg = LIGHT.rho * (LIGHT.sun * Math.max(sunDir.y, 0) / LIGHT.envI + Math.PI) / Math.PI;
+  const hor = [0, 0, 0]; for (let x = 0; x < w; x++) for (let k = 0; k < 3; k++) hor[k] += d[((h / 2 - 1) * w + x) * 4 + k] / w;
+  for (let r = h / 2; r < h; r++) { const f = Math.min(1, (r - h / 2 + 0.5) / (h * 3 / 180));
+    for (let x = 0; x < w; x++) for (let k = 0; k < 3; k++) d[(r * w + x) * 4 + k] = hor[k] * (1 - f) + Lg * LIGHT.ground[k] * f; }
+  t.needsUpdate = true;
+}
+buildEnv();
+canvas.addEventListener('webglcontextrestored', () => buildEnv());
+const envReady = !LIGHT.sky ? Promise.resolve() : import('three/addons/loaders/HDRLoader.js').then(m => new m.HDRLoader().setDataType(THREE.FloatType).loadAsync(new URL(ENV_URL, ROOT).href))
+  .then(t => { stat.req++; t.mapping = THREE.EquirectangularReflectionMapping; fillGround(t); skyTex = t; buildEnv(); })
+  .catch(e => { stat.errors.push('env ' + e); });
+scene.environmentIntensity = LIGHT.envI;
+scene.fog = new THREE.FogExp2(HORIZON.getHex(), 0.00019);
+if (LIGHT.hemi) scene.add(new THREE.HemisphereLight(0xcfe0f5, 0x7b7462, LIGHT.hemi));
+const sun = new THREE.DirectionalLight(0xfff1dc, LIGHT.sun); sun.castShadow = !lite;
+const SC = new THREE.Vector3(70, 60, 190); sun.position.copy(SC).addScaledVector(sunDir, 1500); sun.target.position.copy(SC);
+Object.assign(sun.shadow.camera, { left: -820, right: 820, top: 820, bottom: -820, near: 100, far: 3200 });
+sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.35; sun.shadow.radius = 3;
+scene.add(sun, sun.target);
+const shadowDirty = () => { renderer.shadowMap.needsUpdate = true; };
+
+// ---- optional ambient occlusion (GTAO) + MSAA: "입체 음영" checkbox or ?ao=1; off by default because it costs about a quarter of the frame rate ----
+let ao = !lite && q.get('ao') === '1', composer = null;
+function buildComposer() {
+  composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }));
+  composer.addPass(new RenderPass(scene, camera));
+  const g = new GTAOPass(scene, camera, 4, 4);
+  g.updateGtaoMaterial({ radius: 3.5, distanceExponent: 1.4, thickness: 1.6, scale: 1.1, samples: 12, distanceFallOff: 1, screenSpaceRadius: false });
+  // ground overlays (roads, paving, water) sit a few cm above the terrain; leave them out of the AO depth/normal pass so they do not self-occlude
+  const ro = g._renderOverride.bind(g);
+  g._renderOverride = (...a) => { const hid = ['roads', 'grounds', 'water'].map(k => groups[k]).filter(x => x && x.visible); hid.forEach(x => { x.visible = false; }); sky.visible = false;
+    try { ro(...a); } finally { hid.forEach(x => { x.visible = true; }); sky.visible = true; } };
+  g.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4, radiusExponent: 1, rings: 2, samples: 12 });
+  g.blendIntensity = 0.7; composer.addPass(g); composer.addPass(new OutputPass());
+  composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(innerWidth, innerHeight);
+}
+
+
+let walk = false, yaw = 0, pitch = 0; const keys = {};
+const orbit = new OrbitControls(camera, canvas); orbit.enableDamping = true; orbit.maxPolarAngle = Math.PI * 0.495; orbit.minDistance = 8; orbit.maxDistance = 5000;
+const loader = new GLTFLoader();
+const stat = { req: 1, bytes: 0, loaded: 0, failed: 0, modules: 0, lod0: 0, t0: performance.now(), errors: [], lite };
+window.__d3 = stat;
+
+// ---- loading progress ----
+const L = idx.layers, sum = a => a.reduce((s, x) => s + (x.bytes || 0), 0);
+const veg = (L.vegetation || []).filter(v => !lite || v.lite !== false);
+const useLandmarks = q.get('landmarks') !== '0' && !lite;
+let total = (L.terrain.bytes || 0) + (L.terrain.backdrop_bytes || 0) + sum(L.roads) + sum(L.grounds) + sum(L.water || []) + sum(veg) + (useLandmarks ? sum(L.landmarks) : 0)
+  + idx.modules.reduce((s, m) => s + (m.lod1_bytes || 0) + (lite ? 0 : m.bytes), 0);
+const bar = $('bar'), barText = $('bartext');
+function progress() {
+  const f = Math.min(1, stat.bytes / Math.max(total, 1)); bar.style.width = (f * 100).toFixed(1) + '%';
+  barText.textContent = stat.done ? '' : `불러오는 중 ${Math.round(f * 100)}% · ${(stat.bytes / 1e6).toFixed(0)} / ${(total / 1e6).toFixed(0)} MB`;
+  if (stat.done) $('load').classList.add('done');
+}
+async function load(rel, v) {
+  const url = new URL(withV(rel, v), ROOT).href; stat.req++;
+  const r = await fetch(url); if (!r.ok) { stat.failed++; throw new Error(`${r.status} ${rel}`); }
+  const buf = await r.arrayBuffer(); stat.bytes += buf.byteLength; progress();
+  const g = await loader.parseAsync(buf, url); stat.loaded++; return g.scene;
+}
+function prep(o, { cast = true, recv = true, offset = 0, env = 1 } = {}) {
+  o.traverse(m => { if (!m.isMesh) return; m.castShadow = cast; m.receiveShadow = recv;
+    for (const mt of [].concat(m.material)) { if (offset) { mt.polygonOffset = true; mt.polygonOffsetFactor = offset; mt.polygonOffsetUnits = offset * 2; }
+      mt.envMapIntensity = env; if (mt.map) mt.map.anisotropy = 8; } });   // note: three r163+ ignores envMapIntensity for materials lit by scene.environment (all layers here) — scene.environmentIntensity rules
+  shadowDirty(); return o;
+}
+const fail = e => { stat.errors.push(String(e)); };
+
+// terrain height (bilinear) for walk mode
+let grid = null;
+function heightAt(e, n) {
+  if (!grid) return 70; const g = grid, fi = (e - g.east0_m) / g.step_m, fj = (n - g.north0_m) / g.step_m;
+  const i = Math.max(0, Math.min(g.cols - 2, Math.floor(fi))), j = Math.max(0, Math.min(g.rows - 2, Math.floor(fj)));
+  const u = Math.min(1, Math.max(0, fi - i)), v = Math.min(1, Math.max(0, fj - j)), H = (jj, ii) => g.data[jj * g.cols + ii];
+  return H(j, i) * (1 - u) * (1 - v) + H(j, i + 1) * u * (1 - v) + H(j + 1, i) * (1 - u) * v + H(j + 1, i + 1) * u * v;
+}
+
+// ---- views ----
+const vbox = $('views');
+const views = Object.fromEntries(idx.views.map(v => [v.id, v]));
+function setView(eye, target, fov) { setWalk(false); camera.fov = fov || 45; camera.updateProjectionMatrix(); camera.position.set(...eye); orbit.target.set(...target); orbit.update(); }
+function go(id, share = true) { const v = views[id]; if (!v) return; setView(v.eye, v.target, v.fov); markView(id); if (share) shareURL({ view: id }); }
+function markView(id) { for (const b of vbox.children) b.classList.toggle('on', b.dataset.view === id); }
+for (const v of idx.views) { const b = document.createElement('button'); b.textContent = v.name; b.dataset.view = v.id; b.onclick = () => go(v.id); vbox.appendChild(b); }
+window.__setView = setView;
+
+// ---- layers ----
+const groups = {}; for (const k of ['buildings', 'trees', 'forest', 'water', 'grounds', 'roads', 'landmarks', 'backdrop']) { groups[k] = new THREE.Group(); groups[k].name = k; scene.add(groups[k]); }
+const tg = L.terrain.height_grid;
+fetch(new URL(withV(tg.file, tg.v), ROOT)).then(r => r.arrayBuffer()).then(b => { stat.req++; grid = { ...tg, data: new Float32Array(b) }; });
+const jobs = [envReady];
+jobs.push(load(L.terrain.glb, L.terrain.v).then(o => scene.add(prep(o, { cast: false, env: 0.6 }))));
+if (L.terrain.backdrop) jobs.push(load(L.terrain.backdrop, L.terrain.backdrop_v).then(o => groups.backdrop.add(prep(o, { cast: false, recv: false, env: 0.6 }))).catch(fail));
+for (const r of L.roads) jobs.push(load(r.glb, r.v).then(o => groups.roads.add(prep(o, { cast: false, offset: -2 }))).catch(fail));
+for (const g of L.grounds) jobs.push(load(g.glb, g.v).then(o => groups.grounds.add(prep(o, { cast: false, offset: -3 }))).catch(fail));
+for (const w of L.water || []) jobs.push(load(w.glb, w.v).then(o => { prep(o, { cast: false, offset: -1, env: 1.4 }); groups.water.add(o); }).catch(fail));
+for (const v of veg) jobs.push(load(v.glb, v.v).then(o => groups[v.kind === 'forest' ? 'forest' : 'trees'].add(prep(o, { recv: v.kind !== 'forest', env: 0.7 }))).catch(fail));
+
+// buildings: LOD1 first (light), then LOD0 nearest-first
+const cam0 = (q.get('cam') || '').split(',').map(Number);
+if (cam0.length >= 6 && cam0.every(Number.isFinite)) setView(cam0.slice(0, 3), cam0.slice(3, 6), cam0[6] || 45); else go(views[q.get('view')] ? q.get('view') : 'overview', false);
+const mods = idx.modules.map(m => ({ ...m, holder: new THREE.Group() }));
+for (const m of mods) {
+  m.holder.position.set(...m.translation); m.holder.name = m.id; groups.buildings.add(m.holder);
+  const div = document.createElement('div'); div.className = 'lbl';
+  div.innerHTML = `<b>${m.id}</b> ${m.name}`; m.div = div;
+  m.label = new CSS2DObject(div); m.label.position.set(0, (m.height_m || 20) + 5, 0); m.label.center.set(0.5, 1); m.label.visible = false; m.holder.add(m.label);
+  m.lw = 14 + 7.5 * (m.id.length + 1) + 12.5 * m.name.length;
+}
+const setModel = (m, o) => { m.holder.children.filter(c => c !== m.label).forEach(c => m.holder.remove(c)); m.holder.add(prep(o, { env: 1.35 })); };   // glass is metallic: needs the sky reflection
+await Promise.all(mods.filter(m => m.lod1).map(m => load(m.lod1, m.lod1_v).then(o => { if (!m.full) setModel(m, o); }).catch(fail)));
+const order = [...mods].sort((a, b) => camera.position.distanceTo(a.holder.position) - camera.position.distanceTo(b.holder.position));
+let next = 0;
+async function worker() { while (!lite && next < order.length) { const m = order[next++];
+  try { const o = await load(m.lod0, m.v); m.full = true; setModel(m, o); stat.lod0++; } catch (e) { fail(e); } } }
+jobs.push(worker(), worker(), worker(), worker());
+if (useLandmarks) for (const l of L.landmarks) jobs.push(load(l.glb, l.v).then(o => groups.landmarks.add(prep(o))).catch(fail));
+Promise.all(jobs).then(() => { stat.done = true; stat.loadSeconds = (performance.now() - stat.t0) / 1000; shadowDirty(); progress(); });
+
+// ---- UI ----
+let showLabels = q.get('labels') === '1';
+if (q.get('ui') === '0') document.body.classList.add('noui');
+if (ao) buildComposer();
+const toggles = [['labels', '건물 이름', () => showLabels, v => { showLabels = v; }], ['ao', '입체 음영', () => ao, v => { ao = v; if (v && !composer) buildComposer(); }], ['trees', '나무', null], ['forest', '숲', null], ['water', '수면', null],
+  ['grounds', '지상부', null], ['landmarks', '조형물', null], ['backdrop', '배경 지형', null]];
+for (const [id, name, get, set] of toggles) {
+  const lab = document.createElement('label'), cb = document.createElement('input'); cb.type = 'checkbox'; cb.id = 't-' + id;
+  cb.checked = get ? get() : q.get(id) !== '0'; if (!get) groups[id].visible = cb.checked;
+  cb.onchange = () => { if (set) set(cb.checked); else { groups[id].visible = cb.checked; shadowDirty(); } };
+  lab.append(cb, name); $('toggles').appendChild(lab);
+}
+$('lite').textContent = lite ? '전체 품질로 보기' : '가벼운 모드';
+$('lite').onclick = () => { const u = new URL(location.href); if (lite) { u.searchParams.delete('lite'); u.searchParams.delete('lod'); } else u.searchParams.set('lite', '1'); location.href = u.href; };
+
+// walk mode
+function setWalk(on) {
+  const was = walk; walk = on; if (was !== on) shareURL({ walk: on ? '1' : null }); orbit.enabled = !on; $('mode').textContent = on ? '궤도 모드로' : '걷기 모드';
+  if (on) { camera.fov = 60; camera.updateProjectionMatrix(); const d = new THREE.Vector3(); camera.getWorldDirection(d); yaw = Math.atan2(-d.x, -d.z); pitch = 0;
+    const p = camera.position; if (p.y - heightAt(p.x, -p.z) > 3) { const t = orbit.target; p.set(t.x, 0, t.z); } }
+}
+$('mode').onclick = () => setWalk(!walk);
+addEventListener('keydown', e => { keys[e.code] = true; if (e.code === 'Escape') select(null); });
+addEventListener('keyup', e => { keys[e.code] = false; if (walk && /^Key[WASD]$/.test(e.code)) shareCam(); });
+let drag = null;
+canvas.addEventListener('pointerdown', e => { if (walk) drag = [e.clientX, e.clientY]; });
+addEventListener('pointerup', () => { if (walk && drag) shareCam(); drag = null; });
+addEventListener('pointermove', e => { if (!walk || !drag) return; yaw -= (e.clientX - drag[0]) * 0.004; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - drag[1]) * 0.004)); drag = [e.clientX, e.clientY]; });
+
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); if (composer) composer.setSize(w, h); labels.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+// labels: nearest first, hide any that would overlap one already placed
+const pv = new THREE.Vector3();
+function layoutLabels() {
+  if (!showLabels) { for (const m of mods) m.label.visible = m === sel; return; }
+  const w = innerWidth, h = innerHeight, placed = [], c = [];
+  for (const m of mods) { pv.set(m.translation[0], m.translation[1] + (m.height_m || 20) + 5, m.translation[2]); const dist = camera.position.distanceTo(pv); pv.project(camera);
+    if (pv.z > 1 || Math.abs(pv.x) > 1.05 || Math.abs(pv.y) > 1.05) { m.label.visible = false; continue; } c.push([dist, m, (pv.x + 1) * w / 2, (1 - pv.y) * h / 2]); }
+  c.sort((a, b) => a[0] - b[0]);
+  for (const [, m, x, y] of c) { const r = [x - m.lw / 2 - 4, y - 24, x + m.lw / 2 + 4, y + 2];
+    const hit = m !== sel && placed.some(p => r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1]); m.label.visible = !hit; if (!hit) placed.push(r); }
+}
+
+// ---- shareable address: ?view=<id> for a preset, ?cam=x,y,z,tx,ty,tz[,fov] for any camera, &walk=1, &b=<building> ----
+function shareURL(patch) {
+  const u = new URL(location.href);
+  for (const [k, v] of Object.entries(patch)) { if (v == null) u.searchParams.delete(k); else u.searchParams.set(k, v); }
+  if ('view' in patch && patch.view) u.searchParams.delete('cam');
+  if ('cam' in patch && patch.cam) u.searchParams.delete('view');
+  u.searchParams.delete('capture'); history.replaceState(null, '', u.href.replace(/%2C/g, ','));
+}
+const r1 = x => Math.round(x * 10) / 10, dv = new THREE.Vector3();
+function camString() {
+  let t = orbit.target; if (walk) { camera.getWorldDirection(dv); t = dv.multiplyScalar(10).add(camera.position); }
+  return [...camera.position.toArray(), ...t.toArray()].map(r1).join(',') + (camera.fov !== 45 ? ',' + r1(camera.fov) : '');
+}
+function shareCam() { markView(null); shareURL({ view: null, cam: camString() }); }
+let camAtStart = '', shareT = 0;   // share only real camera moves (a plain click also fires start/end); wait for damping to settle
+orbit.addEventListener('start', () => { camAtStart = camString(); });
+orbit.addEventListener('end', () => { clearTimeout(shareT); shareT = setTimeout(() => { if (camString() !== camAtStart) shareCam(); }, 700); });
+$('share').onclick = async () => { shareCam(); let ok = false; try { await navigator.clipboard.writeText(location.href); ok = true; } catch (e) { }
+  if (!ok) prompt('이 주소를 복사하세요', location.href); $('share').textContent = '복사됨'; setTimeout(() => { $('share').textContent = '링크 복사'; }, 1500); };
+if (q.get('walk') === '1') setWalk(true);
+
+// ---- building info (click a building): name, code, audit stages, last geometry change ----
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), bb = new THREE.Box3(), hitP = new THREE.Vector3();
+let sel = null; const selBox = new THREE.Box3Helper(new THREE.Box3(), 0xffc23d); selBox.visible = false; scene.add(selBox);
+const fmtT = t => { const d = new Date(t); return !t || isNaN(d) ? '—' : d.toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }); };
+const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function pick(x, y) {
+  ndc.set(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2); ray.setFromCamera(ndc, camera);
+  const cand = [];
+  for (const m of mods) { bb.setFromObject(m.holder); if (!bb.isEmpty() && ray.ray.intersectBox(bb, hitP)) cand.push([hitP.distanceTo(ray.ray.origin), m]); }
+  cand.sort((a, b) => a[0] - b[0]); let best = null, bd = Infinity;
+  for (const [d, m] of cand) { if (d > bd) break; const h = ray.intersectObject(m.holder, true).find(i => i.object.isMesh); if (h && h.distance < bd) { bd = h.distance; best = m; } }
+  return best;
+}
+function select(m, share = true) {
+  sel = m; const box = $('info');
+  if (share) shareURL({ b: m ? m.id : null });
+  if (!m) { box.classList.remove('show'); selBox.visible = false; stat.selected = null; return; }
+  bb.setFromObject(m.holder); selBox.box.copy(bb); selBox.visible = !bb.isEmpty();
+  const st = m.stages || [];
+  box.innerHTML = `<button id="info-x" title="닫기 (Esc)">✕</button><div class="t"><b>${esc(m.id)}</b> ${esc(m.name)}</div>`
+    + `<div class="r">감사 단계 <b>${m.stages_passed}/${m.stages_total}</b></div><div class="chips">${st.map(([k, ok]) => `<span class="${ok ? 'ok' : 'no'}">${ok ? '✓' : '·'} ${esc(k)}</span>`).join('')}</div>`
+    + `<div class="r">최근 형상 수정 <b>${esc(fmtT(m.updated))}</b></div>`
+    + `<div class="r s">높이 ${m.height_m ?? '—'} m · 삼각형 ${(m.triangles / 1000).toFixed(1)}k · ${(m.bytes / 1e6).toFixed(1)} MB${m.full ? '' : ' · 원거리 모델 표시 중'}</div>`
+    + `<div><button id="info-go">이 건물 보기</button></div>`;
+  box.classList.add('show'); stat.selected = m.id;
+  $('info-x').onclick = () => select(null);
+  $('info-go').onclick = () => { const c = bb.getCenter(new THREE.Vector3()), r = Math.max(30, bb.getSize(new THREE.Vector3()).length() * 0.9);
+    camera.getWorldDirection(dv); dv.y = Math.min(dv.y, -0.35); dv.normalize(); setView(c.clone().addScaledVector(dv, -r).toArray(), c.toArray(), 45); shareCam(); };
+}
+let down = null;
+canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY, performance.now()]; });
+canvas.addEventListener('pointerup', e => { if (!down || e.button !== 0) return; const [x, y, t] = down; down = null;
+  if (Math.hypot(e.clientX - x, e.clientY - y) < 5 && performance.now() - t < 500) select(pick(e.clientX, e.clientY)); });
+window.__pick = (x, y) => { const m = pick(x, y); select(m); return m ? m.id : null; };
+window.__d3mem = () => ({ ...renderer.info.memory, programs: (renderer.info.programs || []).length });
+if (q.get('b')) { const m = mods.find(x => x.id === q.get('b')); if (m) select(m, false); }
+if (idx.generated) $('upd').textContent = '미리보기 갱신 ' + fmtT(idx.generated);
+
+const statEl = $('stat'); let last = performance.now(), frames = 0, fpsT = last, slow = 0, tick = 0;
+renderer.setAnimationLoop(() => {
+  const now = performance.now(), dt = Math.min(0.1, (now - last) / 1000); last = now; frames++;
+  if (walk) {
+    const sp = (keys.ShiftLeft || keys.ShiftRight ? 12 : 4) * dt, f = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), r = new THREE.Vector3(-f.z, 0, f.x);
+    if (keys.KeyW) camera.position.addScaledVector(f, sp); if (keys.KeyS) camera.position.addScaledVector(f, -sp);
+    if (keys.KeyD) camera.position.addScaledVector(r, sp); if (keys.KeyA) camera.position.addScaledVector(r, -sp);
+    camera.position.y = heightAt(camera.position.x, -camera.position.z) + 1.6;
+    camera.rotation.set(pitch, yaw, 0, 'YXZ');
+  } else orbit.update();
+  const agl = Math.max(1.5, camera.position.y - heightAt(camera.position.x, -camera.position.z));
+  const near = Math.min(30, Math.max(0.4, agl * 0.04)); if (Math.abs(near - camera.near) > camera.near * 0.2) { camera.near = near; camera.updateProjectionMatrix(); }
+  sky.position.copy(camera.position);
+  renderer.info.reset();
+  if (ao && composer) composer.render(); else renderer.render(scene, camera);
+  if (tick++ % 6 === 0) layoutLabels();
+  labels.render(scene, camera);
+  if (now - fpsT > 1000) { stat.fps = frames * 1000 / (now - fpsT); frames = 0; fpsT = now; stat.triangles = renderer.info.render.triangles; stat.calls = renderer.info.render.calls;
+    statEl.textContent = `건물 ${mods.length}동${lite ? ' (가벼운 모델)' : ` (상세 ${stat.lod0}/${mods.length})`} · ${stat.fps.toFixed(0)} fps · 삼각형 ${(stat.triangles / 1e6).toFixed(2)}M${stat.errors.length ? ' · 오류 ' + stat.errors.length : ''}`;
+    stat.ao = ao;
+    if (stat.done && !lite) { slow = stat.fps < 24 ? slow + 1 : 0;
+      if (slow === 3 && ao && !q.has('ao')) { ao = false; $('t-ao').checked = false; slow = 0; }   // drop AO first
+      else if (slow === 5) $('hint').classList.add('show'); } }
+});
