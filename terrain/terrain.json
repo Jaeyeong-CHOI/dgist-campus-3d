@@ -31,16 +31,16 @@
   "mid_m_per_px": 1.362,
   "far_m_per_px": 5.859
  },
- "height_source": "GEDTM30 (CC BY 4.0) + drone-DTM correction fields (2024 DGIST drone footage, KOGL type 1)",
+ "height_source": "GEDTM30 (CC BY 4.0) + drone-DTM correction fields (2024 DGIST drone footage, KOGL type 1) = b17 v7; + o45 building-foot platforms (flat apron at the ground-floor level, 1:3 banks) where photos/roadview show the terrain grid was too high",
  "colour": "procedural: 2025 land-cover map classes (KOGL type 1) rasterised to clean per-class colours with low-frequency variation; Sentinel-2 L2A 2026-06-12 is used only as a subtle local brightness modulation and, beyond the land-cover map extent, to choose the class palette (Contains modified Copernicus Sentinel data 2026). No aerial or satellite photo pixels are pasted as texture.",
  "height_grid": {
   "file": "height-grid.f32",
   "dtype": "float32 little-endian",
-  "rows": 55,
-  "cols": 60,
+  "rows": 433,
+  "cols": 473,
   "east0_m": -632.8125,
   "north0_m": -843.75,
-  "step_m": 23.4375,
+  "step_m": 2.9296875,
   "row0": "south",
   "interp": "bilinear"
  }

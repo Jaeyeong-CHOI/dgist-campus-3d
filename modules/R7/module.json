@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "933221b4ebe86fa379ea97b7e05de5f00e6a49990ec22f972625b7a0470fcd0a",
-   "bytes": 2167064,
+   "sha256": "a94f80c1b80170ea9a90a8f64ba7193554580597208e9dced5544ba3ac76ff2e",
+   "bytes": 2167060,
    "triangles": 13788,
    "materials": 42,
    "textures": 13,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "077b3c1bf8e37adcff20eac6f995b8b4dce1853a18332c66bc57aa7db5305e1f",
+   "sha256": "dac5317f55cafeb0d6a4e2147f148cc9bb852debba1c4fdc83bf02f964248e69",
    "bytes": 22804,
    "triangles": 338,
    "roundtrip_max_error_m": 1.8310546892053026e-06,
@@ -195,15 +195,15 @@
  ],
  "footprint_source": "MCEE EGIS landcover 2025",
  "quality": {
-  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
    "매스": "미통과/근거 부족",
    "주요 입면(창)": "통과",
-   "전 면 디테일": "미통과/근거 부족",
+   "전 면 디테일": "통과",
    "색 ΔE≤8": "미통과/근거 부족",
    "★ 종합": "미통과/근거 부족"
   },
-  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-26T16:14+09:00 (all_facade_detail: STATUS/o30_judge.md)",
   "last_geometry_round": "o21_rfaces",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
@@ -211,13 +211,14 @@
    "audit_loop": "STATUS/r7-campus-audit.md",
    "dashboard": "review/r7/campus/audit/",
    "criteria": "agents/r7/CAMPUS-R7.md (★)",
-   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)",
+   "stage_overrides": "scripts/release/quality_overrides.json"
   },
-  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
    "mass": false,
    "main_facade": true,
-   "all_facade_detail": false,
+   "all_facade_detail": true,
    "colour_dE_le_8": false,
    "star_overall": false
   },
@@ -236,7 +237,18 @@
    "mismatch": "3",
    "observed_ratio": "33%"
   },
-  "certified": false
+  "certified": false,
+  "stage_overrides": [
+   {
+    "stage": "all_facade_detail",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o30_judge.md",
+    "judged_on": "2026-11-26T16:14+09:00",
+    "note": "o30 북면 7면 독립 확인 — 첫 3단계 확정"
+   }
+  ]
  },
  "provenance": {
   "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
@@ -246,9 +258,9 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "449c5c0a788142b28e0f0c2abf4387f25a3c8e7c1e2b71b75616d845792261c9",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
+  "source_sha256_lod0": "056621cd7117c5d6e92532c2d0b3d750239dff16faa441d97304784c5303724c",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
   "bake_parent_geometry_sha256": "c4cb47e28d6e59d7130857d55360c487266974764d1d4a58467c228795d60851",
   "live_geometry_sha256": "c4cb47e28d6e59d7130857d55360c487266974764d1d4a58467c228795d60851",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
@@ -287,7 +299,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:37:39+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

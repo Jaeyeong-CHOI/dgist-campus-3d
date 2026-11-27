@@ -24,13 +24,13 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "sha256": "e5e757162ca7f56e99e72ac05ce22b0cf86eafd044e90f37eeb69b9eb97921d1",
-   "bytes": 2624728,
-   "triangles": 16613,
-   "materials": 48,
-   "textures": 18,
-   "images": 18,
-   "primitives": 89,
+   "sha256": "e760fde27d1e0c9b6c5984e5fb48ef61f2d811bad157e37e6118a992775d65cb",
+   "bytes": 3374376,
+   "triangles": 29243,
+   "materials": 81,
+   "textures": 19,
+   "images": 19,
+   "primitives": 109,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -38,7 +38,7 @@
   },
   "lod1": {
    "file": "E1.lod1.glb",
-   "sha256": "fa866ee58e1963934215aa1e3b0772985f401902b5eae964ccb6a535be628a38",
+   "sha256": "70decca3d3e421a408cf804c1be5a8a6937a314e04269955008095a1dd2892b9",
    "bytes": 19212,
    "triangles": 144,
    "roundtrip_max_error_m": 1.5258789289873675e-06,
@@ -97,7 +97,7 @@
     -41.556
    ],
    [
-    61.963,
+    66.003,
     53.523,
     42.77
    ]
@@ -109,7 +109,7 @@
     116.164
    ],
    [
-    -277.687,
+    -273.647,
     123.5,
     200.49
    ]
@@ -147,30 +147,31 @@
  ],
  "footprint_source": "OpenStreetMap",
  "quality": {
-  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
-   "매스": "미통과/근거 부족",
+   "매스": "통과",
    "주요 입면(창)": "통과",
-   "전 면 디테일": "미통과/근거 부족",
-   "색 ΔE≤8": "미통과/근거 부족",
+   "전 면 디테일": "통과",
+   "색 ΔE≤8": "통과",
    "★ 종합": "미통과/근거 부족"
   },
-  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o21_rfaces",
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-27T06:40+09:00 (mass: STATUS/o120_judge17.md, all_facade_detail: STATUS/o144_judge24.md; STATUS/o102_judge13.md, colour_dE_le_8: STATUS/o97_e1final.md; STATUS/o102_judge13.md)",
+  "last_geometry_round": "o174_finish",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
    "audit_loop": "STATUS/r7-campus-audit.md",
    "dashboard": "review/r7/campus/audit/",
    "criteria": "agents/r7/CAMPUS-R7.md (★)",
-   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)",
+   "stage_overrides": "scripts/release/quality_overrides.json"
   },
-  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
-   "mass": false,
+   "mass": true,
    "main_facade": true,
-   "all_facade_detail": false,
-   "colour_dE_le_8": false,
+   "all_facade_detail": true,
+   "colour_dE_le_8": true,
    "star_overall": false
   },
   "stage_definitions": {
@@ -188,7 +189,36 @@
    "mismatch": "1",
    "observed_ratio": "44%"
   },
-  "certified": false
+  "certified": false,
+  "stage_overrides": [
+   {
+    "stage": "mass",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o120_judge17.md",
+    "judged_on": "2026-11-27T05:07+09:00",
+    "note": "o120 탑 이동 뒤 독립 3계열 재확정(o111 해제 후)"
+   },
+   {
+    "stage": "all_facade_detail",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o144_judge24.md; STATUS/o102_judge13.md",
+    "judged_on": "2026-11-27T06:40+09:00",
+    "note": "o144 독립 판정: 관측 가능 6면 모두 일치, 불일치 0, 관측 불가 3(N-1·E-2·E-3) — R7(o30) 규약, 관측 비율 6/9=67%"
+   },
+   {
+    "stage": "colour_dE_le_8",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o97_e1final.md; STATUS/o102_judge13.md",
+    "judged_on": "2026-11-27T02:54+09:00",
+    "note": "o97 ①5.92 ②4.65 ③ 후보 → o102 독립 판정 유지(독립 양지 4장 중앙 1.89)"
+   }
+  ]
  },
  "provenance": {
   "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
@@ -198,11 +228,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "7e64630de7346400f12f2352bcb472a7a1db6e0f63dd2657566cf21c172683ff",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
-  "bake_parent_geometry_sha256": "1089f3f38ce1edcd276a1b5255a9c315333f8d44306b9a1e82627ba2dba8f694",
-  "live_geometry_sha256": "1089f3f38ce1edcd276a1b5255a9c315333f8d44306b9a1e82627ba2dba8f694",
+  "source_sha256_lod0": "2ae317caec245038b229b6c4516b0eab4ff287b72dd4de15d342559768149ffd",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
+  "bake_parent_geometry_sha256": "e03c8dacdec9df6a6e33999a42bf4b0dd077909e66927a080e521f7f24e8aa81",
+  "live_geometry_sha256": "e03c8dacdec9df6a6e33999a42bf4b0dd077909e66927a080e521f7f24e8aa81",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -239,25 +269,26 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "1089f3f38ce1edcd276a1b5255a9c315333f8d44306b9a1e82627ba2dba8f694",
-  "geometry_digest": "a4c683b3c3945f487ec1a82dcb799fb5c15762e6342b804729ce6def37413371",
-  "texture_bytes": 1000872,
+  "source_geometry_sha256": "e03c8dacdec9df6a6e33999a42bf4b0dd077909e66927a080e521f7f24e8aa81",
+  "geometry_digest": "517a20495d78df7b14a0b842501f2b70fe3afb3e690411e7ec7f927de84a1fe9",
+  "texture_bytes": 1002168,
   "classes_m2": {
-   "concrete": 344.6,
-   "glass": 7105.3,
-   "green": 2065.7,
-   "joint": 0.0,
+   "concrete": 345.8,
+   "glass": 7252.1,
+   "green": 2170.4,
+   "joint": 7.0,
    "keep": 89.7,
    "louver": 11.3,
-   "metal": 1241.1,
-   "panel": 9235.0,
-   "pv": 182.6,
-   "roof": 4891.6,
-   "spandrel": 376.7,
+   "metal": 2459.6,
+   "panel": 10444.8,
+   "pv": 167.8,
+   "roof": 4901.9,
+   "roofmetal": 0,
+   "spandrel": 394.6,
    "stone": 4917.0,
    "wood": 124.2
   },

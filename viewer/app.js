@@ -2,6 +2,7 @@
 // Reads ../index.json, places each building module at its translation (glTF frame: X east, Y height, Z south).
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';   // o55_texmem: KHR_texture_basisu (non-module layers), transcoder bundled in viewer/lib
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -48,12 +49,16 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(15000, 32, 16), skyMaterial(
 // o36_light: image-based light from a CC0 sky HDRI (viewer/env/sky-1k.hdr, sun disk removed — the DirectionalLight is the sun),
 // lower hemisphere = sunlit ground (bounce light onto shaded walls), rebuilt after a WebGL context loss (headless Chromium and some GPUs drop the
 // first context once; the PMREM render target was lost and shaded walls went black). Values matched to photos (review o36_light): sunlit white stone ~226, shaded ~155 sRGB.
-// Tuning for tests only: ?exp= ?envI= ?sun= ?rho= ?tm=neutral ?env=proc
-const LIGHT = { exp: +(q.get('exp') ?? 0.75), envI: +(q.get('envI') ?? 0.8), sun: +(q.get('sun') ?? 2.8), rho: +(q.get('rho') ?? 0.3), hemi: +(q.get('hemi') ?? 0),
+// Tuning for tests only: ?exp= ?envI= ?sun= ?rho= ?tm=neutral ?env=proc ?sc= ?et= ?gE=
+// o64_light: neutral white balance — the CC0 sky map is cyan-blue, so every grey wall read blue (photos b* +2.5, render -4.1). The sky light is tinted
+// (et, luminance kept) and the sun is a little warmer (sc, intensity raised to keep its luminance); the visible sky stays blue. Glass gets its own
+// environment strength (gE; three r163+ only honours envMapIntensity when the material carries its own envMap). Values: review o64_light.
+const LIGHT = { exp: +(q.get('exp') ?? 0.75), envI: +(q.get('envI') ?? 0.8), sun: +(q.get('sun') ?? 3.3), rho: +(q.get('rho') ?? 0.3), hemi: +(q.get('hemi') ?? 0),
+  sc: q.get('sc') ?? '#ffdcb8', et: (q.get('et') || '1.125,0.987,0.764').split(',').map(Number), gE: +(q.get('gE') ?? 1.1), fogc: q.get('fogc') ?? '',
   ground: (q.get('gt') || '1.06,1.0,0.86').split(',').map(Number), sky: q.get('env') !== 'proc' };
 renderer.toneMappingExposure = LIGHT.exp;
 const ENV_URL = 'viewer/env/sky-1k.hdr?v=d4e151b579a2';
-let skyTex = null;
+let skyTex = null; const GLASS = new Set();
 function procEnv(pm) { const es = new THREE.Scene(); es.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), skyMaterial()));
   const g = new THREE.Mesh(new THREE.CircleGeometry(50, 24), new THREE.MeshBasicMaterial({ color: 0x8f957e })); g.rotation.x = -Math.PI / 2; g.position.y = -4; es.add(g);
   return pm.fromScene(es, 0.02).texture; }
@@ -62,7 +67,9 @@ function buildEnv() {
   scene.environment = skyTex ? pm.fromEquirectangular(skyTex).texture : procEnv(pm); pm.dispose(); if (old) old.dispose();
   // the HDRI sun sits at u = 0.5 (+X); turn it to the viewer's sun azimuth
   scene.environmentRotation.set(0, skyTex ? -Math.atan2(sunDir.z, sunDir.x) : 0, 0); renderer.shadowMap.needsUpdate = true;
+  for (const mt of GLASS) { mt.envMap = scene.environment; mt.envMapRotation.copy(scene.environmentRotation); }
 }
+function tintSky(t) { const d = t.image.data, n = t.image.width * t.image.height / 2; for (let i = 0; i < n; i++) for (let k = 0; k < 3; k++) d[i * 4 + k] *= LIGHT.et[k]; }
 function fillGround(t) {   // radiance of sunlit ground in sky-map units (horizontal sky irradiance = pi there, scaled by envI at render time)
   const d = t.image.data, w = t.image.width, h = t.image.height, Lg = LIGHT.rho * (LIGHT.sun * Math.max(sunDir.y, 0) / LIGHT.envI + Math.PI) / Math.PI;
   const hor = [0, 0, 0]; for (let x = 0; x < w; x++) for (let k = 0; k < 3; k++) hor[k] += d[((h / 2 - 1) * w + x) * 4 + k] / w;
@@ -73,12 +80,12 @@ function fillGround(t) {   // radiance of sunlit ground in sky-map units (horizo
 buildEnv();
 canvas.addEventListener('webglcontextrestored', () => buildEnv());
 const envReady = !LIGHT.sky ? Promise.resolve() : import('three/addons/loaders/HDRLoader.js').then(m => new m.HDRLoader().setDataType(THREE.FloatType).loadAsync(new URL(ENV_URL, ROOT).href))
-  .then(t => { stat.req++; t.mapping = THREE.EquirectangularReflectionMapping; fillGround(t); skyTex = t; buildEnv(); })
+  .then(t => { stat.req++; t.mapping = THREE.EquirectangularReflectionMapping; tintSky(t); fillGround(t); skyTex = t; buildEnv(); })
   .catch(e => { stat.errors.push('env ' + e); });
 scene.environmentIntensity = LIGHT.envI;
-scene.fog = new THREE.FogExp2(HORIZON.getHex(), 0.00019);
+scene.fog = new THREE.FogExp2(LIGHT.fogc ? new THREE.Color(LIGHT.fogc).getHex() : HORIZON.getHex(), 0.00019);
 if (LIGHT.hemi) scene.add(new THREE.HemisphereLight(0xcfe0f5, 0x7b7462, LIGHT.hemi));
-const sun = new THREE.DirectionalLight(0xfff1dc, LIGHT.sun); sun.castShadow = !lite;
+const sun = new THREE.DirectionalLight(new THREE.Color(LIGHT.sc), LIGHT.sun); sun.castShadow = !lite;
 const SC = new THREE.Vector3(70, 60, 190); sun.position.copy(SC).addScaledVector(sunDir, 1500); sun.target.position.copy(SC);
 Object.assign(sun.shadow.camera, { left: -820, right: 820, top: 820, bottom: -820, near: 100, far: 3200 });
 sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.35; sun.shadow.radius = 3;
@@ -105,8 +112,29 @@ function buildComposer() {
 let walk = false, yaw = 0, pitch = 0; const keys = {};
 const orbit = new OrbitControls(camera, canvas); orbit.enableDamping = true; orbit.maxPolarAngle = Math.PI * 0.495; orbit.minDistance = 8; orbit.maxDistance = 5000;
 const loader = new GLTFLoader();
+const ktx2 = new KTX2Loader().setTranscoderPath(new URL('viewer/lib/three/examples/jsm/libs/basis/', ROOT).href).detectSupport(renderer);
+{ const init = ktx2.init.bind(ktx2); let p0 = null; ktx2.init = () => p0 || (p0 = (async () => { const gl = renderer.getContext();   // o55_texmem: pick the GPU format at first use, never while the context is lost
+  if (gl.isContextLost()) await new Promise(r => renderer.domElement.addEventListener('webglcontextrestored', () => setTimeout(r, 0), { once: true }));
+  ktx2.detectSupport(renderer); return init(); })()); }   // (extensions read as absent during a context loss -> KTX2Loader would decode to RGBA32)
+loader.setKTX2Loader(ktx2); window.__ktx2 = ktx2;
 const stat = { req: 1, bytes: 0, loaded: 0, failed: 0, modules: 0, lod0: 0, t0: performance.now(), errors: [], lite };
 window.__d3 = stat;
+// o55_texmem: GLBs stay self-contained, but byte-identical embedded images (same clean-material tile in many modules) decode and upload once:
+// every parser's loadImageSource is keyed by a content hash, so all copies share one THREE.Source (three keeps one GL texture per source+params).
+const texShare = new Map(), stat_o55 = { shared: 0, unique: 0 }; stat.textures = stat_o55;
+function h64(buf) { const u = new Uint8Array(buf), n = u.length >> 2, w = new Uint32Array(buf, 0, n); let a = 0x811c9dc5 ^ u.length, b = 0x9747b28c;
+  for (let i = 0; i < n; i++) { const x = w[i]; a = Math.imul(a ^ x, 0x01000193); b = Math.imul(b ^ ((x >>> 13) | (x << 19)), 0x5bd1e995) ^ (b >>> 15); }
+  for (let i = n << 2; i < u.length; i++) { a = Math.imul(a ^ u[i], 0x01000193); b = Math.imul(b ^ u[i], 0x5bd1e995); }
+  return (a >>> 0).toString(16) + '.' + (b >>> 0).toString(16) + '.' + u.length; }
+loader.register(parser => { const orig = parser.loadImageSource;
+  parser.loadImageSource = function (si, ld) {
+    if (this.sourceCache[si] !== undefined) return this.sourceCache[si].then(t => t && t.clone());
+    const def = this.json.images[si]; if (def.bufferView === undefined) return orig.call(this, si, ld);
+    const pr = this.getDependency('bufferView', def.bufferView).then(buf => { const key = h64(buf) + (def.mimeType || ''); let base = texShare.get(key);
+      if (base) { stat_o55.shared++; return base.then(t => { if (!t) return null; const c = t.clone(); c.userData = { ...t.userData }; return c; }); }
+      stat_o55.unique++; delete this.sourceCache[si]; base = orig.call(this, si, ld); texShare.set(key, base); return base; });
+    this.sourceCache[si] = pr; return pr; };
+  return { name: 'D3_o55_shared_images' }; });
 
 // ---- loading progress ----
 const L = idx.layers, sum = a => a.reduce((s, x) => s + (x.bytes || 0), 0);
@@ -126,11 +154,37 @@ async function load(rel, v) {
   const buf = await r.arrayBuffer(); stat.bytes += buf.byteLength; progress();
   const g = await loader.parseAsync(buf, url); stat.loaded++; return g.scene;
 }
-function prep(o, { cast = true, recv = true, offset = 0, env = 1 } = {}) {
+// o83_perf2: identical materials shared across GLBs (one uniform refresh per material), one copy per shader variant, static matrices
+const o83 = { mats: new Map(), key: new WeakMap() }; stat.o83 = { meshes: 0, shared: 0, split: 0, skipped: 0 };
+function o83tex(t) { return 'T' + [t.source && t.source.uuid, t.mapping, t.wrapS, t.wrapT, t.magFilter, t.minFilter, t.anisotropy, t.format, t.type, t.internalFormat,
+  t.colorSpace, t.flipY, t.premultiplyAlpha, t.generateMipmaps, t.unpackAlignment, t.channel, t.offset.x, t.offset.y, t.repeat.x, t.repeat.y, t.rotation,
+  t.center.x, t.center.y, t.matrixAutoUpdate, t.isCompressedTexture ? 1 : 0, t.mipmaps ? t.mipmaps.length : -1].join(','); }
+function o83val(v) { if (v === null || v === undefined || typeof v !== 'object') return typeof v === 'function' ? null : String(v);
+  if (v.isTexture) return o83tex(v); if (v.isColor) return 'C' + v.r + ',' + v.g + ',' + v.b;
+  if (v.isVector2 || v.isVector3 || v.isVector4 || v.isMatrix3 || v.isMatrix4 || v.isEuler) return 'V' + v.toArray().join(',');
+  if (Array.isArray(v)) { const a = v.map(o83val); return a.includes(null) ? null : '[' + a.join(';') + ']'; }
+  try { return 'J' + JSON.stringify(v); } catch (e) { return null; } }
+const O83_SKIP = new Set(['uuid', 'id', 'name', 'userData', '_listeners', 'version']);
+function o83key(mt, c) {
+  if (mt.onBeforeCompile !== THREE.Material.prototype.onBeforeCompile || mt.customProgramCacheKey !== THREE.Material.prototype.customProgramCacheKey) return null;
+  const g = c.geometry, at = g.attributes, glass = GLASS.has(mt), k = [mt.type, glass ? 'GLASS' : '',
+    c.isInstancedMesh ? 'I' + (c.instanceColor ? 'c' : '') + (c.morphTexture ? 'm' : '') : 'M', c.isSkinnedMesh ? 'S' : '', c.isBatchedMesh ? 'B' : '', c.receiveShadow ? 'r' : '',
+    Object.keys(at).sort().map(n => n + at[n].itemSize).join(','), Object.keys(g.morphAttributes).join(','), g.morphTargetsRelative ? 'R' : ''];
+  for (const n of Object.keys(mt).sort()) { if (O83_SKIP.has(n) || (glass && (n === 'envMap' || n === 'envMapRotation'))) continue;
+    const v = o83val(mt[n]); if (v === null) return null; k.push(n + '=' + v); }
+  return k.join('|'); }
+function o83share(o, share) { o.traverse(c => { c.updateMatrix(); c.matrixAutoUpdate = false;   // loaded layers are static (never moved after load)
+  if (!share || !c.isMesh || Array.isArray(c.material)) return; const mt = c.material, k = o83key(mt, c); stat.o83.meshes++;
+  if (k === null) { stat.o83.skipped++; return; }
+  const hit = o83.mats.get(k); if (hit) { if (hit !== mt) { c.material = hit; stat.o83.shared++; } return; }
+  const own = o83.key.get(mt); if (own === undefined) { o83.key.set(mt, k); o83.mats.set(k, mt); return; }
+  const cl = mt.clone(); if (GLASS.has(mt)) GLASS.add(cl); o83.key.set(cl, k); o83.mats.set(k, cl); c.material = cl; stat.o83.split++; }); }
+function prep(o, { cast = true, recv = true, offset = 0, env = 1, glass = false, share = true } = {}) {
   o.traverse(m => { if (!m.isMesh) return; m.castShadow = cast; m.receiveShadow = recv;
     for (const mt of [].concat(m.material)) { if (offset) { mt.polygonOffset = true; mt.polygonOffsetFactor = offset; mt.polygonOffsetUnits = offset * 2; }
-      mt.envMapIntensity = env; if (mt.map) mt.map.anisotropy = 8; } });   // note: three r163+ ignores envMapIntensity for materials lit by scene.environment (all layers here) — scene.environmentIntensity rules
-  shadowDirty(); return o;
+      mt.envMapIntensity = env; if (mt.map) mt.map.anisotropy = 8;
+      if (glass && LIGHT.gE > 0 && mt.metalness === 1 && mt.metalnessMap) { GLASS.add(mt); mt.envMap = scene.environment; mt.envMapRotation.copy(scene.environmentRotation); mt.envMapIntensity = LIGHT.gE; } } });   // note: three r163+ ignores envMapIntensity for materials lit by scene.environment (all layers here) — scene.environmentIntensity rules
+  o83share(o, share); shadowDirty(); return o;   // o83_perf2
 }
 const fail = e => { stat.errors.push(String(e)); };
 
@@ -175,7 +229,8 @@ for (const m of mods) {
   m.label = new CSS2DObject(div); m.label.position.set(0, (m.height_m || 20) + 5, 0); m.label.center.set(0.5, 1); m.label.visible = false; m.holder.add(m.label);
   m.lw = 14 + 7.5 * (m.id.length + 1) + 12.5 * m.name.length;
 }
-const setModel = (m, o) => { m.holder.children.filter(c => c !== m.label).forEach(c => m.holder.remove(c)); m.holder.add(prep(o, { env: 1.35 })); };   // glass is metallic: needs the sky reflection
+const dropModel = o => o.traverse(c => { if (c.geometry) c.geometry.dispose(); for (const mt of c.material ? [].concat(c.material) : []) { for (const k in mt) if (mt[k] && mt[k].isTexture) mt[k].dispose(); mt.dispose(); } });   // o55_texmem: free the LOD1 stand-in (GPU buffers + textures) once LOD0 replaces it
+const setModel = (m, o) => { m.holder.children.filter(c => c !== m.label).forEach(c => { m.holder.remove(c); dropModel(c); }); m.holder.add(prep(o, { env: 1.35, glass: true, share: !!m.full })); };   // glass is metallic: needs the sky reflection
 await Promise.all(mods.filter(m => m.lod1).map(m => load(m.lod1, m.lod1_v).then(o => { if (!m.full) setModel(m, o); }).catch(fail)));
 const order = [...mods].sort((a, b) => camera.position.distanceTo(a.holder.position) - camera.position.distanceTo(b.holder.position));
 let next = 0;
@@ -252,7 +307,7 @@ if (q.get('walk') === '1') setWalk(true);
 
 // ---- building info (click a building): name, code, audit stages, last geometry change ----
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), bb = new THREE.Box3(), hitP = new THREE.Vector3();
-let sel = null; const selBox = new THREE.Box3Helper(new THREE.Box3(), 0xffc23d); selBox.visible = false; scene.add(selBox);
+let sel = null, o83lbl = 8; const selBox = new THREE.Box3Helper(new THREE.Box3(), 0xffc23d); selBox.visible = false; scene.add(selBox);
 const fmtT = t => { const d = new Date(t); return !t || isNaN(d) ? '—' : d.toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }); };
 const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function pick(x, y) {
@@ -304,7 +359,7 @@ renderer.setAnimationLoop(() => {
   renderer.info.reset();
   if (ao && composer) composer.render(); else renderer.render(scene, camera);
   if (tick++ % 6 === 0) layoutLabels();
-  labels.render(scene, camera);
+  o83lbl = (showLabels || sel) ? 8 : Math.max(0, o83lbl - 1); if (o83lbl > 0) labels.render(scene, camera);   // o83_perf2: only while a label can show
   if (now - fpsT > 1000) { stat.fps = frames * 1000 / (now - fpsT); frames = 0; fpsT = now; stat.triangles = renderer.info.render.triangles; stat.calls = renderer.info.render.calls;
     statEl.textContent = `건물 ${mods.length}동${lite ? ' (가벼운 모델)' : ` (상세 ${stat.lod0}/${mods.length})`} · ${stat.fps.toFixed(0)} fps · 삼각형 ${(stat.triangles / 1e6).toFixed(2)}M${stat.errors.length ? ' · 오류 ' + stat.errors.length : ''}`;
     stat.ao = ao;

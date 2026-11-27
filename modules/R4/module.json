@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "R4.glb",
-   "sha256": "1cee8c196ccd31e1775d8c4fea30e3ce3b946355e179d3b110f2da7d8c4797dc",
-   "bytes": 4314404,
-   "triangles": 36163,
-   "materials": 59,
+   "sha256": "6dc4155ac2e343c98d431577983cbe828bdc91fdafd4ce9fd9d1dd3bce8a0f45",
+   "bytes": 5113428,
+   "triangles": 47021,
+   "materials": 64,
    "textures": 15,
    "images": 15,
-   "primitives": 61,
+   "primitives": 68,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "3f059c297620feb50fefcf75a4f75a728306d987c126e73622e314d4f5d586f0",
+   "sha256": "55620837f6e7f3f60b199f5e056ef50b5fa482b68cbae3acb79c77603a463b92",
    "bytes": 27136,
    "triangles": 358,
    "roundtrip_max_error_m": 1.8615722723325234e-06,
@@ -86,24 +86,24 @@
    [
     -37.415,
     -2.63,
-    -16.646
+    -17.308
    ],
    [
     34.314,
-    43.27,
-    22.736
+    43.208,
+    22.877
    ]
   ],
   "bbox_campus_gltf": [
    [
     -9.765,
     73.797,
-    100.234
+    99.572
    ],
    [
     61.964,
-    119.697,
-    139.616
+    119.635,
+    139.757
    ]
   ]
  },
@@ -195,30 +195,31 @@
  ],
  "footprint_source": "MCEE EGIS landcover 2025",
  "quality": {
-  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
    "매스": "통과",
-   "주요 입면(창)": "미통과/근거 부족",
+   "주요 입면(창)": "통과",
    "전 면 디테일": "미통과/근거 부족",
-   "색 ΔE≤8": "통과",
+   "색 ΔE≤8": "미통과/근거 부족",
    "★ 종합": "미통과/근거 부족"
   },
-  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o26_rmass",
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-27T00:32+09:00 (mass: STATUS/o30_judge.md, main_facade: STATUS/o82_judge9.md, colour_dE_le_8: STATUS/o70_colorjudge.md)",
+  "last_geometry_round": "o118_r4silver",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
    "audit_loop": "STATUS/r7-campus-audit.md",
    "dashboard": "review/r7/campus/audit/",
    "criteria": "agents/r7/CAMPUS-R7.md (★)",
-   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)",
+   "stage_overrides": "scripts/release/quality_overrides.json"
   },
-  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
    "mass": true,
-   "main_facade": false,
+   "main_facade": true,
    "all_facade_detail": false,
-   "colour_dE_le_8": true,
+   "colour_dE_le_8": false,
    "star_overall": false
   },
   "stage_definitions": {
@@ -236,7 +237,36 @@
    "mismatch": "1",
    "observed_ratio": "31%"
   },
-  "certified": false
+  "certified": false,
+  "stage_overrides": [
+   {
+    "stage": "mass",
+    "b15": true,
+    "value": true,
+    "changed": false,
+    "evidence": "STATUS/o30_judge.md",
+    "judged_on": "2026-11-26T16:14+09:00",
+    "note": "o30 보류→✅ 경계 IoU .952"
+   },
+   {
+    "stage": "main_facade",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o82_judge9.md",
+    "judged_on": "2026-11-27T00:32+09:00",
+    "note": "o82 북면 연속 발코니 2계열 확정"
+   },
+   {
+    "stage": "colour_dE_le_8",
+    "b15": true,
+    "value": false,
+    "changed": true,
+    "evidence": "STATUS/o70_colorjudge.md",
+    "judged_on": "2026-11-26T23:18+09:00",
+    "note": "o70 새 기준 미충족(①8.73, 측면 녹회색) → 장부 23:2x 해제"
+   }
+  ]
  },
  "provenance": {
   "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
@@ -246,11 +276,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "f06345190ae5b38fccd0654951517ee4e4fdfe2ffd0f60c9d72d3bd66f591611",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
-  "bake_parent_geometry_sha256": "96fc27768d28b72468108d90a14887158ad2a049906866be55777acda868b6a3",
-  "live_geometry_sha256": "96fc27768d28b72468108d90a14887158ad2a049906866be55777acda868b6a3",
+  "source_sha256_lod0": "fafe8dc7a4c7c4ce7bc830da6890aaade22696283996205f8cb9788c068a6058",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
+  "bake_parent_geometry_sha256": "376ba6ec9b25b8c9129259eaa50e16d864b1778046863c9b7f56f3a32e30d7f7",
+  "live_geometry_sha256": "376ba6ec9b25b8c9129259eaa50e16d864b1778046863c9b7f56f3a32e30d7f7",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -287,24 +317,24 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "96fc27768d28b72468108d90a14887158ad2a049906866be55777acda868b6a3",
-  "geometry_digest": "3f8a91d36fcee2467c0de9103b0b1de62218e303a88b203df417f59e8f4dbbbe",
+  "source_geometry_sha256": "376ba6ec9b25b8c9129259eaa50e16d864b1778046863c9b7f56f3a32e30d7f7",
+  "geometry_digest": "f49da480794ca9fe394045f60dcc4d01a97b62eb17b12a4b385c1bccc34b1712",
   "texture_bytes": 550922,
   "classes_m2": {
-   "cladding": 1790.2,
-   "concrete": 536.2,
+   "cladding": 1064.2,
+   "concrete": 941.9,
    "dark": 47.7,
    "glass": 3547.4,
    "green": 60.5,
-   "joint": 249.4,
+   "joint": 304.4,
    "keep": 13.4,
    "louver": 73.2,
-   "metal": 6190.1,
-   "panel": 10679.1,
+   "metal": 5532.7,
+   "panel": 12289.4,
    "pv": 583.6,
    "roof": 1450.1,
    "spandrel": 291.2

@@ -7,9 +7,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 47
+   "object.extras": 80
   },
-  "materials_renamed": 22,
+  "materials_renamed": 49,
   "model_base_minus_origin_m": -7.157,
   "external_uris": []
  },
@@ -21,10 +21,10 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 4
+   "object.extras": 8
   },
-  "materials_renamed": 3,
-  "model_base_minus_origin_m": -1.15,
+  "materials_renamed": 7,
+  "model_base_minus_origin_m": -1.166,
   "external_uris": []
  },
  "E15": {
@@ -35,10 +35,10 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 12
+   "object.extras": 9
   },
-  "materials_renamed": 5,
-  "model_base_minus_origin_m": -0.05,
+  "materials_renamed": 9,
+  "model_base_minus_origin_m": -0.136,
   "external_uris": []
  },
  "E16": {
@@ -49,9 +49,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 34
+   "object.extras": 39
   },
-  "materials_renamed": 14,
+  "materials_renamed": 19,
   "model_base_minus_origin_m": -1.606,
   "external_uris": []
  },
@@ -77,9 +77,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 26
+   "object.extras": 27
   },
-  "materials_renamed": 13,
+  "materials_renamed": 14,
   "model_base_minus_origin_m": -2.541,
   "external_uris": []
  },
@@ -91,9 +91,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 35
+   "object.extras": 37
   },
-  "materials_renamed": 20,
+  "materials_renamed": 22,
   "model_base_minus_origin_m": -3.811,
   "external_uris": []
  },
@@ -119,9 +119,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 28
+   "object.extras": 30
   },
-  "materials_renamed": 19,
+  "materials_renamed": 21,
   "model_base_minus_origin_m": -0.674,
   "external_uris": []
  },
@@ -154,17 +154,17 @@
   "external_uris": []
  },
  "GUEST": {
-  "roundtrip_max_error_m": 3.433227533378158e-07,
+  "roundtrip_max_error_m": 2.2888184503244702e-07,
   "bounds_vs_viewer_max_m": 0.0,
   "private_hits_json": [],
   "private_hits_bin": [],
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 19
+   "object.extras": 31
   },
-  "materials_renamed": 13,
-  "model_base_minus_origin_m": -1.857,
+  "materials_renamed": 25,
+  "model_base_minus_origin_m": -1.86,
   "external_uris": []
  },
  "H101": {
@@ -191,8 +191,8 @@
    "root.extras": false,
    "object.extras": 30
   },
-  "materials_renamed": 19,
-  "model_base_minus_origin_m": -1.666,
+  "materials_renamed": 21,
+  "model_base_minus_origin_m": -3.336,
   "external_uris": []
  },
  "H202": {
@@ -385,9 +385,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 42
+   "object.extras": 43
   },
-  "materials_renamed": 36,
+  "materials_renamed": 37,
   "model_base_minus_origin_m": -4.48,
   "external_uris": []
  },
@@ -441,9 +441,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 67
+   "object.extras": 68
   },
-  "materials_renamed": 58,
+  "materials_renamed": 59,
   "model_base_minus_origin_m": -1.95,
   "external_uris": []
  },
@@ -455,9 +455,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 57
+   "object.extras": 62
   },
-  "materials_renamed": 48,
+  "materials_renamed": 53,
   "model_base_minus_origin_m": -2.63,
   "external_uris": []
  },
@@ -469,23 +469,23 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 45
+   "object.extras": 56
   },
-  "materials_renamed": 35,
+  "materials_renamed": 45,
   "model_base_minus_origin_m": -2.194,
   "external_uris": []
  },
  "R6": {
-  "roundtrip_max_error_m": 1.8644332868689162e-06,
+  "roundtrip_max_error_m": 1.9055604951745408e-06,
   "bounds_vs_viewer_max_m": 0.0,
   "private_hits_json": [],
   "private_hits_bin": [],
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 54
+   "object.extras": 63
   },
-  "materials_renamed": 50,
+  "materials_renamed": 59,
   "model_base_minus_origin_m": -2.309,
   "external_uris": []
  },
@@ -511,9 +511,9 @@
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 38
+   "object.extras": 41
   },
-  "materials_renamed": 31,
+  "materials_renamed": 35,
   "model_base_minus_origin_m": -5.594,
   "external_uris": []
  }

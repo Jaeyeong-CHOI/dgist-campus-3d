@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "H403.glb",
-   "sha256": "112e60322cc28c63c630d8753b73d2dc93808f412f7de969e991df123daaf032",
-   "bytes": 2610072,
+   "sha256": "089418b0d574c68d877de84b78d53221363469e86df6a7506e1518ccc67f2ebc",
+   "bytes": 2610076,
    "triangles": 20769,
    "materials": 31,
    "textures": 15,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "H403.lod1.glb",
-   "sha256": "b2ef9346b0e87befd02fc66034835a5915af720e7bbfeae74e0da27c563e4154",
-   "bytes": 63664,
+   "sha256": "e5d97101b9cb3a3006bc270b7cc8138325f3613a027367631843261c759e30a3",
+   "bytes": 63660,
    "triangles": 779,
    "roundtrip_max_error_m": 8.392333938900265e-07,
    "source_note": "far-field LOD from city/terrain layer"
@@ -270,9 +270,9 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "0c9b9699c8dbffff66d5f7a72a8fc80724ab7ed6b230a0a9f2d146424e2564c7",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
+  "source_sha256_lod0": "8daa30f1f681de50807a695c9e216362910550464564f883ff4db6dff44242bb",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
   "bake_parent_geometry_sha256": "92585dbde3f5eb0f43be8a76ca6b81183f7cbf5a07d27d27a5c4c878301a0cfa",
   "live_geometry_sha256": "92585dbde3f5eb0f43be8a76ca6b81183f7cbf5a07d27d27a5c4c878301a0cfa",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
@@ -305,7 +305,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

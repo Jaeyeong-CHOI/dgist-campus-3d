@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "GUEST.glb",
-   "sha256": "24768800fc0213011325d5ef8f948e71365919b8a22f9185d5a4d76defbcaae0",
-   "bytes": 1095224,
-   "triangles": 1580,
-   "materials": 20,
-   "textures": 14,
-   "images": 14,
-   "primitives": 22,
+   "sha256": "683432ae2cef57c4a1b056a582df9bdb87ee2af7781606d5e939ca02f7675075",
+   "bytes": 1468400,
+   "triangles": 4479,
+   "materials": 32,
+   "textures": 16,
+   "images": 16,
+   "primitives": 30,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,10 +30,10 @@
   },
   "lod1": {
    "file": "GUEST.lod1.glb",
-   "sha256": "d4c8f33245d3953a1066ba73c930fb56d9e819d512b88aaec4f76a5d389c58d5",
-   "bytes": 53260,
-   "triangles": 594,
-   "roundtrip_max_error_m": 3.433227533378158e-07,
+   "sha256": "269370e88361ca03c68a3555900406b24e5b20b19b179b7f4c8ad9458482528d",
+   "bytes": 75828,
+   "triangles": 993,
+   "roundtrip_max_error_m": 2.2888184503244702e-07,
    "source_note": "far-field LOD from city/terrain layer"
   },
   "preview": "preview.jpg",
@@ -85,24 +85,24 @@
   "bbox_local": [
    [
     -26.342,
-    -1.857,
+    -1.86,
     -11.028
    ],
    [
     16.425,
-    8.18,
+    6.431,
     11.084
    ]
   ],
   "bbox_campus_gltf": [
    [
     -171.602,
-    93.283,
+    93.28,
     -238.478
    ],
    [
     -128.835,
-    103.32,
+    101.571,
     -216.366
    ]
   ]
@@ -220,7 +220,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "b29_modfix",
+  "last_geometry_round": "o69_guest3",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -262,11 +262,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "fc26b4f76c6f6678df1afe8146847ad17cfbb173ae4529a71f98b5c79d091485",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
-  "bake_parent_geometry_sha256": "9606a495acb2a33214c9393d3e7d18047b641fcc333df678b344f4c67fdfa966",
-  "live_geometry_sha256": "9606a495acb2a33214c9393d3e7d18047b641fcc333df678b344f4c67fdfa966",
+  "source_sha256_lod0": "58927788f8faa90d2c2c408845022893b93309ca0eeaeb4522f35fbed0393865",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
+  "bake_parent_geometry_sha256": "bf57286b7b9b0c22f97deeb649b77dc473e1f15b8e0523ca3b852c8747ad53ac",
+  "live_geometry_sha256": "bf57286b7b9b0c22f97deeb649b77dc473e1f15b8e0523ca3b852c8747ad53ac",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -303,25 +303,26 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "9606a495acb2a33214c9393d3e7d18047b641fcc333df678b344f4c67fdfa966",
-  "geometry_digest": "908b7d1f9785274009090a0232ddb60a71f6d247ee4a221ea28d6a5b03424bd9",
-  "texture_bytes": 932051,
+  "source_geometry_sha256": "bf57286b7b9b0c22f97deeb649b77dc473e1f15b8e0523ca3b852c8747ad53ac",
+  "geometry_digest": "0d7b25546f1e1bfb369c765f70e46402889e9f5d35ce5a59a74089bfab08ac56",
+  "texture_bytes": 1138988,
   "classes_m2": {
-   "brick": 951.6,
-   "concrete": 613.7,
-   "dark": 429.6,
-   "glass": 230.5,
-   "joint": 46.3,
-   "keep": 3.1,
-   "metal": 41.4,
-   "panel": 18.8,
-   "roofmetal": 1205.1,
-   "spandrel": 16.0,
-   "stone": 204.3
+   "brick": 1459.4,
+   "concrete": 1143.8,
+   "dark": 0,
+   "glass": 197.5,
+   "joint": 26.4,
+   "keep": 1.9,
+   "metal": 63.6,
+   "panel": 18.5,
+   "roof": 90.0,
+   "roofmetal": 886.6,
+   "spandrel": 10.1,
+   "stone": 299.3
   },
   "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
  }

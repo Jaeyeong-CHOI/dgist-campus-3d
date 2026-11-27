@@ -22,3 +22,4 @@
 
 ## 참고만 하고 산출물에 화소를 넣지 않은 자료 (재배포하지 않음)
 DGIST 공식 사이버투어 사진·VR, 캠퍼스 안내·브로슈어·모집요강 PDF, DGIST 공식 유튜브 영상, 언론·블로그 사진, 국토교통부 브이월드 항공사진(실시간 육안 대조, 저장 없음), Esri 웹맵, 카카오맵 로드뷰. 이 자료들은 형태·색 판단의 참고로만 썼고, 텍스처·파일로 들어가지 않았습니다(PRECHECK.md 참조).
+- viewer/lib/three/examples/jsm/libs/basis/ (o55_texmem): Basis Universal transcoder (Apache-2.0, Binomial LLC) as shipped with three.js r180; KTX2Loader·ktx-parse·zstddec·WorkerPool (MIT) — 미리보기 KTX2 텍스처 해독용.

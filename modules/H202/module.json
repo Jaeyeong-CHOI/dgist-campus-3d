@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "H202.glb",
-   "sha256": "b37e8c1204c12448f5f45a05a342e7b0e2f51ad041ffcb77d9b9d296a0e0a201",
+   "sha256": "2a612c0a6fd3bc7485fc4db9d78be0583125d2ac1335f8c26a879ced32df0a1d",
    "bytes": 2086632,
    "triangles": 16469,
    "materials": 30,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H202.lod1.glb",
-   "sha256": "8d7ab937550603d356ece9782ad08260e23adb212d021ec8d559557b70e7f7b1",
+   "sha256": "56b6d95c6b5387f67baf2218bac500d96ea56dbc534c365a67ffebf2a1c77631",
    "bytes": 40656,
    "triangles": 421,
    "roundtrip_max_error_m": 1.6479492188636868e-06,
@@ -208,7 +208,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o28_hdorm3",
+  "last_geometry_round": "o63_guest_e5",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -250,9 +250,9 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": true,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "765df8a784e6c8d74d8b105c58fe0633ddcfa6855952002265030e6aae6e360f",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
+  "source_sha256_lod0": "b9a0b747f785ab892b92dd6838856cc798aecabbc68c9b442ea9f3da7cd175d4",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
   "bake_parent_geometry_sha256": "7a08ddab97159759ffcd358718fa5e48bedb90788bb5038c6accdc079fea5cdc",
   "live_geometry_sha256": "7a08ddab97159759ffcd358718fa5e48bedb90788bb5038c6accdc079fea5cdc",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
@@ -285,7 +285,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

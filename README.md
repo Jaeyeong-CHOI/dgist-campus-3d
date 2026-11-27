@@ -5,6 +5,7 @@
 **대구경북과학기술원(DGIST) 캠퍼스를 건물 한 동씩 떼어 쓸 수 있게 재현한 3D 모델**
 
 [![Live viewer](https://img.shields.io/badge/%EB%B0%94%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-viewer-2f6fdb?style=for-the-badge)](https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/)
+![Version](https://img.shields.io/badge/version-v0.1.1-2f6fdb?style=for-the-badge)
 ![Buildings](https://img.shields.io/badge/buildings-37-4c9a6a?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-glTF%202.0-6b6b6b?style=for-the-badge)
 ![Models](https://img.shields.io/badge/models-CC%20BY%204.0-e0a81c?style=for-the-badge)
@@ -22,7 +23,7 @@
 DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하는 데모나 영상·이미지 같은 콘텐츠를 만들 때 누구나 자유롭게 가져다 쓸 수 있도록 공개합니다. 건물 37동은 한 동씩 따로 떼어 쓸 수 있는 모듈로 나누어 두었고, 지형·도로·나무·물길도 각각 별도 파일입니다.
 
 > [!NOTE]
-> **작업 진행 중** — 지금 올라온 것은 중간본입니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
+> **작업 진행 중** — 지금 올라온 것은 중간본 **v0.1.1**(2026-11-27)입니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
 
 이 저장소는 DGIST의 공식 자료가 아니며, 학교와 무관한 개인 연구 프로젝트입니다.
 
@@ -46,7 +47,7 @@ DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하�
   ```
   을 실행하고 `http://localhost:8000/viewer/` 를 엽니다. 파일을 더블클릭하면 브라우저 보안 때문에 열리지 않습니다.
 
-서버 코드·API 키·외부 CDN 없이 정적 파일만으로 동작합니다. 처음 열 때 약 215 MB를 내려받고, 위쪽 막대에 진행률이 나옵니다.
+서버 코드·API 키·외부 CDN 없이 정적 파일만으로 동작합니다. 처음 열 때 약 216 MB를 내려받고, 위쪽 막대에 진행률이 나옵니다.
 
 ### 조작
 
@@ -58,7 +59,7 @@ DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하�
 | 시점 공유 | '링크 복사' 버튼, 또는 주소에 `?view=E1` 처럼 |
 | 레이어 | 건물 이름·나무·숲·수면·지상부·조형물·배경 지형을 켜고 끄기 |
 
-느린 기기에서는 **가벼운 모드** `?lite=1`(약 40 MB, 원거리 모델·그림자 없음)로 여세요. 그 밖의 주소 옵션: `?view=west|E1|E8|gate|dorm|research|academic`, `?ao=1`(입체 음영), `?labels=1`, `?trees=0`, `?forest=0`, `?water=0`, `?grounds=0`, `?landmarks=0`, `?backdrop=0`, `?ui=0`, 태양 방향 `?az=222&el=40`.
+느린 기기에서는 **가벼운 모드** `?lite=1`(약 37 MB, 원거리 모델·그림자 없음)로 여세요. 그 밖의 주소 옵션: `?view=west|E1|E8|gate|dorm|research|academic`, `?ao=1`(입체 음영), `?labels=1`, `?trees=0`, `?forest=0`, `?water=0`, `?grounds=0`, `?landmarks=0`, `?backdrop=0`, `?ui=0`, 태양 방향 `?az=222&el=40`.
 
 ## 다른 도구에서 쓰기
 
@@ -86,7 +87,7 @@ water/                상동지, 교내 계류, 현풍천
 landmarks/            조형물·가로 시설
 viewer/               정적 웹 뷰어 + three.js r180
 docs/images/          이 문서의 이미지
-LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
+VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 ```
 
 ### 좌표 규약
@@ -105,9 +106,9 @@ LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 ## 현재 상태
 
-<sub>2026-11-26 기준</sub>
+<sub>v0.1.1 · 2026-11-27 기준</sub>
 
-- **건물 37동** — 5단계 검수 185칸 중 40칸 통과(매스 5동, 주요 입면 32동, 전 면 디테일 1동, 색 2동). 동별 판정은 `modules/<동>/module.json` 의 `quality`. 창 배치·출입부 같은 세부는 아직 실제와 차이가 나는 동이 많습니다.
+- **건물 37동** — 5단계 검수 185칸 중 43칸 통과(매스 6동, 주요 입면 33동, 전 면 디테일 2동, 색 2동). 동별 판정은 `modules/<동>/module.json` 의 `quality`. 건물 단계(70%)와 지형·도로·조경 같은 공통 항목(30%)을 합친 전체 진행률은 약 36%입니다. 창 배치·출입부 같은 세부는 아직 실제와 차이가 나는 동이 많습니다.
 - **재질** — 재질 종류를 이름 규칙으로 나눈 것이라 틀린 곳이 있을 수 있고, 유리 층 띠와 패널 줄눈은 형상이 아니라 텍스처입니다. 유리는 실제보다 조금 푸르게 양식화했습니다.
 - **지형** — 높이 격자가 23 m 간격이라 건물 발치의 작은 단차는 표현되지 않습니다. 일부 동의 기단이 지면에서 조금 뜨거나 묻혀 보일 수 있습니다.
 - **나무** — 사진·항공사진으로 위치를 읽은 나무는 일부이고, 나머지 가로수·잔디밭 나무·관목은 그럴듯하게 채운 추정 배치입니다.
@@ -123,7 +124,7 @@ LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 출처 표시 조건과 자료별 라이선스는 [LICENSE.md](LICENSE.md)와 [SOURCES.md](SOURCES.md)에 있습니다. 최소 표기 예:
 
-> DGIST campus 3D (2026-11-26), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
+> DGIST campus 3D v0.1.1 (2026-11-27), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
 
 'DGIST' 명칭과 사인 형상은 모델의 일부로 들어 있지만, 상표에 대한 권리를 부여하지 않습니다.
 
@@ -138,4 +139,4 @@ LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 - **Licence:** models CC BY 4.0, code MIT. See [LICENSE.md](LICENSE.md) and [SOURCES.md](SOURCES.md) for attribution.
 
 > [!NOTE]
-> **Work in progress** — this is an interim snapshot. Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.
+> **Work in progress** — this is interim release **v0.1.1** (2026-11-27); see [CHANGELOG.md](CHANGELOG.md). Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.

@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "R3.glb",
-   "sha256": "9829e1a258bcb34ce7915d2d98367d2a9cc09601924127c41523c8507758a0f8",
-   "bytes": 4289560,
-   "triangles": 34513,
-   "materials": 69,
+   "sha256": "e66dc92874e2377d8fcc5dea37c342955ecf655672c18e907227ecdc2b68c7d8",
+   "bytes": 4292616,
+   "triangles": 34523,
+   "materials": 70,
    "textures": 15,
    "images": 15,
-   "primitives": 71,
+   "primitives": 73,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R3.lod1.glb",
-   "sha256": "0ef4b6ed10c007f03d3af8d6faee36f97659e9f128aa25026a6d49f0d6d9d74d",
+   "sha256": "60a0692f13baaa1b9ae37a57fc11d5ad313e2acbc7606c3523cf8fc8bb5b802a",
    "bytes": 27932,
    "triangles": 371,
    "roundtrip_max_error_m": 1.602172851278283e-06,
@@ -199,30 +199,31 @@
  ],
  "footprint_source": "MCEE EGIS landcover 2025",
  "quality": {
-  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
+  "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
-   "매스": "미통과/근거 부족",
+   "매스": "통과",
    "주요 입면(창)": "통과",
    "전 면 디테일": "미통과/근거 부족",
-   "색 ΔE≤8": "통과",
+   "색 ΔE≤8": "미통과/근거 부족",
    "★ 종합": "미통과/근거 부족"
   },
-  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o26_rmass",
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-26T23:18+09:00 (mass: STATUS/o39_judge2.md, colour_dE_le_8: STATUS/o70_colorjudge.md)",
+  "last_geometry_round": "s4b_rground",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
    "audit_loop": "STATUS/r7-campus-audit.md",
    "dashboard": "review/r7/campus/audit/",
    "criteria": "agents/r7/CAMPUS-R7.md (★)",
-   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)"
+   "colour_frames": "STATUS/c9-facades.md, DECISIONS.md (ΔE on validation-only frames)",
+   "stage_overrides": "scripts/release/quality_overrides.json"
   },
-  "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
+  "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
-   "mass": false,
+   "mass": true,
    "main_facade": true,
    "all_facade_detail": false,
-   "colour_dE_le_8": true,
+   "colour_dE_le_8": false,
    "star_overall": false
   },
   "stage_definitions": {
@@ -240,7 +241,27 @@
    "mismatch": "3",
    "observed_ratio": "69%"
   },
-  "certified": false
+  "certified": false,
+  "stage_overrides": [
+   {
+    "stage": "mass",
+    "b15": false,
+    "value": true,
+    "changed": true,
+    "evidence": "STATUS/o39_judge2.md",
+    "judged_on": "2026-11-26T17:11+09:00",
+    "note": "o39 라벨 정정 뒤 경계 IoU .975 확정"
+   },
+   {
+    "stage": "colour_dE_le_8",
+    "b15": true,
+    "value": false,
+    "changed": true,
+    "evidence": "STATUS/o70_colorjudge.md",
+    "judged_on": "2026-11-26T23:18+09:00",
+    "note": "o70 R3 탈락(①10.41 ②8.77)"
+   }
+  ]
  },
  "provenance": {
   "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
@@ -250,11 +271,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "8f1da82aa57b9933e0ca9149aa23428001741ffe260104c1c00ed3d0a06acbdc",
-  "bake_snapshot": "c274f8662f196ffa",
-  "bake_release": "campus-r8-bake8-fb1a03ebfaf6",
-  "bake_parent_geometry_sha256": "ee6dfb06d1f426512d921d3d0a3fa7cdb6d7de59d94ea126a915cb4428da492d",
-  "live_geometry_sha256": "ee6dfb06d1f426512d921d3d0a3fa7cdb6d7de59d94ea126a915cb4428da492d",
+  "source_sha256_lod0": "088f25eab6943f6634c2d154f8028dc7baf079320f9323cc3e942363c3c28ecc",
+  "bake_snapshot": "ec3edc5e751d4708",
+  "bake_release": "campus-r8-bake8-ac849d504be5",
+  "bake_parent_geometry_sha256": "92753fb2515778908f8f78bdf5602e7cde2c2cfafae9f7bfccf6cebcf6927fca",
+  "live_geometry_sha256": "92753fb2515778908f8f78bdf5602e7cde2c2cfafae9f7bfccf6cebcf6927fca",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -291,12 +312,12 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-26T16:20:34+09:00",
+ "exported": "2026-11-27T12:47:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "ee6dfb06d1f426512d921d3d0a3fa7cdb6d7de59d94ea126a915cb4428da492d",
-  "geometry_digest": "89ca2a624e10949f3b95c08e1a3932fede255a9d98388683c81c1342adc72348",
+  "source_geometry_sha256": "92753fb2515778908f8f78bdf5602e7cde2c2cfafae9f7bfccf6cebcf6927fca",
+  "geometry_digest": "b0f46d26992fdcdd9949c697a57f8c84779ac5dd605be7de9340bfaac35cc126",
   "texture_bytes": 553382,
   "classes_m2": {
    "cladding": 1978.4,
@@ -307,8 +328,8 @@
    "joint": 187.4,
    "keep": 13.9,
    "louver": 93.3,
-   "metal": 4349.6,
-   "panel": 10948.7,
+   "metal": 4360.3,
+   "panel": 10968.4,
    "pv": 35.4,
    "roof": 1290.0,
    "spandrel": 437.2
