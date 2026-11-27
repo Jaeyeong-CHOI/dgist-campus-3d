@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E14.glb",
-   "sha256": "49b27ffde07bc4ff07c2d7dd42a877e3ffd7957c8fcbe2f0261ba41946eb3e90",
-   "bytes": 277252,
-   "triangles": 786,
-   "materials": 8,
+   "sha256": "acce18d9254ef5575dbceba1da3d1233ad757b1c8c6f557ada3e08dcc8d7f8c3",
+   "bytes": 316684,
+   "triangles": 1410,
+   "materials": 9,
    "textures": 6,
    "images": 6,
-   "primitives": 8,
+   "primitives": 9,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -160,7 +160,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o100_fix13",
+  "last_geometry_round": "o224_nohollow2",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -202,11 +202,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "768efcb36cf61e411a297bc3dac4f398a8bc19202ebf3269f2672e262c0cd721",
-  "bake_snapshot": "ec3edc5e751d4708",
-  "bake_release": "campus-r8-bake8-ac849d504be5",
-  "bake_parent_geometry_sha256": "584420bcb043ff24b15ef3f72b49564d1dd8ac60555e69e5cf8f01005f6247b7",
-  "live_geometry_sha256": "584420bcb043ff24b15ef3f72b49564d1dd8ac60555e69e5cf8f01005f6247b7",
+  "source_sha256_lod0": "29efa6ec8ce38bd3d776f6dc51e5a1a4f5c2a7710984b6cbb8f8e95370569304",
+  "bake_snapshot": "5ebb8518dd4a7f13",
+  "bake_release": "campus-r8-bake8-34e7552f5146",
+  "bake_parent_geometry_sha256": "6ba7422672e66131bfeb37324b97660d20ca8bc677596159a4f21e3bb9b45517",
+  "live_geometry_sha256": "6ba7422672e66131bfeb37324b97660d20ca8bc677596159a4f21e3bb9b45517",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -237,14 +237,15 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T12:47:53+09:00",
+ "exported": "2026-11-27T16:59:29+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "584420bcb043ff24b15ef3f72b49564d1dd8ac60555e69e5cf8f01005f6247b7",
-  "geometry_digest": "3b1180030141820dee3a8ab9ee27609ea8c9184be6bbdcd9d82d50ab74709b06",
+  "source_geometry_sha256": "6ba7422672e66131bfeb37324b97660d20ca8bc677596159a4f21e3bb9b45517",
+  "geometry_digest": "537bc64fd4ffc05aa4c406b26a1254c39025b46746c8759d30aa7b20ee525d24",
   "texture_bytes": 172054,
   "classes_m2": {
+   "dark": 812.0,
    "glass": 457.1,
    "metal": 436.7,
    "panel": 931.4

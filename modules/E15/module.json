@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E15.glb",
-   "sha256": "71589e12dea141dac157830200ecac475705b443607ec5b30bc527db79b426be",
-   "bytes": 804396,
+   "sha256": "f765c4f57a1e1a7d150934cedd97e07b01ab366e8340bea67ce740822e9c065a",
+   "bytes": 787252,
    "triangles": 2638,
    "materials": 9,
    "textures": 9,
@@ -228,7 +228,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o76_fix8",
+  "last_geometry_round": "o224_nohollow2",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -270,11 +270,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "39f5181ce426abe40890054a235b547555115f971ba301409cc499f1e973b3ef",
-  "bake_snapshot": "ec3edc5e751d4708",
-  "bake_release": "campus-r8-bake8-ac849d504be5",
-  "bake_parent_geometry_sha256": "fc91a12e79021814427d5bb385ba9c425a32b07d6557f5c711abaac214260bd9",
-  "live_geometry_sha256": "fc91a12e79021814427d5bb385ba9c425a32b07d6557f5c711abaac214260bd9",
+  "source_sha256_lod0": "89e18733433d6fe758e60ba7a101326c86a51d91ef6bea04a8dd643d7eda94eb",
+  "bake_snapshot": "5ebb8518dd4a7f13",
+  "bake_release": "campus-r8-bake8-34e7552f5146",
+  "bake_parent_geometry_sha256": "5e3277ab2374380a7eb1b02b6a3ff9e319b7008d77220da07bd0d466d2a57b5d",
+  "live_geometry_sha256": "5e3277ab2374380a7eb1b02b6a3ff9e319b7008d77220da07bd0d466d2a57b5d",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -305,12 +305,12 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T12:47:53+09:00",
+ "exported": "2026-11-27T16:59:29+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "fc91a12e79021814427d5bb385ba9c425a32b07d6557f5c711abaac214260bd9",
-  "geometry_digest": "8fba812de73b75523083c8c9301d6ccbb15eb4089602dd8abb622e241172c83d",
+  "source_geometry_sha256": "5e3277ab2374380a7eb1b02b6a3ff9e319b7008d77220da07bd0d466d2a57b5d",
+  "geometry_digest": "12646311ec21244666925da4356e8cc5efd6a088c331ba77bc8d3f6d8581fdbd",
   "texture_bytes": 487520,
   "classes_m2": {
    "brick": 44.3,

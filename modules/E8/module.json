@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E8.glb",
-   "sha256": "dfadcc1869ac7e807fb9dc01ca7cce6b531c932b030f3d6b5e124349a6de5488",
-   "bytes": 4838600,
-   "triangles": 36546,
-   "materials": 34,
+   "sha256": "e1703ff360a92662c79504b3bd9c33ce36b6e348f68a9d0d08313f1f8de01d3d",
+   "bytes": 4093036,
+   "triangles": 42880,
+   "materials": 36,
    "textures": 17,
    "images": 17,
-   "primitives": 42,
+   "primitives": 47,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "73e7c291cc839e569605670f26a9fb1e91f3dfb628a071f0877d113433c67e65",
+   "sha256": "42bf58eb6b21af5228f10f8160b885f5d1ec1ebd5efc5a38a1ba9b6f6c71a021",
    "bytes": 296588,
    "triangles": 4588,
    "roundtrip_max_error_m": 7.781982418464395e-07,
@@ -46,9 +46,9 @@
   "optional_viewer_effects": {
    "e8_glass": {
     "materials": [
+     "e8-flow-low.r7",
      "e8-flow-main.r7",
-     "e8-flow-high.r7",
-     "e8-flow-low.r7"
+     "e8-flow-high.r7"
     ],
     "in_gltf": "roughnessFactor <= 0.31 (baked here)",
     "viewer_only_optional": "envMapIntensity 1.35 + Fresnel/sky-reflection shader injection on e8-flow-* glass (reference viewer scene-v4.js); not required to display the module"
@@ -99,7 +99,7 @@
     -57.75
    ],
    [
-    33.37,
+    33.407,
     31.274,
     31.568
    ]
@@ -111,7 +111,7 @@
     -96.07
    ],
    [
-    -133.13,
+    -133.093,
     111.283,
     -6.752
    ]
@@ -289,8 +289,8 @@
    "색 ΔE≤8": "통과",
    "★ 종합": "미통과/근거 부족"
   },
-  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-26T23:18+09:00 (mass: STATUS/o30_judge.md, colour_dE_le_8: STATUS/o70_colorjudge.md)",
-  "last_geometry_round": "o34_fixrest",
+  "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-27T16:20+09:00 (mass: STATUS/o30_judge.md, colour_dE_le_8: STATUS/o222_e8final.md; STATUS/o217_e8judge.md)",
+  "last_geometry_round": "o227_nohollow3",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -339,9 +339,9 @@
     "b15": false,
     "value": true,
     "changed": true,
-    "evidence": "STATUS/o70_colorjudge.md",
-    "judged_on": "2026-11-26T23:18+09:00",
-    "note": "o70 새 기준 ①6.62 ②7.36 ③7.5 확정"
+    "evidence": "STATUS/o222_e8final.md; STATUS/o217_e8judge.md",
+    "judged_on": "2026-11-27T16:20+09:00",
+    "note": "새 ③ 규정: ① 6.75 ② 6.82, ③ SE-1 같은 면 독립 2장 7176(2016, 원값 2.93)·2247(2025 다른 노드, 원값 4.53). 2163 밝은 띠는 아침 반사(단일), 띠 밝힘은 기각"
    }
   ]
  },
@@ -353,11 +353,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "d0071c9763b51848c0f6817be98149e26c2f15ee33e05e316bc93919d83d64d9",
-  "bake_snapshot": "ec3edc5e751d4708",
-  "bake_release": "campus-r8-bake8-ac849d504be5",
-  "bake_parent_geometry_sha256": "08433526016f15fa83bcaf447c7a748f823320a986eb17b9c7bc5f7cc48d656c",
-  "live_geometry_sha256": "08433526016f15fa83bcaf447c7a748f823320a986eb17b9c7bc5f7cc48d656c",
+  "source_sha256_lod0": "97898a28ccf65d964b7de3d21323e70785d061a7f16429fce2f185598f612aab",
+  "bake_snapshot": "5ebb8518dd4a7f13",
+  "bake_release": "campus-r8-bake8-34e7552f5146",
+  "bake_parent_geometry_sha256": "e928b03f9a6bd93c642a17a70e4ce5649b52348bf2b8f8e8062c31a52869579f",
+  "live_geometry_sha256": "e928b03f9a6bd93c642a17a70e4ce5649b52348bf2b8f8e8062c31a52869579f",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -394,23 +394,23 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T12:47:53+09:00",
+ "exported": "2026-11-27T17:18:37+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "08433526016f15fa83bcaf447c7a748f823320a986eb17b9c7bc5f7cc48d656c",
-  "geometry_digest": "2436889eeaaacc4fb1bbce572ddad1c271e843ca6307dcd4e7237847c7cc6d7f",
+  "source_geometry_sha256": "e928b03f9a6bd93c642a17a70e4ce5649b52348bf2b8f8e8062c31a52869579f",
+  "geometry_digest": "1c24757c5fb86f89791d4491f1f38bcd23df41ca03895b09be1ed15c2293c90a",
   "texture_bytes": 771349,
   "classes_m2": {
    "brick": 219.7,
    "cladding": 402.4,
-   "concrete": 2753.1,
-   "dark": 387.5,
-   "glass": 6359.7,
+   "concrete": 9318.4,
+   "dark": 10941.7,
+   "glass": 6484.2,
    "green": 2276.7,
    "keep": 7.3,
-   "metal": 6977.7,
-   "roofmetal": 597.6,
+   "metal": 7036.7,
+   "roofmetal": 597.7,
    "spandrel": 42.0,
    "wood": 202.6
   },
