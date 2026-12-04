@@ -10,8 +10,8 @@
  "register_id": "10521100220177",
  "use": "academic",
  "floors_above_ground": 10,
- "height_m": 45.8,
- "height_source": "MOLIT_register",
+ "height_m": 53.69995628914566,
+ "height_source": "candidate max-min including penthouse and closed foundation; not register height",
  "parts": [
   {
    "name": "컨벤션홀",
@@ -24,26 +24,19 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "sha256": "1dd128f2680e964e2d68d609bbd50afd19088b2d69fe790b797bffa8acc5c847",
-   "bytes": 3403768,
-   "triangles": 35712,
-   "materials": 83,
-   "textures": 19,
-   "images": 19,
-   "primitives": 111,
-   "nodes": 1,
+   "bytes": 3834136,
+   "triangles": 54548,
+   "materials": 10,
+   "primitives": 10,
+   "nodes": 10,
+   "textures": 0,
+   "images": 0,
    "external_uris": [],
    "extensionsUsed": [],
-   "extensionsRequired": []
+   "extensionsRequired": [],
+   "sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
   },
-  "lod1": {
-   "file": "E1.lod1.glb",
-   "sha256": "195f621a838a05746888d86c4561d996ecf876f9ddfd75c88a2ed31085353e67",
-   "bytes": 19212,
-   "triangles": 144,
-   "roundtrip_max_error_m": 1.5258789289873675e-06,
-   "source_note": "far-field LOD from city/terrain layer"
-  },
+  "lod1": null,
   "preview": "preview.jpg",
   "grounds_layer": null
  },
@@ -57,19 +50,19 @@
   "units": "metre",
   "up": "+Y",
   "axes": "glTF: +X east, +Y up, +Z south (right-handed)",
-  "local_origin": "footprint centroid (campus metadata center_enu) at base height (EGM2008 orthometric)",
-  "base_height_rule": "metadata base_height_m + b9_z_shift_m (terrain re-fit already baked into GLB)",
-  "metadata_base_height_m": 69.977,
-  "terrain_shift_m": 0.0,
+  "local_origin": "absolute DGIST project glTF world coordinates; no recentering",
+  "base_height_rule": "world coordinates already include absolute height; never add prior module translation",
+  "metadata_base_height_m": 0,
+  "terrain_shift_m": 0,
   "origin_enu_m": [
-   -339.65,
-   -157.72,
-   69.977
+   0,
+   0,
+   0
   ],
   "origin_wgs84": {
-   "lon": 128.4532469,
-   "lat": 35.70477845,
-   "height_egm2008_m": 69.977
+   "lon": 128.457,
+   "lat": 35.7062,
+   "height_egm2008_m": 0
   },
   "campus_frame": "DGIST project ENU: tangent plane at 128.4570E 35.7062N; glTF X=E, Y=EGM2008 height, Z=-N",
   "placement_matrix_colmajor": [
@@ -85,67 +78,55 @@
    0,
    1,
    0,
-   -339.65,
-   69.977,
-   157.72,
+   0,
+   0,
+   0,
    1
   ],
   "bbox_local": [
    [
-    -57.373,
-    -7.157,
-    -41.556
+    -395.84696197509766,
+    69.80003011226654,
+    116.69502258300781
    ],
    [
-    66.003,
-    53.523,
-    42.49
+    -273.42565059661865,
+    123.4999864014122,
+    191.4750576019287
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -397.023,
-    62.82,
-    116.164
+    -395.84696197509766,
+    69.80003011226654,
+    116.69502258300781
    ],
    [
-    -273.647,
-    123.5,
-    200.21
+    -273.42565059661865,
+    123.4999864014122,
+    191.4750576019287
    ]
   ]
  },
  "footprint_local_xz": [
   [
-   61.793,
-   -5.452
+   -395.84696197509766,
+   116.69502258300781
   ],
   [
-   47.157,
-   39.65
+   -273.42565059661865,
+   116.69502258300781
   ],
   [
-   -59.639,
-   7.448
+   -273.42565059661865,
+   191.4750576019287
   ],
   [
-   -50.768,
-   -38.908
-  ],
-  [
-   1.639,
-   -25.237
-  ],
-  [
-   41.159,
-   -12.953
-  ],
-  [
-   61.793,
-   -5.452
+   -395.84696197509766,
+   191.4750576019287
   ]
  ],
- "footprint_source": "OpenStreetMap",
+ "footprint_source": "candidate world-axis envelope, not a surveyed footprint",
  "quality": {
   "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
@@ -156,7 +137,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-27T06:40+09:00 (mass: STATUS/o120_judge17.md, all_facade_detail: STATUS/o144_judge24.md; STATUS/o102_judge13.md, colour_dE_le_8: STATUS/o97_e1final.md; STATUS/o102_judge13.md)",
-  "last_geometry_round": "o227_nohollow3",
+  "last_geometry_round": "o347_e1_logo_v4",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -168,10 +149,10 @@
   },
   "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
-   "mass": true,
-   "main_facade": true,
-   "all_facade_detail": true,
-   "colour_dE_le_8": true,
+   "mass": false,
+   "main_facade": false,
+   "all_facade_detail": false,
+   "colour_dE_le_8": false,
    "star_overall": false
   },
   "stage_definitions": {
@@ -218,81 +199,29 @@
     "judged_on": "2026-11-27T02:54+09:00",
     "note": "o97 ①5.92 ②4.65 ③ 후보 → o102 독립 판정 유지(독립 양지 4장 중앙 1.89)"
    }
-  ]
+  ],
+  "status": "candidate; independent acceptance tracked outside renderer"
  },
  "provenance": {
-  "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
-  "texture_pixels_from": [
-   "procedural tiling textures generated by scripts/release/clean_materials.py (no photo pixels); slot colours = authored colours + colour statistics of KOGL1 drone bake / registered photos (numbers only)"
-  ],
-  "restricted_source_rgb_embedded": false,
-  "official_vr_used_as_statistic_only": false,
-  "viewer_rev": "1150",
-  "source_sha256_lod0": "d47c727f3faa6041cb7e525e690ee08c747547d776b87e9ffc6af62628c3f77a",
-  "bake_snapshot": "5ebb8518dd4a7f13",
-  "bake_release": "campus-r8-bake8-34e7552f5146",
-  "bake_parent_geometry_sha256": "e73f36dd4707490bc693ab2ba9edfd4445f9a70f5e23a23d6baadc3dff0a0138",
-  "live_geometry_sha256": "e73f36dd4707490bc693ab2ba9edfd4445f9a70f5e23a23d6baadc3dff0a0138",
-  "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
-  "sources": [
-   {
-    "url": "https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf",
-    "label": "DGIST 공식 자료(캠퍼스 안내·브로슈어 PDF)",
-    "license": "DGIST 저작물 — 이용 허락 미확인",
-    "class": "R"
-   },
-   {
-    "url": "https://keid-or-kr-attachments-prod.s3.eu-central-1.amazonaws.com/e3814243-e16e-496d-a0f7-9b58344e1421.%5BDGIST%5D2025%20GRADUATE%20ADMISSIONS%20GUIDE%20FOR%20INTERNATIONAL%20STUDENTS.pdf",
-    "label": "DGIST 대학원 모집요강 PDF",
-    "license": "DGIST 저작물 — 이용 허락 미확인",
-    "class": "R"
-   },
-   {
-    "url": "https://www.data.go.kr/data/15044720/fileData.do",
-    "label": "국토교통부 건축HUB 건축물대장 표제부",
-    "license": "공공데이터(이용허락범위 제한 없음)",
-    "class": "A"
-   },
-   {
-    "url": "https://egis.me.go.kr/",
-    "label": "기후에너지환경부 세분류 토지피복도",
-    "license": "KOGL Type 1",
-    "class": "A"
-   },
-   {
-    "url": "https://www.dgist.ac.kr/cyber/tour/json/data.json",
-    "label": "DGIST 공식 사이버투어(사진·VR)",
-    "license": "DGIST 저작물 — 이용 허락 미확인",
-    "class": "R"
-   }
-  ],
-  "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "authored_geometry_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
+  "parent_geometry_sha256": "d13f0b10be45fc226f53cbf7c00698b39d7ae52136edec1e147933a8d9821b66",
+  "bake_status": "not-baked",
+  "source": "Blender component reconstruction; photo references not textures",
+  "integration": "o347_e1_logo_v4",
+  "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f"
  },
- "exported": "2026-11-27T17:18:37+09:00",
- "style": "clean",
+ "exported": "2026-11-29T09:11:32+09:00",
+ "style": "authored",
  "clean_materials": {
-  "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "e73f36dd4707490bc693ab2ba9edfd4445f9a70f5e23a23d6baadc3dff0a0138",
-  "geometry_digest": "fb8eb331b9f13748324e5ba0cf7b7bee19e95a2db0afbb1e58a03cf885dfded2",
-  "texture_bytes": 1002035,
-  "classes_m2": {
-   "concrete": 1932.7,
-   "dark": 9840.0,
-   "glass": 7531.0,
-   "green": 2170.4,
-   "joint": 7.0,
-   "keep": 90.8,
-   "louver": 11.3,
-   "metal": 2559.4,
-   "panel": 10450.9,
-   "pv": 167.8,
-   "roof": 4903.3,
-   "roofmetal": 0,
-   "spandrel": 394.8,
-   "stone": 4915.3,
-   "wood": 165.7
-  },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "status": "E1 authored opaque material preservation after normal clean/export"
+ },
+ "o347_e1_logo_v4": {
+  "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
+  "translation": [
+   0,
+   0,
+   0
+  ],
+  "legacy_lod1_disabled": true
  }
 }

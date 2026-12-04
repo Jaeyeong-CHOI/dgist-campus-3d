@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R1.glb",
-   "sha256": "474486b2fd0aa4ed14b3320b28718afc429f484594ee7db6579d03eb9ab7c643",
-   "bytes": 2595176,
-   "triangles": 29038,
+   "sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
+   "bytes": 2262992,
+   "triangles": 28522,
    "materials": 67,
    "textures": 15,
    "images": 15,
@@ -28,14 +28,7 @@
    "extensionsUsed": [],
    "extensionsRequired": []
   },
-  "lod1": {
-   "file": "R1.lod1.glb",
-   "sha256": "12f2518cd051de039f2b88f8365121b6808df25099a53ed902d2bd8de633a839",
-   "bytes": 25780,
-   "triangles": 322,
-   "roundtrip_max_error_m": 1.5258789076710855e-06,
-   "source_note": "far-field LOD from city/terrain layer"
-  },
+  "lod1": null,
   "preview": "preview.jpg",
   "grounds_layer": null
  },

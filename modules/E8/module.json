@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E8.glb",
-   "sha256": "e1703ff360a92662c79504b3bd9c33ce36b6e348f68a9d0d08313f1f8de01d3d",
-   "bytes": 4093036,
-   "triangles": 42880,
-   "materials": 36,
+   "sha256": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
+   "bytes": 4419208,
+   "triangles": 46624,
+   "materials": 38,
    "textures": 17,
    "images": 17,
-   "primitives": 47,
+   "primitives": 48,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "42bf58eb6b21af5228f10f8160b885f5d1ec1ebd5efc5a38a1ba9b6f6c71a021",
-   "bytes": 296588,
+   "sha256": "2476dc1fbc947a47640a46bcf3e9faacc51c84a1c433b22cac841a6b2ed838c3",
+   "bytes": 247576,
    "triangles": 4588,
    "roundtrip_max_error_m": 7.781982418464395e-07,
    "source_note": "far-field LOD from city/terrain layer"
@@ -94,26 +94,26 @@
   ],
   "bbox_local": [
    [
-    -63.706,
-    -1.988,
-    -57.75
+    -63.706298828125,
+    -1.988118290901184,
+    -57.75023651123047
    ],
    [
-    33.407,
-    31.274,
-    31.568
+    33.40687561035156,
+    31.273935317993164,
+    31.56795883178711
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -230.206,
-    78.021,
-    -96.07
+    -230.206298828125,
+    78.02088170909882,
+    -96.07023651123046
    ],
    [
-    -133.093,
-    111.283,
-    -6.752
+    -133.09312438964844,
+    111.28293531799316,
+    -6.752041168212891
    ]
   ]
  },
@@ -302,10 +302,10 @@
   },
   "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
-   "mass": true,
-   "main_facade": true,
+   "mass": false,
+   "main_facade": false,
    "all_facade_detail": false,
-   "colour_dE_le_8": true,
+   "colour_dE_le_8": false,
    "star_overall": false
   },
   "stage_definitions": {
@@ -392,7 +392,22 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "o372_activation": {
+   "source": "campus/o367_e_glass/E8-native-v4/E8-candidate.glb",
+   "source_sha256": "30870c8f6c2668b051bc266e4e56d2d79d82d6a9328e0c7982e9a1ce86ae51d6",
+   "derivation": "E8-native-v4 -> clean_materials (clean_overrides overlay glass.E8=[26,82,137]) -> export_modules.localize; method reproduces live E8 e66b4aee from r7/geo e928b03f (E8-REPRO.json)",
+   "basis": "photo-informed candidate; independent review + parent adoption required before registration"
+  },
+  "o381_glass_tone": {
+   "glass_srgb": [
+    24,
+    102,
+    156
+   ],
+   "lod0": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
+   "lod1": "2476dc1fbc947a47640a46bcf3e9faacc51c84a1c433b22cac841a6b2ed838c3"
+  }
  },
  "exported": "2026-11-27T17:18:37+09:00",
  "style": "clean",

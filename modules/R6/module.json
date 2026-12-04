@@ -16,25 +16,32 @@
  "files": {
   "lod0": {
    "file": "R6.glb",
-   "sha256": "2269c5551a4f4632090b4a8fb09c5cdcca5422be2b36d787b87adbbc49afade4",
-   "bytes": 1926380,
-   "triangles": 19899,
-   "materials": 70,
-   "textures": 14,
-   "images": 14,
-   "primitives": 74,
-   "nodes": 1,
+   "sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
+   "bytes": 772656,
+   "triangles": 11756,
+   "materials": 10,
+   "textures": 0,
+   "images": 0,
+   "nodes": 10,
+   "primitives": 10,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": []
   },
   "lod1": {
-   "file": "R6.lod1.glb",
-   "sha256": "23cdbf7a7451d9818c20733f14e182f1e5ab8b4836213f39f29ed341994b2277",
-   "bytes": 56204,
-   "triangles": 724,
-   "roundtrip_max_error_m": 1.8310546892053026e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "file": "R6.glb",
+   "sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
+   "bytes": 772656,
+   "triangles": 11756,
+   "materials": 10,
+   "textures": 0,
+   "images": 0,
+   "nodes": 10,
+   "primitives": 10,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "exact full-detail native payload shared at both visual LOD levels;772656bytes; no stale geometry"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -84,26 +91,26 @@
   ],
   "bbox_local": [
    [
-    -54.718,
-    -2.309,
-    -38.573
+    -54.50349807739258,
+    -1.8489999771118164,
+    -38.80301284790039
    ],
    [
-    48.064,
-    25.371,
-    29.682
+    47.75583267211914,
+    23.17099952697754,
+    29.501768112182624
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -102.298,
-    75.52,
-    -3.643
+    -102.08349807739258,
+    75.98000002288818,
+    -3.873012847900391
    ],
    [
-    0.484,
-    103.2,
-    64.612
+    0.17583267211914233,
+    100.99999952697753,
+    64.43176811218262
    ]
   ]
  },
@@ -288,7 +295,8 @@
     "judged_on": "2026-11-27T15:23+09:00",
     "note": "o214 M2(이득 0.8~1.25 제한)로 ③ 9.26~10.73 0/5 — 14:15 확정 취소"
    }
-  ]
+  ],
+  "native_scope_note": "Parent accepted bounded v2 source-entry/frame improvement; inherited service17.769mm overlap and unverified rear remain; prior quality flags not upgraded."
  },
  "provenance": {
   "geometry": "procedural mass/facade model from MOLIT register heights, OSM/catalog footprints, drone 3DGS DSM fit; details visually inferred from public photos",
@@ -337,10 +345,16 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "native_r6": {
+   "payload_sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
+   "source_sha256": "1a4531363ff80b86e2fc11981e90a72d6bfd1bd6e601d365c5ad1cc0839242f0",
+   "LOD_policy": "same exact payload at both levels",
+   "ecology_policy": "exact-payload composition receipt required by wrapping late hook"
+  }
  },
  "exported": "2026-11-27T17:18:37+09:00",
- "style": "clean",
+ "style": "authored",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
   "source_geometry_sha256": "1a4531363ff80b86e2fc11981e90a72d6bfd1bd6e601d365c5ad1cc0839242f0",
@@ -361,5 +375,7 @@
    "roofmetal": 794.4
   },
   "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
- }
+ },
+ "native_source": "campus/o353_r_buildings/r6-v2/R6-candidate.blend",
+ "native_build": "campus/o353_r_buildings/r6-v2/build.py"
 }

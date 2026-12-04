@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "H205.glb",
-   "sha256": "15df7ce89327629fd2832c7c582b07798a0cadd97f53d646d793a31190199346",
-   "bytes": 3109992,
+   "sha256": "e56be235fedb6bccc0cab716821b4d897a70bcfd7f5a6898ea855272a85d4410",
+   "bytes": 2940584,
    "triangles": 37341,
    "materials": 38,
    "textures": 17,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "H205.lod1.glb",
-   "sha256": "093200726fcacc28a757f0c6ea46ae33d0e6321ffc8738033b7092b778665eb2",
-   "bytes": 50192,
+   "sha256": "e1b11823faca84408605458692c866acfb84343cf7031a291630bd0cf4a2a5ed",
+   "bytes": 46548,
    "triangles": 567,
    "roundtrip_max_error_m": 1.8615722723325234e-06,
    "source_note": "far-field LOD from city/terrain layer"

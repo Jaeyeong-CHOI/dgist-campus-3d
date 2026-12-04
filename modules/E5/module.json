@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E5.glb",
-   "sha256": "5976f434f99ab11e2e5257e12d0c52e7f52ebaa451eeccb0d06bd43cea24084c",
-   "bytes": 2817368,
-   "triangles": 30051,
-   "materials": 38,
+   "sha256": "12d5309df9f67547449eed3826d57892d37839e2d090b5f6d50ff34dde8426a3",
+   "bytes": 4902104,
+   "triangles": 41204,
+   "materials": 44,
    "textures": 16,
    "images": 16,
-   "primitives": 42,
+   "primitives": 230,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E5.lod1.glb",
-   "sha256": "5aed98e636fa5dc960e9f34b46d1a9fb69243eeefeec8fb5b3fcc47945505a94",
-   "bytes": 58436,
+   "sha256": "da76d786b864ecb567a35dace5eaacfa53cfc764388a1b2bd782a3c517db24a7",
+   "bytes": 50428,
    "triangles": 833,
    "roundtrip_max_error_m": 1.1596679740932814e-06,
    "source_note": "far-field LOD from city/terrain layer"
@@ -84,26 +84,26 @@
   ],
   "bbox_local": [
    [
-    -27.555,
-    -1.785,
-    -29.329
+    -27.555465698242188,
+    -1.7854831218719482,
+    -29.328798294067383
    ],
    [
-    62.643,
-    32.269,
-    22.571
+    62.64317321777344,
+    32.269004821777344,
+    22.5709285736084
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -348.665,
-    81.199,
-    -142.799
+    -348.6654656982422,
+    81.19851687812805,
+    -142.79879829406738
    ],
    [
-    -258.467,
-    115.253,
-    -90.899
+    -258.4668267822266,
+    115.25300482177734,
+    -90.8990714263916
    ]
   ]
  },
@@ -160,7 +160,7 @@
   "evidence_note": "Paths are in the project working tree (not shipped in this package); verdicts are copied verbatim, never re-scored here.",
   "stages": {
    "mass": false,
-   "main_facade": true,
+   "main_facade": false,
    "all_facade_detail": false,
    "colour_dE_le_8": false,
    "star_overall": false
@@ -229,7 +229,13 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "o372_activation": {
+   "source": "campus/o349_academic/E5-native-v3/E5-candidate.glb",
+   "source_sha256": "12d5309df9f67547449eed3826d57892d37839e2d090b5f6d50ff34dde8426a3",
+   "derivation": "copy of frozen candidate",
+   "basis": "photo-informed candidate; independent review + parent adoption required before registration"
+  }
  },
  "exported": "2026-11-27T17:59:50+09:00",
  "style": "clean",

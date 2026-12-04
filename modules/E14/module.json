@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E14.glb",
-   "sha256": "acce18d9254ef5575dbceba1da3d1233ad757b1c8c6f557ada3e08dcc8d7f8c3",
-   "bytes": 316684,
+   "sha256": "eb1407110026054fd9c0b06ce18f3902ccfa87be6fe7d3bf41de9ecb6f69a283",
+   "bytes": 292776,
    "triangles": 1410,
    "materials": 9,
    "textures": 6,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E14.lod1.glb",
-   "sha256": "15646abe4e147c1683d3dab0de27eb53d5cf3850100b3b9dd89e99ba432d7734",
-   "bytes": 6948,
+   "sha256": "a29a06ccd07cf4d85189493bff520aa97dbb4e4fb4f54edd7fd776bdb76c2ebf",
+   "bytes": 6300,
    "triangles": 81,
    "roundtrip_max_error_m": 4.577636616431846e-07,
    "source_note": "far-field LOD from city/terrain layer"

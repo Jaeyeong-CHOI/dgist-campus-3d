@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E4.glb",
-   "sha256": "511aa58c2e443b99c91dd78296fabf0156c4977d7ac1bdbdb53076b6f45cc7ce",
-   "bytes": 3617268,
-   "triangles": 41699,
-   "materials": 41,
+   "sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
+   "bytes": 4164864,
+   "triangles": 42725,
+   "materials": 43,
    "textures": 16,
    "images": 16,
-   "primitives": 58,
+   "primitives": 146,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E4.lod1.glb",
-   "sha256": "cae74ff5ca19f71f37a007408ab44bb15d061e513a95c233e60a4a1bdf6a281d",
-   "bytes": 66220,
+   "sha256": "82a4b39db48958b9015f4731bf16aabbedb96a84520f0b803ba8d6edf64b8584",
+   "bytes": 56000,
    "triangles": 977,
    "roundtrip_max_error_m": 1.2207031261368684e-06,
    "source_note": "far-field LOD from city/terrain layer"
@@ -84,26 +84,26 @@
   ],
   "bbox_local": [
    [
-    -34.15,
-    -3.811,
-    -34.431
+    -34.149635314941406,
+    -3.8109776973724365,
+    -34.43067932128906
    ],
    [
-    71.166,
-    36.671,
-    26.492
+    71.16613006591797,
+    36.67143630981445,
+    26.492341995239258
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -380.72,
-    75.126,
-    -81.651
+    -380.7196353149414,
+    75.12602230262756,
+    -81.65067932128906
    ],
    [
-    -275.404,
-    115.608,
-    -20.728
+    -275.403869934082,
+    115.60843630981445,
+    -20.72765800476074
    ]
   ]
  },
@@ -160,8 +160,8 @@
   },
   "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
-   "mass": true,
-   "main_facade": true,
+   "mass": false,
+   "main_facade": false,
    "all_facade_detail": false,
    "colour_dE_le_8": false,
    "star_overall": false
@@ -247,7 +247,13 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "o372_activation": {
+   "source": "campus/o349_academic/E4-native-v4/E4-candidate.glb",
+   "source_sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
+   "derivation": "copy of frozen candidate",
+   "basis": "photo-informed candidate; independent review + parent adoption required before registration"
+  }
  },
  "exported": "2026-11-27T18:12:07+09:00",
  "style": "clean",

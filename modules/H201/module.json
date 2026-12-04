@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H201.glb",
-   "sha256": "38590d498b3c19d4d0a6adc2e7a185b308bf036b68b0f8403d95a47c8ad61394",
-   "bytes": 2982308,
-   "triangles": 33571,
+   "sha256": "1b7d9cb94699973f266a3ba50613c9474cb71317130d806e3a3c59bb95c2fa46",
+   "bytes": 2687120,
+   "triangles": 33533,
    "materials": 35,
    "textures": 16,
    "images": 16,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "H201.lod1.glb",
-   "sha256": "b13ff6c294d0d8518e3b13e57a8fd7efa748a3c9963cc042e78b533414d2be15",
-   "bytes": 41288,
+   "sha256": "26594275aa6a41f8aca2968284a0965992ec53520f10804e0efdadcee8693d63",
+   "bytes": 37596,
    "triangles": 460,
    "roundtrip_max_error_m": 1.4648437485220711e-06,
    "source_note": "far-field LOD from city/terrain layer"
@@ -212,7 +212,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit)",
-  "last_geometry_round": "o227_nohollow3",
+  "last_geometry_round": "o237_realseal",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -254,11 +254,11 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": false,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "bd2c195b89e3062d945c0d245558f1b98c2d32767bf039fd540e907970eb1bd5",
+  "source_sha256_lod0": "c507de33fdc2a7c713b2be7e968e2380c8b2c4bc627daf19ac0551f67626447e",
   "bake_snapshot": "5ebb8518dd4a7f13",
   "bake_release": "campus-r8-bake8-34e7552f5146",
   "bake_parent_geometry_sha256": "362da903bbd2271cbef06e3cc059483ec591035da83d84a6488a8f4afeffc37a",
-  "live_geometry_sha256": "362da903bbd2271cbef06e3cc059483ec591035da83d84a6488a8f4afeffc37a",
+  "live_geometry_sha256": "133ea44a228c3fbb12ffb536dc97d228a0ab98efcbaafdbf5fd362103c5cd580",
   "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
   "sources": [
    {
@@ -289,22 +289,22 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-11-28T13:11:07+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "362da903bbd2271cbef06e3cc059483ec591035da83d84a6488a8f4afeffc37a",
-  "geometry_digest": "8d4276dbc9f5b46f5d94404a7fd85fe921758d94bf6e2ee1a51f8c973f21eb79",
+  "source_geometry_sha256": "133ea44a228c3fbb12ffb536dc97d228a0ab98efcbaafdbf5fd362103c5cd580",
+  "geometry_digest": "63d2c5fcee4f038133b8b0ddf62b1b3aa2960f265b153acf18530ec594870896",
   "texture_bytes": 816477,
   "classes_m2": {
    "brick": 4822.7,
-   "concrete": 3901.2,
+   "concrete": 3777.3,
    "dark": 8082.4,
    "facade": 0,
    "glass": 1136.0,
    "joint": 229.5,
    "keep": 13.7,
-   "metal": 846.5,
+   "metal": 846.4,
    "panel": 267.4,
    "roof": 1033.6,
    "roofmetal": 138.0,

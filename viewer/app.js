@@ -140,8 +140,10 @@ loader.register(parser => { const orig = parser.loadImageSource;
 const L = idx.layers, sum = a => a.reduce((s, x) => s + (x.bytes || 0), 0);
 const veg = (L.vegetation || []).filter(v => !lite || v.lite !== false);
 const useLandmarks = q.get('landmarks') !== '0' && !lite;
-let total = (L.terrain.bytes || 0) + (L.terrain.backdrop_bytes || 0) + sum(L.roads) + sum(L.grounds) + sum(L.water || []) + sum(veg) + (useLandmarks ? sum(L.landmarks) : 0)
-  + idx.modules.reduce((s, m) => s + (m.lod1_bytes || 0) + (lite ? 0 : m.bytes), 0);
+const forecourtLite = new Set(['r1-stone-sphere', 'o398-r1-forecourt-paving', 'o350-v6-central', 'o350-v6-connector', 'o350-v6-sphere', 'o350-v6-lettering']);
+const loadLandmark = l => useLandmarks || l.id === 'o350-r1-logo-v2' || (lite && q.get('landmarks') !== '0' && forecourtLite.has(l.id));
+let total = (L.terrain.bytes || 0) + (L.terrain.backdrop_bytes || 0) + sum(L.roads) + sum(L.grounds) + sum(L.water || []) + sum(veg) + sum(L.landmarks.filter(loadLandmark))
+  + idx.modules.reduce((s, m) => s + (m.lod1_bytes || 0) + (!lite || !m.lod1 ? m.bytes : 0), 0);
 const bar = $('bar'), barText = $('bartext');
 function progress() {
   const f = Math.min(1, stat.bytes / Math.max(total, 1)); bar.style.width = (f * 100).toFixed(1) + '%';
@@ -234,10 +236,10 @@ const setModel = (m, o) => { m.holder.children.filter(c => c !== m.label).forEac
 await Promise.all(mods.filter(m => m.lod1).map(m => load(m.lod1, m.lod1_v).then(o => { if (!m.full) setModel(m, o); }).catch(fail)));
 const order = [...mods].sort((a, b) => camera.position.distanceTo(a.holder.position) - camera.position.distanceTo(b.holder.position));
 let next = 0;
-async function worker() { while (!lite && next < order.length) { const m = order[next++];
+async function worker() { while (next < order.length) { const m = order[next++]; if (lite && m.lod1) continue;
   try { const o = await load(m.lod0, m.v); m.full = true; setModel(m, o); stat.lod0++; } catch (e) { fail(e); } } }
 jobs.push(worker(), worker(), worker(), worker());
-if (useLandmarks) for (const l of L.landmarks) jobs.push(load(l.glb, l.v).then(o => groups.landmarks.add(prep(o))).catch(fail));
+for (const l of L.landmarks) if (loadLandmark(l)) jobs.push(load(l.glb, l.v).then(o => groups.landmarks.add(prep(o))).catch(fail));
 Promise.all(jobs).then(() => { stat.done = true; stat.loadSeconds = (performance.now() - stat.t0) / 1000; shadowDirty(); progress(); });
 
 // ---- UI ----
@@ -343,6 +345,45 @@ window.__d3mem = () => ({ ...renderer.info.memory, programs: (renderer.info.prog
 if (q.get('b')) { const m = mods.find(x => x.id === q.get('b')); if (m) select(m, false); }
 if (idx.generated) $('upd').textContent = '미리보기 갱신 ' + fmtT(idx.generated);
 
+// Keep E6's cheap silhouette at entry. Once approached, retain its detail for this visit.
+const liteE6 = lite ? mods.find(m => m.id === 'E6' && m.lod1) : null;
+// Omit sub-facade hardware at approach distance, restore it once near.
+const approachHidden = [];
+const fineMaterials = new Set(['seal', 'reveal', 'o208-core-shadow-decal',
+  'array-cell', 'aluminum-light', 'steel', 'silver']);
+function revealNearE6() {
+  if (approachHidden.length && camera.position.distanceToSquared(liteE6.holder.position) <= 90 * 90) {
+    for (const mesh of approachHidden) mesh.visible = true;
+    approachHidden.length = 0;
+    shadowDirty();
+  }
+}
+let detailPending = false, retryDetailAt = 0;
+async function refineE6(now) {
+  if (!liteE6 || liteE6.full || detailPending || now < retryDetailAt ||
+      camera.position.distanceToSquared(liteE6.holder.position) > 120 * 120) return;
+  detailPending = true;
+  try {
+    const model = await load(liteE6.lod0, liteE6.v);
+    model.traverse(mesh => {
+      if (mesh.isMesh && mesh.visible && fineMaterials.has(mesh.material.name)) {
+        mesh.visible = false;
+        approachHidden.push(mesh);
+      }
+    });
+    setModel(liteE6, model);
+    revealNearE6();
+    liteE6.full = true;
+    stat.lod0++;
+    shadowDirty();
+  } catch (err) {
+    retryDetailAt = performance.now() + 60000;
+    fail(err);
+  } finally {
+    detailPending = false;
+  }
+}
+
 const statEl = $('stat'); let last = performance.now(), frames = 0, fpsT = last, slow = 0, tick = 0;
 renderer.setAnimationLoop(() => {
   const now = performance.now(), dt = Math.min(0.1, (now - last) / 1000); last = now; frames++;
@@ -358,7 +399,7 @@ renderer.setAnimationLoop(() => {
   sky.position.copy(camera.position);
   renderer.info.reset();
   if (ao && composer) composer.render(); else renderer.render(scene, camera);
-  if (tick++ % 6 === 0) layoutLabels();
+  if (tick++ % 6 === 0) { layoutLabels(); if (liteE6 && !liteE6.full) refineE6(now); else if (approachHidden.length) revealNearE6(); }
   o83lbl = (showLabels || sel) ? 8 : Math.max(0, o83lbl - 1); if (o83lbl > 0) labels.render(scene, camera);   // o83_perf2: only while a label can show
   if (now - fpsT > 1000) { stat.fps = frames * 1000 / (now - fpsT); frames = 0; fpsT = now; stat.triangles = renderer.info.render.triangles; stat.calls = renderer.info.render.calls;
     statEl.textContent = `건물 ${mods.length}동${lite ? ' (가벼운 모델)' : ` (상세 ${stat.lod0}/${mods.length})`} · ${stat.fps.toFixed(0)} fps · 삼각형 ${(stat.triangles / 1e6).toFixed(2)}M${stat.errors.length ? ' · 오류 ' + stat.errors.length : ''}`;
@@ -367,3 +408,10 @@ renderer.setAnimationLoop(() => {
       if (slow === 3 && ao && !q.has('ao')) { ao = false; $('t-ao').checked = false; slow = 0; }   // drop AO first
       else if (slow === 5) $('hint').classList.add('show'); } }
 });
+
+window.__r1Integration = () => {
+ const m=mods.find(m=>m.id==='R1'); const meshes=[];
+ m.holder.traverse(o=>{if(o.isMesh) meshes.push({uuid:o.uuid,triangles:o.geometry.index?o.geometry.index.count/3:o.geometry.attributes.position.count/3});});
+ const roots=[];groups.landmarks.traverse(o=>{if(o.name==='R1_LOGO_V2_LOCAL_FRAME')roots.push({uuid:o.uuid,position:o.position.toArray(),world:o.getWorldPosition(new THREE.Vector3()).toArray()});});
+ return {full:m.full,lod1:m.lod1,meshes,roots,distance:camera.position.distanceTo(m.holder.position),camera:camera.position.toArray()};
+};

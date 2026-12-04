@@ -10,31 +10,35 @@
  "register_id": "10521100220172",
  "use": "academic",
  "floors_above_ground": 7,
- "height_m": 35.2,
+ "height_m": 34.9630012512207,
  "height_source": "MOLIT_register",
  "parts": [],
  "files": {
   "lod0": {
    "file": "E2.glb",
-   "sha256": "36e5440baac05a96432fc6fbe369cb5ce5ae8d09feef46a4f974ab9f9516b87b",
-   "bytes": 3680776,
-   "triangles": 38465,
-   "materials": 35,
-   "textures": 15,
-   "images": 15,
-   "primitives": 43,
+   "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+   "bytes": 1669264,
+   "triangles": 23922,
+   "materials": 7,
+   "textures": 1,
+   "images": 1,
+   "primitives": 7,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": []
   },
   "lod1": {
-   "file": "E2.lod1.glb",
-   "sha256": "ed211dca117b8d3a46f576aaf1527cf7b0eb9e3c5a6bfdc03dd8a93aaafaa83e",
-   "bytes": 57688,
-   "triangles": 821,
-   "roundtrip_max_error_m": 1.3732910133512632e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "file": "E2.glb",
+   "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+   "bytes": 1669264,
+   "triangles": 23922,
+   "materials": 7,
+   "textures": 1,
+   "images": 1,
+   "primitives": 7,
+   "external_uris": [],
+   "source_note": "same native authored asset; original sourceLOD file preserved unused"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -84,26 +88,26 @@
   ],
   "bbox_local": [
    [
-    -38.119,
-    -5.127,
-    -32.1
+    -29.463018100971148,
+    -1.73699951171875,
+    -30.894030500162824
    ],
    [
-    55.641,
-    37.849,
-    22.246
+    59.34794821095064,
+    34.9630012512207,
+    21.979657091653383
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -408.059,
-    71.61,
-    55.8
+    -399.40301810097117,
+    75.00000048828124,
+    57.00596949983718
    ],
    [
-    -314.299,
-    114.586,
-    110.146
+    -310.5920517890494,
+    111.7000012512207,
+    109.87965709165339
    ]
   ]
  },
@@ -148,7 +152,7 @@
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-26T16:14+09:00 (mass: STATUS/o30_judge.md)",
-  "last_geometry_round": "o227_nohollow3",
+  "last_geometry_round": "o241_e2core",
   "evidence": {
    "stage_table": "STATUS/b15-audit.md#동별-판정",
    "face_check": "STATUS/b16-facecheck.md#동별-요약",
@@ -161,7 +165,7 @@
   "evidence_note": "Paths are in the project working tree (not shipped in this package); b15 verdicts are copied verbatim and only the stages in quality.stage_overrides are replaced by later independent verdicts, never re-scored here.",
   "stages": {
    "mass": false,
-   "main_facade": true,
+   "main_facade": false,
    "all_facade_detail": false,
    "colour_dE_le_8": false,
    "star_overall": false
@@ -202,12 +206,12 @@
   "restricted_source_rgb_embedded": false,
   "official_vr_used_as_statistic_only": true,
   "viewer_rev": "1150",
-  "source_sha256_lod0": "5c7919d977e66dcd833cfe7278728cf1513c00944083c8c5782e08565fbbc2c1",
+  "source_sha256_lod0": "0d79d1a0f61b84b39692ba9d42e851114774d460b6f96225a27ef2097ae1e6ca",
   "bake_snapshot": "5ebb8518dd4a7f13",
   "bake_release": "campus-r8-bake8-34e7552f5146",
   "bake_parent_geometry_sha256": "bf7851df5ca262bd09af8ab7cdeccfefa8495ec10e56cc6a2b95f488a84990d8",
-  "live_geometry_sha256": "43f2c7785b50c52f3f4e594f1130fa3674bc16bba9df358360fc8593cd131ae5",
-  "bake_status": "n/a (style=clean: LOD0 geometry = live authored campus/r7/geo, not a bake)",
+  "live_geometry_sha256": "c6f889ea99c4821ba2e309acd675d292ac36763787d681b1324441842f26a342",
+  "bake_status": "not-used-native-blender",
   "sources": [
    {
     "url": "https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf",
@@ -241,28 +245,18 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "native_blender": {
+   "source": "campus/o349_academic/E2-native-v5",
+   "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+   "basis": "photo-informed candidate; parent acceptance required before registration"
+  }
  },
- "exported": "2026-11-27T17:59:50+09:00",
+ "exported": "2026-11-28T13:43:20+09:00",
  "style": "clean",
  "clean_materials": {
-  "generator": "scripts/release/clean_materials.py",
-  "source_geometry_sha256": "43f2c7785b50c52f3f4e594f1130fa3674bc16bba9df358360fc8593cd131ae5",
-  "geometry_digest": "3460018fc01aa26595d8cda734fb37a4d9b3e97efb67b607ffd2d9a5a104b5ca",
-  "texture_bytes": 939546,
-  "classes_m2": {
-   "concrete": 19915.6,
-   "dark": 0,
-   "glass": 5448.8,
-   "joint": 364.8,
-   "keep": 19.5,
-   "louver": 170.5,
-   "metal": 1890.4,
-   "panel": 5438.4,
-   "roof": 3415.7,
-   "spandrel": 310.4,
-   "stone": 5902.2
-  },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "generator": "campus/o349_academic/E2-native-v5/build.py",
+  "source_geometry_sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+  "note": "native Blender materials, original E2 label retained"
  }
 }

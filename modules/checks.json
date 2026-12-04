@@ -1,16 +1,16 @@
 {
  "E1": {
   "roundtrip_max_error_m": 1.5258789289873675e-06,
-  "bounds_vs_viewer_max_m": 0.0,
+  "bounds_vs_viewer_max_m": 19.530853271484375,
   "private_hits_json": [],
   "private_hits_bin": [],
   "removed": {
    "asset.extras": true,
    "root.extras": false,
-   "object.extras": 82
+   "object.extras": 10
   },
-  "materials_renamed": 51,
-  "model_base_minus_origin_m": -7.157,
+  "materials_renamed": 9,
+  "model_base_minus_origin_m": -0.177,
   "external_uris": []
  },
  "E14": {

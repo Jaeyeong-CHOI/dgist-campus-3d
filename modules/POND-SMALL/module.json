@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "POND-SMALL.glb",
-   "sha256": "107ba2cd55f041017c98da9d4d435479ac1ca2fb6d6e21b85cf6d339b4ba5e0f",
-   "bytes": 572680,
+   "sha256": "44bcf0ff69f764e28540b9d108b1604005cc2d4d9b7c0b4db5793fc2ab81cd9e",
+   "bytes": 497360,
    "triangles": 1144,
    "materials": 11,
    "textures": 11,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "POND-SMALL.lod1.glb",
-   "sha256": "f302e8d5db267d9a76fc156ba4ba4b5bd023c56f721509d8a0a280e6600b17a7",
-   "bytes": 5960,
+   "sha256": "70e5b0769d2cc06c1aeec17b3b89cba376e0f67c86635ea545523c1c27a8bbde",
+   "bytes": 5640,
    "triangles": 32,
    "roundtrip_max_error_m": 6.294250454175199e-08,
    "source_note": "far-field LOD from city/terrain layer"
