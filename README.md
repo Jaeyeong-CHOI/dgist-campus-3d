@@ -5,7 +5,7 @@
 **대구경북과학기술원(DGIST) 캠퍼스를 건물 한 동씩 떼어 쓸 수 있게 재현한 3D 모델**
 
 [![Live viewer](https://img.shields.io/badge/%EB%B0%94%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-viewer-2f6fdb?style=for-the-badge)](https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/)
-![Version](https://img.shields.io/badge/version-v0.1.3-2f6fdb?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v0.1.4-2f6fdb?style=for-the-badge)
 ![Buildings](https://img.shields.io/badge/buildings-37-4c9a6a?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-glTF%202.0-6b6b6b?style=for-the-badge)
 ![Models](https://img.shields.io/badge/models-CC%20BY%204.0-e0a81c?style=for-the-badge)
@@ -23,7 +23,7 @@
 DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하는 데모나 영상·이미지 같은 콘텐츠를 만들 때 누구나 자유롭게 가져다 쓸 수 있도록 공개합니다. 건물 37동은 한 동씩 따로 떼어 쓸 수 있는 모듈로 나누어 두었고, 지형·도로·나무·물길도 각각 별도 파일입니다.
 
 > [!NOTE]
-> **작업 진행 중** — 지금 올라온 것은 중간본 **v0.1.3**(2026-12-04)입니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
+> **작업 진행 중** — 지금 올라온 것은 중간본 **v0.1.4**(2026-12-12)입니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
 
 이 저장소는 DGIST의 공식 자료가 아니며, 학교와 무관한 개인 연구 프로젝트입니다.
 
@@ -106,7 +106,7 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 ## 현재 상태
 
-<sub>v0.1.3 · 2026-12-04 기준</sub>
+<sub>v0.1.4 · 2026-12-12 기준</sub>
 
 - **건물 37동** — 5단계 검수 185칸 중 31칸 통과(매스 3동, 주요 입면 27동, 전 면 디테일 1동, 색 0동). 동별 판정은 `modules/<동>/module.json` 의 `quality`. v0.1.2(44칸)보다 줄어든 것은 E1·E2·E3·E4·E5·E8의 형상을 새로 바꾸면서 이전 형상에 대한 판정을 이어받지 않았기 때문이고(재판정 전), 건물 단계와 공통 항목을 합친 전체 진행률은 재판정 뒤 다시 계산합니다. 창 배치·출입부 같은 세부는 아직 실제와 차이가 나는 동이 많습니다.
 - **재질** — 재질 종류를 이름 규칙으로 나눈 것이라 틀린 곳이 있을 수 있고, 유리 층 띠와 패널 줄눈은 형상이 아니라 텍스처입니다. 유리는 비치지 않는 반사 유리(뒤에 어두운 실내 판)로 만들었고, 실제보다 조금 푸르게 양식화했습니다.
@@ -124,7 +124,7 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 출처 표시 조건과 자료별 라이선스는 [LICENSE.md](LICENSE.md)와 [SOURCES.md](SOURCES.md)에 있습니다. 최소 표기 예:
 
-> DGIST campus 3D v0.1.3 (2026-12-04), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
+> DGIST campus 3D v0.1.4 (2026-12-12), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
 
 'DGIST' 명칭과 사인 형상은 모델의 일부로 들어 있지만, 상표에 대한 권리를 부여하지 않습니다.
 
@@ -139,4 +139,4 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 - **Licence:** models CC BY 4.0, code MIT. See [LICENSE.md](LICENSE.md) and [SOURCES.md](SOURCES.md) for attribution.
 
 > [!NOTE]
-> **Work in progress** — this is interim release **v0.1.3** (2026-12-04); see [CHANGELOG.md](CHANGELOG.md). Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.
+> **Work in progress** — this is interim release **v0.1.4** (2026-12-12); see [CHANGELOG.md](CHANGELOG.md). Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.
