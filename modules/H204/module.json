@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H204.glb",
-   "sha256": "541eac9289b4839c7924c40f6eb7a5f51450b13fe99af7d97f8b55fbb7f0f484",
-   "bytes": 2675952,
-   "triangles": 33654,
+   "sha256": "36cfd44f617b50de153d36dfa6f6665bea82f6b513e8a22e51fab85165f990aa",
+   "bytes": 2675840,
+   "triangles": 33641,
    "materials": 30,
    "textures": 14,
    "images": 14,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 64 shaft frame faces to LOD0. Removed 8 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 5690 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 10 more faces with unmodulated brick UVs from LOD0. Carried the authored window colour and metallic-roughness maps at 256 px onto 456 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored selected exterior frame surfaces from the detailed model after the vent and glass corrections. Added eight exposed window-frame triangles that exactly match LOD0. The reviewed window colours and other trim remain intact.",
+   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 64 shaft frame faces to LOD0. Removed 8 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 5690 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 10 more faces with unmodulated brick UVs from LOD0. Carried the authored window colour and metallic-roughness maps at 256 px onto 456 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored selected exterior frame surfaces from the detailed model after the vent and glass corrections. Added eight exposed window-frame triangles that exactly match LOD0. The reviewed window colours and other trim remain intact. Removed 13 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "541eac9289b4839c7924c40f6eb7a5f51450b13fe99af7d97f8b55fbb7f0f484"
+   "source_sha256": "36cfd44f617b50de153d36dfa6f6665bea82f6b513e8a22e51fab85165f990aa"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "dac4a2b1de204a0a51a9fe031dfac1ee8c18f94965c2dc9ecee60104fa078cb9",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:17:47+09:00",
+ "exported": "2026-12-20T07:22:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

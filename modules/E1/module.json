@@ -24,8 +24,8 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "bytes": 3801348,
-   "triangles": 54068,
+   "bytes": 3801312,
+   "triangles": 54065,
    "materials": 10,
    "primitives": 10,
    "nodes": 10,
@@ -34,11 +34,11 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "sha256": "dd3d077f6f3efaddaaa94c7b70ee80dc8d51e0ae91fc4336e82ea0d9c4908e12"
+   "sha256": "43ad5ffa9b3585ab3f383415e575aefce0164e09ceab26a428be312cdf0ec22d"
   },
   "lod1": {
    "generator": "tools/build_lod1.py",
-   "source_note": "Retained garden paths and planting fixes. Trimmed east and west glazing only where it was coplanar with the stone parapet. Joined the two convention hall bands and removed the enclosed end caps.",
+   "source_note": "Retained garden paths and planting fixes. Trimmed east and west glazing only where it was coplanar with the stone parapet. Joined the two convention hall bands and removed the enclosed end caps. Removed 3 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
    "file": "E1.lod1.glb",
    "sha256": "63c620fab17cb221137bbbe655b0e7cd1246e63ef2610fd4b4e002939d461362",
    "bytes": 752140,
@@ -51,7 +51,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_sha256": "dd3d077f6f3efaddaaa94c7b70ee80dc8d51e0ae91fc4336e82ea0d9c4908e12"
+   "source_sha256": "43ad5ffa9b3585ab3f383415e575aefce0164e09ceab26a428be312cdf0ec22d"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -228,7 +228,7 @@
   "v015_base_lod0_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:05:17+09:00",
+ "exported": "2026-12-20T07:22:53+09:00",
  "style": "authored",
  "clean_materials": {
   "status": "E1 authored opaque material preservation after normal clean/export",

@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H101.glb",
-   "sha256": "eba8a6cf4ed07a98a1befe927c2315adf6161c9fdc13a5e01c8c0678ebc0a392",
-   "bytes": 1793148,
-   "triangles": 18324,
+   "sha256": "f4fbf9548e30f3d7843c4c7b2b5a1c1afcffad8f9faa46c92ca7db44140038a1",
+   "bytes": 1793036,
+   "triangles": 18305,
    "materials": 29,
    "textures": 17,
    "images": 17,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and exposed window frames. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 3819 uniquely matching faces with a 256px procedural tile from the detail model. Matched 9 shaft frame triangles, restored 9 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 98 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 186 far triangles, preserving corner tints and UVs. Restored 282 visible triangles of the anodized window frames.",
+   "source_note": "Restored selected window divider seals and exposed window frames. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 3819 uniquely matching faces with a 256px procedural tile from the detail model. Matched 9 shaft frame triangles, restored 9 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 98 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 186 far triangles, preserving corner tints and UVs. Restored 282 visible triangles of the anodized window frames. Removed 19 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "eba8a6cf4ed07a98a1befe927c2315adf6161c9fdc13a5e01c8c0678ebc0a392"
+   "source_sha256": "f4fbf9548e30f3d7843c4c7b2b5a1c1afcffad8f9faa46c92ca7db44140038a1"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -304,7 +304,7 @@
   "v015_base_lod0_sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:06:22+09:00",
+ "exported": "2026-12-20T07:22:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
