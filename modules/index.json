@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T08:19:12+09:00",
+ "exported": "2026-12-20T08:22:16+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -125,9 +125,9 @@
    "name": "화학물리학관",
    "path": "E2/",
    "glb": "E2/E2.glb",
-   "sha256": "c12ef97cfa5c800c1b9b55ba98a3057a1779cc0f9635dae5352b1a5f7afa4eeb",
-   "bytes": 1669248,
-   "triangles": 23919,
+   "sha256": "09de26a7a5d1fc1962fb81f1e48b8bf84c6b99f84429676ca71a52b2541ce62c",
+   "bytes": 1668408,
+   "triangles": 23907,
    "materials": 7,
    "placement_translation": [
     -369.94,
@@ -785,8 +785,8 @@
    "name": "차세대반도체융합연구소",
    "path": "R6/",
    "glb": "R6/R6.glb",
-   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
-   "bytes": 745608,
+   "sha256": "8d17af090d4f1406c115a3be7c022c079c6e4ed6fa1f812ba9efea393f14581f",
+   "bytes": 747272,
    "triangles": 11472,
    "materials": 10,
    "placement_translation": [

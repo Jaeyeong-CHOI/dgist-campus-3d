@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R6.glb",
-   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
-   "bytes": 745608,
+   "sha256": "8d17af090d4f1406c115a3be7c022c079c6e4ed6fa1f812ba9efea393f14581f",
+   "bytes": 747272,
    "triangles": 11472,
    "materials": 10,
    "textures": 0,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "R6.glb",
-   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
-   "bytes": 745608,
+   "sha256": "8d17af090d4f1406c115a3be7c022c079c6e4ed6fa1f812ba9efea393f14581f",
+   "bytes": 747272,
    "triangles": 11472,
    "materials": 10,
    "textures": 0,
@@ -355,7 +355,7 @@
   "v015_base_lod0_sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:19:50+09:00",
+ "exported": "2026-12-20T08:22:16+09:00",
  "style": "authored",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

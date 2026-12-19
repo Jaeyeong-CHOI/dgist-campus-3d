@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "7ef59aeda231",
- "generated": "2026-12-20T08:19:12+09:00",
+ "build": "f3d26f5c76d8",
+ "generated": "2026-12-20T08:22:16+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -206,8 +206,8 @@
    "name": "화학물리학관",
    "lod0": "modules/E2/E2.glb",
    "lod1": "modules/E2/E2.glb",
-   "bytes": 1669248,
-   "triangles": 23919,
+   "bytes": 1668408,
+   "triangles": 23907,
    "translation": [
     -369.94,
     76.737,
@@ -218,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "c12ef97cfa5c",
-   "lod1_bytes": 1669248,
-   "lod1_v": "c12ef97cfa5c",
+   "v": "09de26a7a5d1",
+   "lod1_bytes": 1668408,
+   "lod1_v": "09de26a7a5d1",
    "style": "clean",
    "stages": [
     [
@@ -244,8 +244,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T07:22:53+09:00"
+   "updated": "2026-12-20T08:22:16+09:00",
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "E3",
@@ -1507,8 +1507,8 @@
    "bake_status": "n/a",
    "height_m": 37.77,
    "v": "a43a5e07801c",
-   "lod1_bytes": 716360,
-   "lod1_v": "b7e04a172f9a",
+   "lod1_bytes": 831332,
+   "lod1_v": "7a6da3499df9",
    "style": "clean",
    "stages": [
     [
@@ -1533,7 +1533,7 @@
     ]
    ],
    "updated": "2026-12-20T07:19:12+09:00",
-   "lod1_updated": "2026-12-20T07:21:13+09:00"
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "R5",
@@ -1586,7 +1586,7 @@
    "name": "차세대반도체융합연구소",
    "lod0": "modules/R6/R6.glb",
    "lod1": "modules/R6/R6.glb",
-   "bytes": 745608,
+   "bytes": 747272,
    "triangles": 11472,
    "translation": [
     -47.58,
@@ -1598,9 +1598,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "04457844c862",
-   "lod1_bytes": 745608,
-   "lod1_v": "04457844c862",
+   "v": "8d17af090d4f",
+   "lod1_bytes": 747272,
+   "lod1_v": "8d17af090d4f",
    "style": "authored",
    "stages": [
     [
@@ -1624,8 +1624,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T05:19:50+09:00",
-   "lod1_updated": "2026-12-20T05:19:50+09:00"
+   "updated": "2026-12-20T08:22:16+09:00",
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "R7",
