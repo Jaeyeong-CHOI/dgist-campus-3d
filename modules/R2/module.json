@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R2.lod1.glb",
-   "sha256": "d54abc803a0fe350d860d2db84024c71b29f09bece22142fdcaa6df54198fce1",
-   "bytes": 671380,
-   "triangles": 28610,
+   "sha256": "5f592b71dd411f30b81708ac9c4b0cb21da3e1a3d990f12cbd59e3e157791ddf",
+   "bytes": 704176,
+   "triangles": 30409,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry. Connected 8 additional exposed frame edges to recessed glazing. Transferred glazing tint, UVs and reflection maps to 1835 matching far triangles, retaining existing window returns. Restored 712 visible metal-band, vertical-member side and west-door-frame faces from LOD0. Removed 36 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
+   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry. Connected 8 additional exposed frame edges to recessed glazing. Transferred glazing tint, UVs and reflection maps to 1835 matching far triangles, retaining existing window returns. Restored 712 visible metal-band, vertical-member side and west-door-frame faces from LOD0. Removed 36 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained. Restored exact detail-source north window side returns, upper sills and south horizontal transom faces; current tint/material retained. Open seams and existing topology limitations remain.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "16ef083d2b4c152396aef65543ce23583123444bc3de7bdc191460d43001c0eb"
   },
@@ -326,7 +326,7 @@
   "v015_base_lod0_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T07:22:53+09:00",
+ "exported": "2026-12-20T08:14:50+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
