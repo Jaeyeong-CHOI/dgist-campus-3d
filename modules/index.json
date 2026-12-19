@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T08:14:50+09:00",
+ "exported": "2026-12-20T08:16:40+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -147,9 +147,9 @@
    "name": "전기전자컴퓨터공학관",
    "path": "E3/",
    "glb": "E3/E3.glb",
-   "sha256": "be1cf9f0a7c3186c6c60c65627f3373f23e34aeecbbfab4b913c7876f4b2c800",
-   "bytes": 4262304,
-   "triangles": 35950,
+   "sha256": "53eea4149d18b83a36aab51f2f7258b61f4f51580cb8f47e802c1fddca81b8b4",
+   "bytes": 4250744,
+   "triangles": 35788,
    "materials": 32,
    "placement_translation": [
     -351.77,
