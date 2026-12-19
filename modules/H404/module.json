@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H404.glb",
-   "sha256": "873136da8a8e2dcfc8c09a78852611fced4a0b6e8a483b3388bc84d7be80d24f",
-   "bytes": 2748284,
-   "triangles": 34019,
+   "sha256": "28169028d110de9050f3392919ef36f10c30a3d71cd792ff9fc9996813b07855",
+   "bytes": 2742700,
+   "triangles": 33886,
    "materials": 35,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H404.lod1.glb",
-   "sha256": "bfb675a943ee7d320ef37197e917a3a8bb56c5cd3f0238daf30bbad27e7832c9",
-   "bytes": 506572,
-   "triangles": 24083,
+   "sha256": "ba032fddbec69b90e9bb33f7841647be710b793697decad5b03b77b0ab4dc178",
+   "bytes": 512136,
+   "triangles": 24162,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding.",
+   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 106 shaft frame faces to LOD0. Restored 106 missing frame triangles. Removed 27 fully covered triangles from double-sided glass.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "873136da8a8e2dcfc8c09a78852611fced4a0b6e8a483b3388bc84d7be80d24f"
+   "source_sha256": "28169028d110de9050f3392919ef36f10c30a3d71cd792ff9fc9996813b07855"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -252,7 +252,7 @@
   "v015_base_lod0_sha256": "4b7d6b3a33135a942bbda181e25372373cf3c8f9c548f70edc66ec3852181026",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T04:20:19+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

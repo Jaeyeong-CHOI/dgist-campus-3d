@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H401.glb",
-   "sha256": "7de688c00807fec69ad98dffad8c359b9b083ac7a8db500a7133282a5ebd7ad5",
-   "bytes": 3908540,
-   "triangles": 49190,
+   "sha256": "b60da8851491c38dfdfc01e8c1b28076b82b62be523e6f3d768311810a8221ca",
+   "bytes": 3907408,
+   "triangles": 49163,
    "materials": 36,
    "textures": 16,
    "images": 16,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H401.lod1.glb",
-   "sha256": "fb8531c2269b1f6f61d8f14be5864dfe2a1e8e8bda3aa5d359c10685e7366fc4",
-   "bytes": 425540,
-   "triangles": 18708,
+   "sha256": "3f5308a387246113a1e41a0bac186d042d5528b7876cd77e7a233bcd460af02b",
+   "bytes": 426996,
+   "triangles": 18735,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 27 shaft frame faces to LOD0. Restored 27 missing frame triangles.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "7de688c00807fec69ad98dffad8c359b9b083ac7a8db500a7133282a5ebd7ad5"
+   "source_sha256": "b60da8851491c38dfdfc01e8c1b28076b82b62be523e6f3d768311810a8221ca"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -308,7 +308,7 @@
   "v015_base_lod0_sha256": "9f3920cf8812049df3eaeaa5e00a971752662b47741602a1ca98d4e06b9df904",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T04:20:19+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

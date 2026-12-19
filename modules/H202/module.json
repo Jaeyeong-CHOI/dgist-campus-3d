@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H202.glb",
-   "sha256": "ec8baa3b22fe2e00505244886e0a110e3e7f6418ffe77001aa586e97d0a72291",
-   "bytes": 2779600,
-   "triangles": 35079,
+   "sha256": "5501cc3de80bba7e8a01a622e713047f37bdeeee3ef4f22a7e83629e89b666b6",
+   "bytes": 2778844,
+   "triangles": 35061,
    "materials": 31,
    "textures": 14,
    "images": 14,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "H202.lod1.glb",
-   "sha256": "5d63fcac159d30adfee3d7f20ce33c123d2ba2edb1573bf31572c47cce3e8106",
-   "bytes": 370148,
+   "sha256": "8381d2623a7df5b813d0dcf284d11b748e26b103ad5acefd57b8f3fecc8b81db",
+   "bytes": 369908,
    "triangles": 18224,
    "materials": 4,
    "textures": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding.",
+   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 18 shaft frame faces to LOD0.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "ec8baa3b22fe2e00505244886e0a110e3e7f6418ffe77001aa586e97d0a72291"
+   "source_sha256": "5501cc3de80bba7e8a01a622e713047f37bdeeee3ef4f22a7e83629e89b666b6"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -296,7 +296,7 @@
   "v015_base_lod0_sha256": "e01c6e2bc333b54be4efcf091856b93e72c9c439ea63a3aaed523d0010c8fe3b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T04:20:19+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H302.glb",
-   "sha256": "d18a50be833239dda75d232ba1219e1480b30ddb1189a815eaa31ada9ef5d5cb",
-   "bytes": 4107292,
-   "triangles": 51231,
+   "sha256": "98c768c7b01c63671c89fd03faed822afe97b020c86c5c95f5fa7e4ce3598295",
+   "bytes": 4103928,
+   "triangles": 51151,
    "materials": 42,
    "textures": 18,
    "images": 18,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H302.lod1.glb",
-   "sha256": "c7434e34acad2d824a40a004190aa50abec64adc9a98f728b74f40775bb17215",
-   "bytes": 463928,
-   "triangles": 19853,
+   "sha256": "a1d24b1bb78933f30492917b9d2ebb7cb05be2782c20852d56a0fe194c5c0b06",
+   "bytes": 466328,
+   "triangles": 19869,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d18a50be833239dda75d232ba1219e1480b30ddb1189a815eaa31ada9ef5d5cb"
+   "source_sha256": "98c768c7b01c63671c89fd03faed822afe97b020c86c5c95f5fa7e4ce3598295"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -354,7 +354,7 @@
   "v015_base_lod0_sha256": "45215bb0d8196e962748ad615235a5b6e6d7ab8ff49ef2aa40b06f89fd1e5e6c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T04:20:19+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
