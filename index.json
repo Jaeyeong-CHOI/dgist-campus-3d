@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "2a8d10b6ba5e",
- "generated": "2026-12-20T05:26:45+09:00",
+ "build": "659777a5bba5",
+ "generated": "2026-12-20T05:29:15+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -1368,7 +1368,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.2,
-   "v": "e7ac0e81db4a",
+   "v": "817018b0a423",
    "style": "clean",
    "stages": [
     [
@@ -1392,9 +1392,9 @@
      false
     ]
    ],
-   "updated": "2026-12-20T05:01:30+09:00",
-   "lod1_updated": "2026-12-20T05:01:30+09:00",
-   "lod1_v": "bb417e3b212a",
+   "updated": "2026-12-20T05:28:26+09:00",
+   "lod1_updated": "2026-12-20T05:28:26+09:00",
+   "lod1_v": "0589068a93ba",
    "lod1_bytes": 1655672
   },
   {
@@ -1507,8 +1507,8 @@
    "bake_status": "n/a",
    "height_m": 37.77,
    "v": "4cbf60b40ea9",
-   "lod1_bytes": 392224,
-   "lod1_v": "ff665aea047b",
+   "lod1_bytes": 390484,
+   "lod1_v": "67041decb5c5",
    "style": "clean",
    "stages": [
     [
@@ -1533,7 +1533,7 @@
     ]
    ],
    "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-20T05:02:46+09:00"
+   "lod1_updated": "2026-12-20T05:28:26+09:00"
   },
   {
    "id": "R5",
@@ -1782,8 +1782,8 @@
    {
     "id": "grounds-housing-gardens",
     "glb": "grounds/grounds-housing-gardens.glb",
-    "bytes": 110296,
-    "v": "802e5a3735d8"
+    "bytes": 162300,
+    "v": "75c82f823889"
    },
    {
     "id": "grounds-parking-marks",
@@ -2019,8 +2019,8 @@
    {
     "id": "H501",
     "glb": "grounds/building-aprons/H501.glb",
-      "bytes": 39092,
-      "v": "8ca2a4f53a81"
+    "bytes": 39092,
+    "v": "8ca2a4f53a81"
    }
   ],
   "water": [

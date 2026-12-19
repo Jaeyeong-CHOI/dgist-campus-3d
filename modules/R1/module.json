@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "R1.glb",
-   "sha256": "e7ac0e81db4ac22f9d6a7a77f89594f3e1fc812acee6aa27d4d487774b89ada9",
+   "sha256": "817018b0a4232d3e4a755124f24f1d9e850da255f2bd41ee1c3b9ed4ed7e4905",
    "bytes": 2226012,
    "triangles": 28453,
    "materials": 67,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R1.lod1.glb",
-   "sha256": "bb417e3b212afc763fba8660bba7811998679a27d752dfd1df3731bac7778d93",
+   "sha256": "0589068a93ba5800c350dc0ef2814c371223d72465e8b2afe9d56041f727cd3c",
    "bytes": 1655672,
    "triangles": 27857,
    "materials": 64,
@@ -42,8 +42,8 @@
    "extensionsUsed": [],
    "extensionsRequired": [],
    "generator": "tools/build_lod1.py",
-   "source_sha256": "e7ac0e81db4ac22f9d6a7a77f89594f3e1fc812acee6aa27d4d487774b89ada9",
-   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces."
+   "source_sha256": "817018b0a4232d3e4a755124f24f1d9e850da255f2bd41ee1c3b9ed4ed7e4905",
+   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces. Corrected 159 inward-facing triangles on nine closed railing and column parts in both LODs."
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:01:30+09:00",
+ "exported": "2026-12-20T05:28:26+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

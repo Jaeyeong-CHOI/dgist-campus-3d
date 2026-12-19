@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T05:26:45+09:00",
+ "exported": "2026-12-20T05:28:26+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -675,7 +675,7 @@
    "name": "연구행정동",
    "path": "R1/",
    "glb": "R1/R1.glb",
-   "sha256": "e7ac0e81db4ac22f9d6a7a77f89594f3e1fc812acee6aa27d4d487774b89ada9",
+   "sha256": "817018b0a4232d3e4a755124f24f1d9e850da255f2bd41ee1c3b9ed4ed7e4905",
    "bytes": 2226012,
    "triangles": 28453,
    "materials": 67,
