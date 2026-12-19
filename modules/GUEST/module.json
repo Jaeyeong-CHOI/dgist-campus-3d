@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "GUEST.glb",
-   "sha256": "37deb1d96d08af2fb9d28db09fe37fb8c319be3000984de44e67f40cc6b50a89",
-   "bytes": 1477612,
-   "triangles": 5917,
+   "sha256": "a41224a56fbfb7e21719c9ca9439481b505013de60fa6e5431fc6676a0880863",
+   "bytes": 1477572,
+   "triangles": 5916,
    "materials": 33,
    "textures": 16,
    "images": 16,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "GUEST.lod1.glb",
-   "sha256": "7aeb55861890f2d05b8e7145ed7165bdee8a2a85273977469abbe1da2315fcc5",
-   "bytes": 114004,
-   "triangles": 5891,
+   "sha256": "166e9e7b7313440ac30013a5c951f28bf19c785d95586a0c519ecd20e7cb0d8c",
+   "bytes": 114000,
+   "triangles": 5890,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Remove coincident west glazing and frame faces and extend the frame backs to the pane as in LOD0.",
+   "source_note": "Remove coincident west glazing and frame faces and extend the frame backs to the pane as in LOD0. Joined the adjacent five bays and removed one fully covered pane triangle.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "37deb1d96d08af2fb9d28db09fe37fb8c319be3000984de44e67f40cc6b50a89"
+   "source_sha256": "a41224a56fbfb7e21719c9ca9439481b505013de60fa6e5431fc6676a0880863"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -314,7 +314,7 @@
   "v015_base_lod0_sha256": "b9c06404977cece410c275b75b83b54380bfd3c62830880aa67689ab613519d5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:04+09:00",
+ "exported": "2026-12-20T05:01:30+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

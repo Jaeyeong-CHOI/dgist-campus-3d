@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "6ebb7798d24ef0b59c00d5690039acdc64fe1badb3950f0be1387398b60feb54",
-   "bytes": 2248564,
+   "sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07",
+   "bytes": 2248568,
    "triangles": 28920,
    "materials": 50,
    "textures": 17,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "d097d0d236f777082f479ade198a03547cf7007e7f7b368ba615d58d02d13789",
+   "sha256": "83379b21dec5141c1551fc916b96ba2593eb7d5b5fa17c6a975421fa9e1930be",
    "bytes": 429868,
    "triangles": 20933,
    "materials": 7,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "6ebb7798d24ef0b59c00d5690039acdc64fe1badb3950f0be1387398b60feb54"
+   "source_sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:34:59+09:00",
+ "exported": "2026-12-20T05:01:30+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
