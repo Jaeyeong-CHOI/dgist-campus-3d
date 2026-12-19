@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "0239e0f1e611",
- "generated": "2026-12-20T05:15:35+09:00",
+ "build": "48ae3e891c3f",
+ "generated": "2026-12-20T05:18:09+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -311,8 +311,8 @@
    "bake_status": "n/a",
    "height_m": 34.66,
    "v": "b8f5529eb2e4",
-   "lod1_bytes": 830792,
-   "lod1_v": "d3914edbbbe2",
+   "lod1_bytes": 830848,
+   "lod1_v": "150d3426e17d",
    "style": "clean",
    "stages": [
     [
@@ -337,7 +337,7 @@
     ]
    ],
    "updated": "2026-12-20T04:18:55+09:00",
-   "lod1_updated": "2026-12-20T04:59:30+09:00"
+   "lod1_updated": "2026-12-20T05:17:48+09:00"
   },
   {
    "id": "E5",
@@ -357,8 +357,8 @@
    "bake_status": "n/a",
    "height_m": 28.62,
    "v": "b8bc0eb650aa",
-   "lod1_bytes": 753760,
-   "lod1_v": "9569f0edcc39",
+   "lod1_bytes": 753888,
+   "lod1_v": "2c78d5b34770",
    "style": "clean",
    "stages": [
     [
@@ -383,7 +383,7 @@
     ]
    ],
    "updated": "2026-12-20T03:21:35+09:00",
-   "lod1_updated": "2026-12-20T04:59:30+09:00"
+   "lod1_updated": "2026-12-20T05:17:48+09:00"
   },
   {
    "id": "E6",
@@ -633,8 +633,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "e5b3fa284634",
-   "lod1_bytes": 924100,
-   "lod1_v": "82c7cc6a32eb",
+   "lod1_bytes": 924148,
+   "lod1_v": "645c4640bc0f",
    "style": "clean",
    "stages": [
     [
@@ -659,7 +659,7 @@
     ]
    ],
    "updated": "2026-12-20T04:25:16+09:00",
-   "lod1_updated": "2026-12-20T05:12:05+09:00"
+   "lod1_updated": "2026-12-20T05:17:47+09:00"
   },
   {
    "id": "H202",
@@ -771,8 +771,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "541eac9289b4",
-   "lod1_bytes": 830108,
-   "lod1_v": "a3a669ee04ed",
+   "lod1_bytes": 830156,
+   "lod1_v": "9a9950d12079",
    "style": "clean",
    "stages": [
     [
@@ -797,7 +797,7 @@
     ]
    ],
    "updated": "2026-12-20T04:20:19+09:00",
-   "lod1_updated": "2026-12-20T05:12:05+09:00"
+   "lod1_updated": "2026-12-20T05:17:47+09:00"
   },
   {
    "id": "H205",
@@ -1645,8 +1645,8 @@
    "bake_status": "n/a",
    "height_m": 26.2,
    "v": "b04a63c0a0bf",
-   "lod1_bytes": 348164,
-   "lod1_v": "5f0fe8f3ba3e",
+   "lod1_bytes": 558936,
+   "lod1_v": "fbc3256c27f3",
    "style": "clean",
    "stages": [
     [
@@ -1671,7 +1671,7 @@
     ]
    ],
    "updated": "2026-12-20T05:02:46+09:00",
-   "lod1_updated": "2026-12-20T05:02:46+09:00"
+   "lod1_updated": "2026-12-20T05:18:09+09:00"
   },
   {
    "id": "S1",
