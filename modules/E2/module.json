@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "E2.glb",
-   "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+   "sha256": "2d3f13f1a3a60c5c1a7d5ecd8d13b6ed9afd2726597b25fd3767d36cb82d60ad",
    "bytes": 1669264,
    "triangles": 23922,
    "materials": 7,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "E2.glb",
-   "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+   "sha256": "2d3f13f1a3a60c5c1a7d5ecd8d13b6ed9afd2726597b25fd3767d36cb82d60ad",
    "bytes": 1669264,
    "triangles": 23922,
    "materials": 7,
@@ -38,7 +38,7 @@
    "images": 1,
    "primitives": 7,
    "external_uris": [],
-   "source_note": "same native authored asset; original sourceLOD file preserved unused",
+   "source_note": "Same updated file as LOD0. Original legacy LOD file unused.",
    "nodes": 7,
    "extensionsUsed": [],
    "extensionsRequired": []
@@ -253,9 +253,11 @@
    "source": "campus/o349_academic/E2-native-v5",
    "sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
    "basis": "photo-informed candidate; parent acceptance required before registration"
-  }
+  },
+  "v015_base_lod0_sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
+  "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T21:49:10+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "campus/o349_academic/E2-native-v5/build.py",

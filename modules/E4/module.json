@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E4.glb",
-   "sha256": "3b83a13e53d42eb718c6ea403c474c7e7c723effa41923051f351f1d63330eb8",
+   "sha256": "14baa3b0acd11303839129f463c72cd59da8594ff184af1950e186dcb9101ad1",
    "bytes": 4164712,
-   "triangles": 42723,
+   "triangles": 42580,
    "materials": 43,
    "textures": 16,
    "images": 16,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E4.lod1.glb",
-   "sha256": "445aa6cca5c1b62d88991ffca8b8958b31bb09a02c2a230baebc1f3cc7ade142",
-   "bytes": 459028,
-   "triangles": 22360,
+   "sha256": "bc74dd3a55e82d8aec41aeae9a3b23d7854eccbcdb51c19dc5ef16b326e37f4e",
+   "bytes": 458168,
+   "triangles": 22217,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "3b83a13e53d42eb718c6ea403c474c7e7c723effa41923051f351f1d63330eb8"
+   "source_sha256": "14baa3b0acd11303839129f463c72cd59da8594ff184af1950e186dcb9101ad1"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -264,9 +264,9 @@
    "basis": "photo-informed candidate; independent review + parent adoption required before registration"
   },
   "v015_base_lod0_sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
-  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
+  "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T21:49:10+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

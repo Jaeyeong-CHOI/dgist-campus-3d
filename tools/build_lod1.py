@@ -125,10 +125,66 @@ def planar(tris):
         mesh.free()
 
 
-class FarModel:
+class GlbWriter:
+    def __init__(self, code, doc):
+        self.code = code
+        self.data = bytearray()
+        self.doc = doc
+        self.doc.update(bufferViews=[], accessors=[])
+
+
+    def buffer(self, raw, target=None):
+        views = self.doc['bufferViews']
+        view = dict(buffer=0, byteOffset=len(self.data), byteLength=len(raw))
+        if target:
+            view['target'] = target
+        views.append(view)
+        self.data.extend(raw)
+        self.data.extend(b'\0' * (-len(self.data) % 4))
+        return len(views) - 1
+
+    def attribute(self, a, kind, component=5126, **options):
+        acc = self.doc['accessors']
+        view = self.buffer(a.tobytes(), 34963 if kind == 'SCALAR' else 34962)
+        acc.append(dict(bufferView=view, componentType=component, count=len(a), type=kind, **options))
+        return len(acc)-1
+
+    def save(self, path):
+        self.doc['buffers'] = [dict(byteLength=len(self.data))]
+        header = json.dumps(self.doc, separators=(',', ':')).encode()
+        header += b' ' * (-len(header) % 4)
+        size = 28 + len(header) + len(self.data)
+        path.write_bytes(struct.pack('<4s3I4s', b'glTF', 2, size, len(header), b'JSON') + header
+                         + struct.pack('<I4s', len(self.data), b'BIN\0') + self.data)
+        print(self.code, size, 'bytes', len(self.doc['materials']), 'materials', flush=True)
+
+
+def compact_e1(src, dest):
+    """Keep the absolute-coordinate nodes and original untextured finishes."""
+    import copy
+    assert not src.doc.get('textures') and not src.doc.get('images')
+    writer = GlbWriter('E1', copy.deepcopy(src.doc))
+    writer.doc['asset']['generator'] = 'DGIST Campus 3D / build_lod1'
+    for mesh in writer.doc['meshes']:
+        for p in mesh['primitives']:
+            assert p.get('mode', 4) == 4 and not p.get('targets')
+            assert set(p['attributes']) <= {'POSITION', 'NORMAL', 'TEXCOORD_0'}
+            pos = src.accessor(p['attributes']['POSITION'])
+            tris = pos[src.accessor(p['indices']).reshape(-1, 3)]
+            a, b, c = tris.astype(float).transpose(1, 0, 2)
+            tris = tris[np.any(np.cross(b-a, c-a) != 0, axis=1)]
+            xyz, ids = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
+            assert len(xyz) <= 65535
+            assert np.array_equal(xyz[ids.ravel()].reshape(-1, 3, 3), tris)
+            p['attributes'] = dict(POSITION=writer.attribute(
+                xyz, 'VEC3', min=xyz.min(0).tolist(), max=xyz.max(0).tolist()))
+            p['indices'] = writer.attribute(ids.ravel().astype('<u2'), 'SCALAR', 5123)
+    writer.save(dest)
+
+
+class FarModel(GlbWriter):
     def __init__(self, code, src):
         self.src = src
-        self.code = code
         self.batches = defaultdict(list)
         # Test visibility only on closed metal trim. Never cut wall panels
         # or glazing based on samples. Both sides of flat trim are rendered.
@@ -137,10 +193,10 @@ class FarModel:
         self.tree = BVHTree.FromPolygons(triangles.reshape(-1, 3).tolist(),
                                          np.arange(triangles.size // 3).reshape(-1, 3).tolist(),
                                          all_triangles=True)
-        self.data = bytearray()
-        self.doc = dict(asset=dict(version='2.0', generator='DGIST Campus 3D / build_lod1'),
-                        scene=0, scenes=[dict(nodes=[0])], nodes=[dict(name=code, mesh=0)],
-                        meshes=[dict(primitives=[])], materials=[], bufferViews=[], accessors=[])
+        super().__init__(code, dict(
+            asset=dict(version='2.0', generator='DGIST Campus 3D / build_lod1'),
+            scene=0, scenes=[dict(nodes=[0])], nodes=[dict(name=code, mesh=0)],
+            meshes=[dict(primitives=[])], materials=[]))
 
     def visible_trim(self, tris):
         # Retain exposed faces on each mullion. Cull returns embedded in glass.
@@ -202,22 +258,6 @@ class FarModel:
             values.append(uv.reshape(-1, 2))
         self.batches[key].append(np.hstack(values).astype('<f4'))
 
-    def buffer(self, raw, target=None):
-        views = self.doc['bufferViews']
-        view = dict(buffer=0, byteOffset=len(self.data), byteLength=len(raw))
-        if target:
-            view['target'] = target
-        views.append(view)
-        self.data.extend(raw)
-        self.data.extend(b'\0' * (-len(self.data) % 4))
-        return len(views) - 1
-
-    def attribute(self, a, kind, component=5126, **options):
-        acc = self.doc['accessors']
-        view = self.buffer(a.tobytes(), 34963 if kind == 'SCALAR' else 34962)
-        acc.append(dict(bufferView=view, componentType=component, count=len(a), type=kind, **options))
-        return len(acc)-1
-
     def write_batch(self, key, arrays):
         finish, tex, cutoff = key
         metal, rough = {'glass': (.54, .28), 'metal': (.64, .45), 'matte': (0., .82)}[finish]
@@ -253,20 +293,17 @@ class FarModel:
     def save(self, path):
         for key, arrays in self.batches.items():
             self.write_batch(key, arrays)
-        self.doc['buffers'] = [dict(byteLength=len(self.data))]
-        header = json.dumps(self.doc, separators=(',', ':')).encode()
-        header += b' ' * (-len(header) % 4)
-        size = 28 + len(header) + len(self.data)
-        path.write_bytes(struct.pack('<4s3I4s', b'glTF', 2, size, len(header), b'JSON') + header
-                         + struct.pack('<I4s', len(self.data), b'BIN\0') + self.data)
-        print(self.code, size, 'bytes', len(self.batches), 'batches', flush=True)
+        super().save(path)
 
 
 if __name__ == '__main__':
     for code in sys.argv[sys.argv.index('--')+1:]:
         path = Path('modules') / code / (code + '.glb')
         dest = path.with_suffix('.lod1.glb')
-        if not dest.exists() or code in {'E1', 'E2', 'E3', 'R1', 'R6'}:
+        if code == 'E1':
+            compact_e1(Source(path), dest)
+            continue
+        if not dest.exists() or code in {'E2', 'E3', 'R1', 'R6'}:
             raise ValueError(f'No independent far model for {code}')
         model = FarModel(code, Source(path))
         for surface in model.shell:

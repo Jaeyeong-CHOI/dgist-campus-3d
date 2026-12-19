@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "4ff947057f2d",
- "generated": "2026-12-19T20:38:11+09:00",
+ "build": "492c2ac57f56",
+ "generated": "2026-12-19T21:49:10+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -21,7 +21,7 @@
    "id": "E1",
    "name": "대학본부",
    "lod0": "modules/E1/E1.glb",
-   "lod1": null,
+   "lod1": "modules/E1/E1.lod1.glb",
    "bytes": 3834136,
    "triangles": 54548,
    "translation": [
@@ -58,7 +58,10 @@
      false
     ]
    ],
-   "updated": "2026-11-29T09:09:54+09:00"
+   "updated": "2026-11-29T09:09:54+09:00",
+   "lod1_v": "6babfa2dd4a7",
+   "lod1_bytes": 760108,
+   "lod1_updated": "2026-12-19T21:49:10+09:00"
   },
   {
    "id": "E14",
@@ -215,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "b9f6e0d97d2a",
+   "v": "2d3f13f1a3a6",
    "lod1_bytes": 1669264,
-   "lod1_v": "b9f6e0d97d2a",
+   "lod1_v": "2d3f13f1a3a6",
    "style": "clean",
    "stages": [
     [
@@ -241,7 +244,8 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:39:36+09:00"
+   "updated": "2026-12-19T21:49:10+09:00",
+   "lod1_updated": "2026-12-19T21:49:10+09:00"
   },
   {
    "id": "E3",
@@ -249,7 +253,7 @@
    "lod0": "modules/E3/E3.glb",
    "lod1": "modules/E3/E3.glb",
    "bytes": 5286856,
-   "triangles": 38074,
+   "triangles": 38068,
    "translation": [
     -351.77,
     76.298,
@@ -260,9 +264,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 38.59059524536133,
-   "v": "9796d6ae5a44",
+   "v": "72a0b9604756",
    "lod1_bytes": 5286856,
-   "lod1_v": "9796d6ae5a44",
+   "lod1_v": "72a0b9604756",
    "style": "authored",
    "stages": [
     [
@@ -286,7 +290,8 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:13:38+09:00"
+   "updated": "2026-12-19T21:49:10+09:00",
+   "lod1_updated": "2026-12-19T21:49:10+09:00"
   },
   {
    "id": "E4",
@@ -294,7 +299,7 @@
    "lod0": "modules/E4/E4.glb",
    "lod1": "modules/E4/E4.lod1.glb",
    "bytes": 4164712,
-   "triangles": 42723,
+   "triangles": 42580,
    "translation": [
     -346.57,
     78.937,
@@ -305,9 +310,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.66,
-   "v": "3b83a13e53d4",
-   "lod1_bytes": 459028,
-   "lod1_v": "445aa6cca5c1",
+   "v": "14baa3b0acd1",
+   "lod1_bytes": 458168,
+   "lod1_v": "bc74dd3a55e8",
    "style": "clean",
    "stages": [
     [
@@ -331,8 +336,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:49:10+09:00",
+   "lod1_updated": "2026-12-19T21:49:10+09:00"
   },
   {
    "id": "E5",

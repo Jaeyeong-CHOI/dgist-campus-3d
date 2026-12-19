@@ -179,7 +179,9 @@ await test('Preset takes priority, then all 37 buildings fit landscape and portr
 
 await test('Lite deep link, on-demand detail, rapid switches and release on close', async () => {
   const { stat, requests } = await start('lite=1&b=E1');
-  assert.equal(stat.lod0, baseCount);
+  assert.equal(stat.lod0, baseCount + 1);
+  assert.equal(requests.get('E1.lod1.glb'), 1);
+  assert.equal(requests.get('E1.glb'), 1);
   assertFocused('E1');
   assert.equal(requests.has('H501.glb'), false);
   await choose('H501');
@@ -201,7 +203,7 @@ await test('Explicit camera takes priority and E6 still refines on approach', as
   assert.equal(camera.fov, 40);
   window.__setView([-296, 130, -105], [-296, 88, -178], 45);
   for (let i = 0; i < 8; i++) tick();
-  await waitFor(() => stat.lod0 === baseCount + 1);
+  await waitFor(() => stat.lod0 === baseCount + 2);
   assert.equal(requests.get('E6.glb'), 1);
   assert.deepEqual(stat.errors, []);
 });

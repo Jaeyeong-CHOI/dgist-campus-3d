@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E3.glb",
-   "sha256": "9796d6ae5a4443a8b3ad7cea3162f5816683b9d3ffddc1edd9a46db710a2e82e",
+   "sha256": "72a0b96047564d3fe2c72391cebf91f218e69d24e8d6d9053694bef91d9c3fa4",
    "bytes": 5286856,
-   "triangles": 38074,
+   "triangles": 38068,
    "materials": 32,
    "textures": 15,
    "images": 15,
@@ -30,15 +30,15 @@
   },
   "lod1": {
    "file": "E3.glb",
-   "sha256": "9796d6ae5a4443a8b3ad7cea3162f5816683b9d3ffddc1edd9a46db710a2e82e",
+   "sha256": "72a0b96047564d3fe2c72391cebf91f218e69d24e8d6d9053694bef91d9c3fa4",
    "bytes": 5286856,
-   "triangles": 38074,
+   "triangles": 38068,
    "materials": 32,
    "textures": 15,
    "images": 15,
    "primitives": 129,
    "external_uris": [],
-   "source_note": "same native authored asset; original sourceLOD file preserved unused",
+   "source_note": "Same updated file as LOD0. Original legacy LOD file unused.",
    "nodes": 99,
    "extensionsUsed": [],
    "extensionsRequired": []
@@ -262,9 +262,11 @@
    "source": "campus/o372_e_activation/act/E3",
    "sha256": "9796d6ae5a4443a8b3ad7cea3162f5816683b9d3ffddc1edd9a46db710a2e82e",
    "basis": "photo-informed candidate; parent acceptance required before registration"
-  }
+  },
+  "v015_base_lod0_sha256": "9796d6ae5a4443a8b3ad7cea3162f5816683b9d3ffddc1edd9a46db710a2e82e",
+  "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T21:49:10+09:00",
  "style": "authored",
  "clean_materials": {
   "generator": "campus/o372_e_activation/act/E3/build.py",

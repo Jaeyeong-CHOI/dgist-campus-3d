@@ -14,3 +14,9 @@
 | DGIST 공식 사이버투어(사진·VR) | DGIST 저작물 — 이용 허락 미확인 | 참조만(산출물에 원화소 미포함) | https://www.dgist.ac.kr/cyber/tour/json/data.json |
 
 형상: 건축물대장 높이·OSM 윤곽(ODbL)·드론 3DGS DSM 정합. 세부(창·옥탑)는 공개 사진 육안 추정.
+
+### 남측 세로 창틀 접합 (0.1.5)
+
+[DGIST 모집요강 30쪽 전경](https://ipsi3.uwayapply.com/chu/dgist/1/univ_img/yogang_4.pdf#page=30)은 건물군만 참고했다. 사진으로 창틀 깊이를 판독할 수 없어 기존 모델의 유리를 접합 기준으로 삼았다. 남측 35열 × 6단의 E2_dark_mullion 뒤쪽 정점 2,520개만 66 mm 연장했다. 중앙에서 약 65 mm 떨어져 있던 부재가 유리 안쪽으로 약 1 mm 들어간다. 앞면과 높이, 창 배열 및 건물 경계는 그대로다. 실측값은 아니며 사진 화소는 사용하지 않았다.
+
+[동일 시점 비교 · 왼쪽 수정 전, 오른쪽 수정 후](../../docs/images/v015-e2-detail.jpg) · 기존 검수 단계 유지, 독립 판정 대기.
