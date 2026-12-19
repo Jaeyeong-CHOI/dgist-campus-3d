@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "cf551b9046ae",
- "generated": "2026-12-20T04:17:43+09:00",
+ "build": "d2309449f093",
+ "generated": "2026-12-20T04:18:55+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -298,7 +298,7 @@
    "name": "뇌과학관",
    "lod0": "modules/E4/E4.glb",
    "lod1": "modules/E4/E4.lod1.glb",
-   "bytes": 3637888,
+   "bytes": 3637884,
    "triangles": 42428,
    "translation": [
     -346.57,
@@ -310,9 +310,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.66,
-   "v": "bcfbd986b8be",
-   "lod1_bytes": 483844,
-   "lod1_v": "3bf2c9904bf6",
+   "v": "b8f5529eb2e4",
+   "lod1_bytes": 525876,
+   "lod1_v": "2687c6adca9f",
    "style": "clean",
    "stages": [
     [
@@ -336,8 +336,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:21:35+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "updated": "2026-12-20T04:18:55+09:00",
+   "lod1_updated": "2026-12-20T04:18:55+09:00"
   },
   {
    "id": "E5",
@@ -357,8 +357,8 @@
    "bake_status": "n/a",
    "height_m": 28.62,
    "v": "b8bc0eb650aa",
-   "lod1_bytes": 460568,
-   "lod1_v": "1c3cc3a89ab0",
+   "lod1_bytes": 507864,
+   "lod1_v": "dcb7b34215e3",
    "style": "clean",
    "stages": [
     [
@@ -383,7 +383,7 @@
     ]
    ],
    "updated": "2026-12-20T03:21:35+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "lod1_updated": "2026-12-20T04:18:55+09:00"
   },
   {
    "id": "E6",
@@ -403,8 +403,8 @@
    "bake_status": "n/a",
    "height_m": 29.8,
    "v": "021703bf3ce6",
-   "lod1_bytes": 528248,
-   "lod1_v": "3588a50fbfa0",
+   "lod1_bytes": 578424,
+   "lod1_v": "f66e1e6396b9",
    "style": "clean",
    "stages": [
     [
@@ -429,7 +429,7 @@
     ]
    ],
    "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "lod1_updated": "2026-12-20T04:18:55+09:00"
   },
   {
    "id": "E7",

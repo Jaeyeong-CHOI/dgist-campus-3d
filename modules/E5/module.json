@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E5.lod1.glb",
-   "sha256": "1c3cc3a89ab048016346d12c5cac6e1c1d60bf5c0c2e29459d7773a973460ef9",
-   "bytes": 460568,
-   "triangles": 24429,
+   "sha256": "dcb7b34215e32d46fcd7d51e990a87ee7197d8991a657f9575a3fe550ff2d3dd",
+   "bytes": 507864,
+   "triangles": 27341,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored exposed window fronts, stair joints and the upper grid of the glazed roof.",
+   "source_note": "Retain PV frames and stair roof grid sides from LOD0.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "b8bc0eb650aab798436ebdb47f5b59fc95dbf1e452672a1ff3fe2a92c56e4580"
   },
@@ -248,7 +248,7 @@
   "v015_base_lod0_sha256": "12d5309df9f67547449eed3826d57892d37839e2d090b5f6d50ff34dde8426a3",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:21:35+09:00",
+ "exported": "2026-12-20T04:18:55+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

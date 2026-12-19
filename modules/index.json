@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T04:17:43+09:00",
+ "exported": "2026-12-20T04:18:55+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -169,8 +169,8 @@
    "name": "뇌과학관",
    "path": "E4/",
    "glb": "E4/E4.glb",
-   "sha256": "bcfbd986b8be40a05e6adcfdd21012b6f05b78f6365c8eda5d57f54c946b24b0",
-   "bytes": 3637888,
+   "sha256": "b8f5529eb2e414b1a07a301a42d437728bdd8806e85dc6c316c98047524b43ba",
+   "bytes": 3637884,
    "triangles": 42428,
    "materials": 43,
    "placement_translation": [

@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E6.lod1.glb",
-   "sha256": "3588a50fbfa0a45154cf0904bd6be82130e104bb1316db38ddc09ebb861c968f",
-   "bytes": 528248,
-   "triangles": 23461,
+   "sha256": "f66e1e6396b946403b14277d267553bd8f61fafedf8869c1bab46cd30186a906",
+   "bytes": 578424,
+   "triangles": 26597,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Selected exterior window faces, seals and ground-floor mullions restored manually. Preserve these faces when rebuilding.",
+   "source_note": "Retain PV frames from LOD0.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "021703bf3ce6d24d4950dc00b9c476e10f650d8e42cd154b474667cfd89cb02f"
   },
@@ -246,7 +246,7 @@
   "v015_base_lod0_sha256": "fe5d98246b0d244ed0f95a47cb9ba4aaac0208f288f3919f5b0a3bc27b591179",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:17:59+09:00",
+ "exported": "2026-12-20T04:18:55+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
