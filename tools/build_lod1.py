@@ -201,15 +201,18 @@ class FarModel(GlbWriter):
             scene=0, scenes=[dict(nodes=[0])], nodes=[dict(name=code, mesh=0)],
             meshes=[dict(primitives=[])], materials=[]))
 
-    def visible_trim(self, tris):
+    def visible_trim(self, tris, *, distance=None):
         # Retain exposed faces on each mullion. Cull returns embedded in glass.
         cross = np.cross(tris[:, 1]-tris[:, 0], tris[:, 2]-tris[:, 0])
         lengths = np.linalg.norm(cross, axis=1)
         normals = cross / np.maximum(lengths[:, None], 1e-12)
         centers = tris.mean(axis=1)
         front = centers + normals * .002
-        keep = [i for i in np.flatnonzero(lengths > .003)
-                if self.tree.ray_cast(front[i], normals[i])[0] is None]
+        keep = []
+        for i in np.flatnonzero(lengths > .003):
+            hit = self.tree.ray_cast(front[i], normals[i])
+            if hit[0] is None or (distance is not None and hit[3] > distance):
+                keep.append(i)
         return tris[keep]
 
     def add(self, material, pos, faces, attrs):
@@ -243,7 +246,11 @@ class FarModel(GlbWriter):
             # The normal ray misses exposed returns at oblique angles on R7.
             # R5 also has manually retained faces. Compare its window grid
             # against the checked-in GLB before replacing it.
-            if (self.code, name) != ('R7', 'r7-anodized'):
+            # Across E7's open courtyard, the opposite wing can intercept
+            # the normal ray. Only nearby surfaces can mask a frame return.
+            if (self.code, name) == ('E7', 'o20-mullion-e7-corner-band'):
+                tris = self.visible_trim(tris, distance=2.0)
+            elif (self.code, name) != ('R7', 'r7-anodized'):
                 tris = self.visible_trim(tris)
         if uv is None and len(tris) >= 40:
             tris = planar(tris)
