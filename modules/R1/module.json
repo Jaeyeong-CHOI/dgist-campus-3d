@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R1.glb",
-   "sha256": "5d4975bb5b88188567093ab01e52a8326bc299fa114689b381bd0200df4c0b3b",
-   "bytes": 2226676,
-   "triangles": 28461,
+   "sha256": "6820ecf40417622930c095a066a7ee6627dc32a3282b77948a23a37c643e71aa",
+   "bytes": 2226012,
+   "triangles": 28453,
    "materials": 67,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R1.lod1.glb",
-   "sha256": "f9b7d510bb8364e08fa4b5e636019cc1dd27167f39ed75c48056c9a9a1cd814c",
-   "bytes": 1656336,
-   "triangles": 27865,
+   "sha256": "3e66310310289c236d6abe009d771063c0382c60cf770873a01132ec0dc412c3",
+   "bytes": 1655672,
+   "triangles": 27857,
    "materials": 64,
    "textures": 8,
    "images": 8,
@@ -42,8 +42,8 @@
    "extensionsUsed": [],
    "extensionsRequired": [],
    "generator": "tools/build_lod1.py",
-   "source_sha256": "5d4975bb5b88188567093ab01e52a8326bc299fa114689b381bd0200df4c0b3b",
-   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views."
+   "source_sha256": "6820ecf40417622930c095a066a7ee6627dc32a3282b77948a23a37c643e71aa",
+   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing."
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:21:35+09:00",
+ "exported": "2026-12-20T04:25:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R3.lod1.glb",
-   "sha256": "96ba7c12e351696de0c11ff8deb3468c89301b4d4ac7b780283b0c117155ee41",
-   "bytes": 605528,
-   "triangles": 28950,
+   "sha256": "1f941d60b15644387d498946f90cfbfdbf6453b3ec4e47a613ee2166635b1453",
+   "bytes": 619900,
+   "triangles": 29700,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry. Returned frames to recessed glazing in 40 east-facing window bays.",
+   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry. Returned frames to recessed glazing in 40 east-facing window bays. Restored 750 upper frame and equipment support faces.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "84e04158a9be88e380314e27190fd2b0bae8c0b279424e6601da34920b9ec14b"
   },
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:04+09:00",
+ "exported": "2026-12-20T04:25:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

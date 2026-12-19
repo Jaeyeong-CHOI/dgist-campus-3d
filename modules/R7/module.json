@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "c468a39500f1a42b1ce8508e840e592b4c642faf6210a9fcd8faf7a93d25505e",
-   "bytes": 1986740,
+   "sha256": "58f9e9b4edc4256e7fa537864eb50f732787d1e3c4f5b1dbd29749c6d1c1ce75",
+   "bytes": 1986764,
    "triangles": 13775,
    "materials": 43,
    "textures": 13,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "bf47af4aae74adfc98d0b39b22d907257914c7c28392ca4d1c936c405489bbb2",
+   "sha256": "b0f2d54c51a29e6b87a5c52e4c2ae0ecd9f01bcbdbe0fc2580ba35d1d25bfbeb",
    "bytes": 334788,
    "triangles": 12739,
    "materials": 4,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the roof metal posts with the previously restored facade frames intact. Closed 17 frame edges to lower glazing in the western wing.",
+   "source_note": "Restored the roof metal posts with the previously restored facade frames intact. Closed 17 frame edges to lower glazing in the western wing. Extended two metal posts and one rooftop unit down to the roof.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "c468a39500f1a42b1ce8508e840e592b4c642faf6210a9fcd8faf7a93d25505e"
+   "source_sha256": "58f9e9b4edc4256e7fa537864eb50f732787d1e3c4f5b1dbd29749c6d1c1ce75"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -310,7 +310,7 @@
   "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:04+09:00",
+ "exported": "2026-12-20T04:25:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
