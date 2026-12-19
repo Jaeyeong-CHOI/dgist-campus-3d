@@ -30,12 +30,12 @@
   },
   "lod1": {
    "file": "R1.lod1.glb",
-   "sha256": "0589068a93ba5800c350dc0ef2814c371223d72465e8b2afe9d56041f727cd3c",
-   "bytes": 1655672,
+   "sha256": "a05d0921f7d574e0674ef9dad2391ff471cd0f12601e1ea5c7d10129ab2b150b",
+   "bytes": 1658316,
    "triangles": 27857,
    "materials": 64,
-   "textures": 8,
-   "images": 8,
+   "textures": 9,
+   "images": 9,
    "primitives": 65,
    "nodes": 1,
    "external_uris": [],
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "generator": "tools/build_lod1.py",
    "source_sha256": "4ec4c1e5b89635cd46de063edfb7c50a0b255baef00c9fc47c4ff2a762b2aa53",
-   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces. Corrected 159 inward-facing triangles on nine closed railing and column parts in both LODs. Removed 596 exact zero-area triangles from LOD0. All non-degenerate corner attributes and distance geometry remain unchanged."
+   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces. Corrected 159 inward-facing triangles on nine closed railing and column parts in both LODs. Removed 596 exact zero-area triangles from LOD0. All non-degenerate corner attributes and distance geometry remain unchanged. Supersedes prior omission of fine normal maps for goldroof and canopy: 40 exact source triangles receive authored normal map and UVs, no shape changes."
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T07:19:12+09:00",
+ "exported": "2026-12-20T08:19:12+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
