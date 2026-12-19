@@ -24,7 +24,7 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "bytes": 3834136,
+   "bytes": 3834132,
    "triangles": 54548,
    "materials": 10,
    "primitives": 10,
@@ -34,13 +34,13 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
+   "sha256": "e8b777099788416444daf3400c6aeaf4b870690f0c57506191cc23fd66235b8a"
   },
   "lod1": {
    "generator": "tools/build_lod1.py",
-   "source_note": "Welded per primitive. Original node transforms and ten PBR materials retained. Replaces the unused legacy file.",
+   "source_note": "Extended 192 rooftop panes to the existing grid in both models. Original transforms and ten PBR materials retained.",
    "file": "E1.lod1.glb",
-   "sha256": "6babfa2dd4a7122e0eb535287ef309fccde10b144fdaa9d41ff05d1ddd5cc0ed",
+   "sha256": "ba12b208562865b3a93690ff0a06c763441d071962d8fe5522bdddc86f26bf69",
    "bytes": 760108,
    "triangles": 54545,
    "materials": 10,
@@ -51,7 +51,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
+   "source_sha256": "e8b777099788416444daf3400c6aeaf4b870690f0c57506191cc23fd66235b8a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -224,12 +224,15 @@
   "bake_status": "not-baked",
   "source": "Blender component reconstruction; photo references not textures",
   "integration": "o347_e1_logo_v4",
-  "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f"
+  "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f",
+  "v015_base_lod0_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T21:49:10+09:00",
+ "exported": "2026-12-20T02:24:09+09:00",
  "style": "authored",
  "clean_materials": {
-  "status": "E1 authored opaque material preservation after normal clean/export"
+  "status": "E1 authored opaque material preservation after normal clean/export",
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  },
  "o347_e1_logo_v4": {
   "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",

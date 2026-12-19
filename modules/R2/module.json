@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R2.glb",
-   "sha256": "61dd35af9fa37008bfe8958c4206d9f9fbf00b25a726b896b53500e627d7283a",
-   "bytes": 3389848,
+   "sha256": "f8b4bfb2d213819c6dc45329646a61a9b53f50898e47c0ec68cd670b2a460c9a",
+   "bytes": 3395284,
    "triangles": 36860,
    "materials": 68,
    "textures": 15,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Existing far triangulation retained except for fully covered horizontal soffit faces, verified within each vertex colour.",
+   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "61dd35af9fa37008bfe8958c4206d9f9fbf00b25a726b896b53500e627d7283a"
+   "source_sha256": "f8b4bfb2d213819c6dc45329646a61a9b53f50898e47c0ec68cd670b2a460c9a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -326,7 +326,7 @@
   "v015_base_lod0_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T01:21:18+09:00",
+ "exported": "2026-12-20T02:24:09+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

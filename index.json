@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "dd0fa077f0ea",
- "generated": "2026-12-20T02:20:56+09:00",
+ "build": "af0ebe93508b",
+ "generated": "2026-12-20T02:24:09+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -22,7 +22,7 @@
    "name": "대학본부",
    "lod0": "modules/E1/E1.glb",
    "lod1": "modules/E1/E1.lod1.glb",
-   "bytes": 3834136,
+   "bytes": 3834132,
    "triangles": 54548,
    "translation": [
     0,
@@ -34,7 +34,7 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 53.69995628914566,
-   "v": "39b9dcb4032b",
+   "v": "e8b777099788",
    "style": "authored",
    "stages": [
     [
@@ -58,18 +58,18 @@
      false
     ]
    ],
-   "updated": "2026-11-29T09:09:54+09:00",
-   "lod1_v": "6babfa2dd4a7",
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_v": "ba12b2085628",
    "lod1_bytes": 760108,
-   "lod1_updated": "2026-12-19T21:49:10+09:00"
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "E14",
    "name": "유리온실",
    "lod0": "modules/E14/E14.glb",
    "lod1": "modules/E14/E14.lod1.glb",
-   "bytes": 327096,
-   "triangles": 1852,
+   "bytes": 316296,
+   "triangles": 1732,
    "translation": [
     213.95,
     80.266,
@@ -80,9 +80,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 7.6,
-   "v": "cd47113cdad5",
-   "lod1_bytes": 68052,
-   "lod1_v": "357fd0e33bb8",
+   "v": "892c64f0716f",
+   "lod1_bytes": 66052,
+   "lod1_v": "10b2fea73fab",
    "style": "clean",
    "stages": [
     [
@@ -106,8 +106,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:14:21+09:00",
-   "lod1_updated": "2026-12-19T23:14:21+09:00"
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "E15",
@@ -218,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "4b057e50cb81",
+   "v": "9b63f21cf914",
    "lod1_bytes": 1669264,
-   "lod1_v": "4b057e50cb81",
+   "lod1_v": "9b63f21cf914",
    "style": "clean",
    "stages": [
     [
@@ -244,8 +244,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T00:23:54+09:00",
-   "lod1_updated": "2026-12-20T00:23:54+09:00"
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "E3",
@@ -528,7 +528,7 @@
    "name": "영빈관",
    "lod0": "modules/GUEST/GUEST.glb",
    "lod1": "modules/GUEST/GUEST.lod1.glb",
-   "bytes": 1483696,
+   "bytes": 1483692,
    "triangles": 6024,
    "translation": [
     -145.26,
@@ -540,9 +540,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 8.12,
-   "v": "5707511a1110",
+   "v": "8f613e8c30c6",
    "lod1_bytes": 115488,
-   "lod1_v": "08177b225dd0",
+   "lod1_v": "437bc1a6a252",
    "style": "clean",
    "stages": [
     [
@@ -566,8 +566,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "H101",
@@ -1264,8 +1264,8 @@
    "name": "국제관",
    "lod0": "modules/H501/H501.glb",
    "lod1": "modules/H501/H501.lod1.glb",
-   "bytes": 2255916,
-   "triangles": 29143,
+   "bytes": 2248564,
+   "triangles": 28920,
    "translation": [
     348.23,
     65.178,
@@ -1276,9 +1276,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.08,
-   "v": "17e672382b99",
-   "lod1_bytes": 382948,
-   "lod1_v": "cc5fbb79a5f3",
+   "v": "51ba2c69d5ad",
+   "lod1_bytes": 382936,
+   "lod1_v": "8b401e72c0a1",
    "style": "clean",
    "stages": [
     [
@@ -1302,8 +1302,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T01:23:05+09:00",
-   "lod1_updated": "2026-12-20T01:23:05+09:00"
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "POND-SMALL",
@@ -1399,7 +1399,7 @@
    "name": "나노바이오연구동",
    "lod0": "modules/R2/R2.glb",
    "lod1": "modules/R2/R2.lod1.glb",
-   "bytes": 3389848,
+   "bytes": 3395284,
    "triangles": 36860,
    "translation": [
     -66.21,
@@ -1411,7 +1411,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.1,
-   "v": "61dd35af9fa3",
+   "v": "f8b4bfb2d213",
    "lod1_bytes": 506268,
    "lod1_v": "9252ffdad5c5",
    "style": "clean",
@@ -1437,7 +1437,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T01:21:18+09:00",
+   "updated": "2026-12-20T02:24:09+09:00",
    "lod1_updated": "2026-12-20T01:21:18+09:00"
   },
   {
@@ -1595,9 +1595,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "608df66bcc3e",
+   "v": "99d746a20046",
    "lod1_bytes": 762576,
-   "lod1_v": "608df66bcc3e",
+   "lod1_v": "99d746a20046",
    "style": "authored",
    "stages": [
     [
@@ -1621,8 +1621,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T02:24:09+09:00",
+   "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
    "id": "R7",
