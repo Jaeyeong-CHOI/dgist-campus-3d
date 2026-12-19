@@ -34,13 +34,13 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "sha256": "65ef7ced0d169ce5ca7f01aa5eead87704b71273d6b67794bd58cd9575e6445c"
+   "sha256": "f9bdcb974a644d19b944aa5f5fc53a8e4694dbedb0aced13cfa43b15c698855a"
   },
   "lod1": {
    "generator": "tools/build_lod1.py",
-   "source_note": "Joined the undersides of garden beds and paths and removed 14 fully enclosed components. Upper surfaces and node transforms unchanged.",
+   "source_note": "Retained garden paths and planting fixes. Trimmed east and west glazing only where it was coplanar with the stone parapet.",
    "file": "E1.lod1.glb",
-   "sha256": "0d85b9615998463f9f2cbdeb296cccec7ef7645d577cb5ebe9e81f1a014d37fd",
+   "sha256": "4b85ff458d428aaed206a39497497772a41cb2f72d8887a1f546a799d3834c51",
    "bytes": 757756,
    "triangles": 54377,
    "materials": 10,
@@ -51,7 +51,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_sha256": "65ef7ced0d169ce5ca7f01aa5eead87704b71273d6b67794bd58cd9575e6445c"
+   "source_sha256": "f9bdcb974a644d19b944aa5f5fc53a8e4694dbedb0aced13cfa43b15c698855a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -228,7 +228,7 @@
   "v015_base_lod0_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:23:17+09:00",
+ "exported": "2026-12-20T04:36:02+09:00",
  "style": "authored",
  "clean_materials": {
   "status": "E1 authored opaque material preservation after normal clean/export",

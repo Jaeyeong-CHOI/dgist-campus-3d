@@ -192,6 +192,12 @@
 - [H301](docs/images/v015-h301-detail-z.jpg) · [H302](docs/images/v015-h302-detail-z.jpg) · [H401](docs/images/v015-h401-detail-z.jpg) · [H402](docs/images/v015-h402-detail-z.jpg)
 - [H403](docs/images/v015-h403-detail-z.jpg) · [H404](docs/images/v015-h404-detail-z.jpg) · [H405](docs/images/v015-h405-detail-z.jpg) · [H501](docs/images/v015-h501-detail-z.jpg)
 
+### 2026-12-20 동·서측 유리와 창 뒷면
+
+- [E1](docs/images/v015-e1-detail-aa.jpg) 동·서측 유리 상단과 밝은 석재가 같은 자리를 차지해 반점이 생겼습니다. 폭 약 11.7m와 8.1m 구간에서 겹친 유리 부분만 줄여 중첩 높이를 249.62mm에서 0.10mm로 줄였습니다. 두 모델에서 각각 20면만 조정했습니다. 옥상 유리 192장과 창틀 접점 768곳은 그대로입니다.
+- [E2](docs/images/v015-e2-detail-aa.jpg) 서쪽 건물군 남향 30칸과 서향 10칸에서 유리 뒤와 벽체 사이 약 50mm와 80mm의 틈을 닫았습니다. 앞 유리와 창틀은 두고 뒷면만 기존 벽에 약 0.5mm 맞물리게 했습니다. 같은 시점의 전후 렌더와 창 중앙 높이의 수평 단면을 함께 실었습니다.
+- 수치는 기존 모델에서 추정했습니다. 건물 높이와 위치, 검수 상태는 유지했습니다.
+
 ### 건물 외관
 
 상세 모델 37개를 고치고 원거리 모델 34개를 다시 만들었습니다. 두 목록에는 같은 건물이 포함됩니다. [이전 버전과 비교한 이미지](README.md#v015-건물-비교)는 모두 원거리 모델입니다.

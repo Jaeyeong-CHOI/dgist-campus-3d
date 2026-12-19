@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T04:34:59+09:00",
+ "exported": "2026-12-20T04:36:02+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -35,7 +35,7 @@
    "name": "대학본부",
    "path": "E1/",
    "glb": "E1/E1.glb",
-   "sha256": "65ef7ced0d169ce5ca7f01aa5eead87704b71273d6b67794bd58cd9575e6445c",
+   "sha256": "f9bdcb974a644d19b944aa5f5fc53a8e4694dbedb0aced13cfa43b15c698855a",
    "bytes": 3825060,
    "triangles": 54380,
    "materials": 10,
@@ -125,7 +125,7 @@
    "name": "화학물리학관",
    "path": "E2/",
    "glb": "E2/E2.glb",
-   "sha256": "5a2646a67ff162d332034712095d6a687b46c8d34c302d8472a7323c3bd9560b",
+   "sha256": "affd78b6d428b3f08ae26a275ef889122fb12a0235cf5080773be616955ef876",
    "bytes": 1669264,
    "triangles": 23922,
    "materials": 7,
