@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "R6",
  "code": "R6",
  "name": {
@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R6.glb",
-   "sha256": "e5636d431b3772567c2d03e242fafdebc3c9796c0c27d9ff02c8b059c9c9f158",
-   "bytes": 755016,
-   "triangles": 11504,
+   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
+   "bytes": 745608,
+   "triangles": 11472,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R6.glb",
-   "sha256": "e5636d431b3772567c2d03e242fafdebc3c9796c0c27d9ff02c8b059c9c9f158",
-   "bytes": 755016,
-   "triangles": 11504,
+   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
+   "bytes": 745608,
+   "triangles": 11472,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -355,7 +355,7 @@
   "v015_base_lod0_sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:27:52+09:00",
+ "exported": "2026-12-20T05:19:50+09:00",
  "style": "authored",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

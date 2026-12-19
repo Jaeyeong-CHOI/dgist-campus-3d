@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "48ae3e891c3f",
- "generated": "2026-12-20T05:18:09+09:00",
+ "build": "54bb35db58cd",
+ "generated": "2026-12-20T05:19:50+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -1277,8 +1277,8 @@
    "bake_status": "n/a",
    "height_m": 37.08,
    "v": "e80675ff2655",
-   "lod1_bytes": 481528,
-   "lod1_v": "49634dea2271",
+   "lod1_bytes": 484200,
+   "lod1_v": "422d69d2a647",
    "style": "clean",
    "stages": [
     [
@@ -1303,14 +1303,14 @@
     ]
    ],
    "updated": "2026-12-20T05:01:30+09:00",
-   "lod1_updated": "2026-12-20T05:05:18+09:00"
+   "lod1_updated": "2026-12-20T05:19:50+09:00"
   },
   {
    "id": "POND-SMALL",
    "name": "상동지 동측 소형 부속동",
    "lod0": "modules/POND-SMALL/POND-SMALL.glb",
    "lod1": "modules/POND-SMALL/POND-SMALL.lod1.glb",
-   "bytes": 479972,
+   "bytes": 479968,
    "triangles": 619,
    "translation": [
     197.56,
@@ -1322,9 +1322,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 3.2,
-   "v": "733e1ea3d709",
+   "v": "ef158f6366f6",
    "lod1_bytes": 15592,
-   "lod1_v": "f1e3b007d531",
+   "lod1_v": "40e1358e6b8f",
    "style": "clean",
    "stages": [
     [
@@ -1348,8 +1348,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:33:16+09:00",
-   "lod1_updated": "2026-12-20T04:33:16+09:00"
+   "updated": "2026-12-20T05:19:49+09:00",
+   "lod1_updated": "2026-12-20T05:19:49+09:00"
   },
   {
    "id": "R1",
@@ -1586,8 +1586,8 @@
    "name": "차세대반도체융합연구소",
    "lod0": "modules/R6/R6.glb",
    "lod1": "modules/R6/R6.glb",
-   "bytes": 755016,
-   "triangles": 11504,
+   "bytes": 745608,
+   "triangles": 11472,
    "translation": [
     -47.58,
     77.829,
@@ -1598,9 +1598,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "e5636d431b37",
-   "lod1_bytes": 755016,
-   "lod1_v": "e5636d431b37",
+   "v": "04457844c862",
+   "lod1_bytes": 745608,
+   "lod1_v": "04457844c862",
    "style": "authored",
    "stages": [
     [
@@ -1624,8 +1624,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:27:52+09:00",
-   "lod1_updated": "2026-12-20T04:27:52+09:00"
+   "updated": "2026-12-20T05:19:50+09:00",
+   "lod1_updated": "2026-12-20T05:19:50+09:00"
   },
   {
    "id": "R7",

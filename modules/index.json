@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T05:18:09+09:00",
+ "exported": "2026-12-20T05:19:50+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -653,8 +653,8 @@
    "name": "상동지 동측 소형 부속동",
    "path": "POND-SMALL/",
    "glb": "POND-SMALL/POND-SMALL.glb",
-   "sha256": "733e1ea3d709ea0c9fa628b3a2b1a85d473280b7a4d5fe5611bdb56b5b72a836",
-   "bytes": 479972,
+   "sha256": "ef158f6366f62248c4a66fb5e69d0b4a61b80cab1e1f71c994fdaed3b2bc9a25",
+   "bytes": 479968,
    "triangles": 619,
    "materials": 11,
    "placement_translation": [
@@ -785,9 +785,9 @@
    "name": "차세대반도체융합연구소",
    "path": "R6/",
    "glb": "R6/R6.glb",
-   "sha256": "e5636d431b3772567c2d03e242fafdebc3c9796c0c27d9ff02c8b059c9c9f158",
-   "bytes": 755016,
-   "triangles": 11504,
+   "sha256": "04457844c86209f78d2bda188228d95443568fe0c5cae99e847569d09cce1650",
+   "bytes": 745608,
+   "triangles": 11472,
    "materials": 10,
    "placement_translation": [
     -47.58,
