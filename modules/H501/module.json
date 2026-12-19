@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "H501",
  "code": "H501",
  "name": {
@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
-   "bytes": 2253268,
-   "triangles": 29121,
+   "sha256": "49e356960934650479a0b104641532846a394ef447b788b44204fc52e71803ea",
+   "bytes": 2256908,
+   "triangles": 29157,
    "materials": 50,
    "textures": 17,
    "images": 17,
-   "primitives": 62,
+   "primitives": 51,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "c11a466dbfb7a7ba2b0623dc2b5093b242dc1a886c81249587748f04357f810f",
-   "bytes": 30096,
-   "triangles": 290,
-   "roundtrip_max_error_m": 1.403808596478484e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "10adff78bc9e5e03b1fcbf6d2b78ef3e4a1f0581da6ee7f677a24a5454de97a9",
+   "bytes": 382984,
+   "triangles": 18271,
+   "materials": 6,
+   "textures": 3,
+   "images": 3,
+   "primitives": 6,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "49e356960934650479a0b104641532846a394ef447b788b44204fc52e71803ea"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -197,12 +206,20 @@
     "label": "DGIST 공식 사이버투어(사진·VR)",
     "license": "DGIST 저작물 — 이용 허락 미확인",
     "class": "R"
+   },
+   {
+    "url": "https://www.dgist.ac.kr/kor/sub05_03_06.do",
+    "label": "DGIST 국제관 안내 외관 사진 (입구 및 간판 대조, 원화소 미포함)",
+    "license": "DGIST 저작물 — 참조만",
+    "class": "R"
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -223,6 +240,6 @@
    "spandrel": 29.8,
    "terracotta": 3666.6
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

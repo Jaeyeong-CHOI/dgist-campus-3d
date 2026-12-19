@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "E1",
  "code": "E1",
  "name": {
@@ -36,7 +36,23 @@
    "extensionsRequired": [],
    "sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
   },
-  "lod1": null,
+  "lod1": {
+   "generator": "tools/build_lod1.py",
+   "source_note": "Welded per primitive. Original node transforms and ten PBR materials retained. Replaces the unused legacy file.",
+   "file": "E1.lod1.glb",
+   "sha256": "6babfa2dd4a7122e0eb535287ef309fccde10b144fdaa9d41ff05d1ddd5cc0ed",
+   "bytes": 760108,
+   "triangles": 54545,
+   "materials": 10,
+   "textures": 0,
+   "images": 0,
+   "primitives": 10,
+   "nodes": 10,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
+  },
   "preview": "preview.jpg",
   "grounds_layer": null
  },
@@ -130,10 +146,10 @@
  "quality": {
   "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck + supervisor-ledger verdicts after b15 (scripts/release/quality_overrides.json)",
   "summary_ko": {
-   "매스": "통과",
-   "주요 입면(창)": "통과",
-   "전 면 디테일": "통과",
-   "색 ΔE≤8": "통과",
+   "매스": "미통과/근거 부족",
+   "주요 입면(창)": "미통과/근거 부족",
+   "전 면 디테일": "미통과/근거 부족",
+   "색 ΔE≤8": "미통과/근거 부족",
    "★ 종합": "미통과/근거 부족"
   },
   "judged_on": "2026-11-26T00:04+09:00 (b15 strict audit); overrides latest 2026-11-27T06:40+09:00 (mass: STATUS/o120_judge17.md, all_facade_detail: STATUS/o144_judge24.md; STATUS/o102_judge13.md, colour_dE_le_8: STATUS/o97_e1final.md; STATUS/o102_judge13.md)",
@@ -210,7 +226,7 @@
   "integration": "o347_e1_logo_v4",
   "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f"
  },
- "exported": "2026-11-29T09:11:32+09:00",
+ "exported": "2026-12-19T21:49:10+09:00",
  "style": "authored",
  "clean_materials": {
   "status": "E1 authored opaque material preservation after normal clean/export"

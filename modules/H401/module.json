@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "H401",
  "code": "H401",
  "name": {
@@ -22,7 +22,7 @@
    "materials": 36,
    "textures": 16,
    "images": 16,
-   "primitives": 40,
+   "primitives": 35,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "H401.lod1.glb",
-   "sha256": "c7bd99e0026dbf67703c9d2122010088de8b728b2d16ef8a7f532790b4719ffa",
-   "bytes": 53028,
-   "triangles": 742,
-   "roundtrip_max_error_m": 1.8615722723325234e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "1001c24dd19af0453f62abae41dabe0e7a01a8f785314825f7ccc43b04c91532",
+   "bytes": 304396,
+   "triangles": 14848,
+   "materials": 5,
+   "textures": 2,
+   "images": 2,
+   "primitives": 5,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "9f3920cf8812049df3eaeaa5e00a971752662b47741602a1ca98d4e06b9df904"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -297,7 +306,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-28T13:11:07+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -318,6 +327,6 @@
    "roof": 368.0,
    "roofmetal": 26.8
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

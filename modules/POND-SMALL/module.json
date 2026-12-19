@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "POND-SMALL",
  "code": "POND-SMALL",
  "name": {
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "POND-SMALL.lod1.glb",
-   "sha256": "70e5b0769d2cc06c1aeec17b3b89cba376e0f67c86635ea545523c1c27a8bbde",
-   "bytes": 5640,
-   "triangles": 32,
-   "roundtrip_max_error_m": 6.294250454175199e-08,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "e67aa388099831cbcb8221c1f587d41fb11a5af900074ea203783d848ad86319",
+   "bytes": 15588,
+   "triangles": 616,
+   "materials": 3,
+   "textures": 0,
+   "images": 0,
+   "primitives": 3,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "44bcf0ff69f764e28540b9d108b1604005cc2d4d9b7c0b4db5793fc2ab81cd9e"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -199,7 +208,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T16:59:29+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -215,6 +224,6 @@
    "roofmetal": 57.6,
    "wood": 174.5
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

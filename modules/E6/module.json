@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "E6",
  "code": "E6",
  "name": {
@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "E6.glb",
-   "sha256": "fe5d98246b0d244ed0f95a47cb9ba4aaac0208f288f3919f5b0a3bc27b591179",
+   "sha256": "75ae0fe7fe4f5f57e2d75ec052014f64ee5ab3bdcd9b0840dcf669e9954320e1",
    "bytes": 3914728,
-   "triangles": 40756,
+   "triangles": 40754,
    "materials": 33,
    "textures": 14,
    "images": 14,
-   "primitives": 41,
+   "primitives": 34,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "E6.lod1.glb",
-   "sha256": "73dedce71cf81e28248514e64a588390f6de07c021f101d8085fb564cc99224e",
-   "bytes": 57128,
-   "triangles": 997,
-   "roundtrip_max_error_m": 1.0986328220496944e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "64191e4e98619a76937d0bc800b4ebe0c61ce92ae88bde93d2ddfe0b48e038c8",
+   "bytes": 366232,
+   "triangles": 17403,
+   "materials": 4,
+   "textures": 1,
+   "images": 1,
+   "primitives": 4,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "75ae0fe7fe4f5f57e2d75ec052014f64ee5ab3bdcd9b0840dcf669e9954320e1"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -233,9 +242,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "fe5d98246b0d244ed0f95a47cb9ba4aaac0208f288f3919f5b0a3bc27b591179",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T21:56:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -256,6 +267,6 @@
    "spandrel": 52.9,
    "stone": 5737.2
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

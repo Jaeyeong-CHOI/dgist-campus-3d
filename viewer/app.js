@@ -117,6 +117,8 @@ const ktx2 = new KTX2Loader().setTranscoderPath(new URL('viewer/lib/three/exampl
   if (gl.isContextLost()) await new Promise(r => renderer.domElement.addEventListener('webglcontextrestored', () => setTimeout(r, 0), { once: true }));
   ktx2.detectSupport(renderer); return init(); })()); }   // (extensions read as absent during a context loss -> KTX2Loader would decode to RGBA32)
 loader.setKTX2Loader(ktx2); window.__ktx2 = ktx2;
+// Do not retain disposable selections in the permanent decoded image cache.
+const detailLoader = new GLTFLoader().setKTX2Loader(ktx2);
 const stat = { req: 1, bytes: 0, loaded: 0, failed: 0, modules: 0, lod0: 0, t0: performance.now(), errors: [], lite };
 window.__d3 = stat;
 // o55_texmem: GLBs stay self-contained, but byte-identical embedded images (same clean-material tile in many modules) decode and upload once:
@@ -142,19 +144,21 @@ const veg = (L.vegetation || []).filter(v => !lite || v.lite !== false);
 const useLandmarks = q.get('landmarks') !== '0' && !lite;
 const forecourtLite = new Set(['r1-stone-sphere', 'o398-r1-forecourt-paving', 'o350-v6-central', 'o350-v6-connector', 'o350-v6-sphere', 'o350-v6-lettering']);
 const loadLandmark = l => useLandmarks || l.id === 'o350-r1-logo-v2' || (lite && q.get('landmarks') !== '0' && forecourtLite.has(l.id));
+// Some modules use the same file for both LODs. Count and fetch it only once.
+const hasPreview = m => m.lod1 && m.lod1 !== m.lod0;
 let total = (L.terrain.bytes || 0) + (L.terrain.backdrop_bytes || 0) + sum(L.roads) + sum(L.grounds) + sum(L.water || []) + sum(veg) + sum(L.landmarks.filter(loadLandmark))
-  + idx.modules.reduce((s, m) => s + (m.lod1_bytes || 0) + (!lite || !m.lod1 ? m.bytes : 0), 0);
+  + idx.modules.reduce((s, m) => s + (hasPreview(m) ? m.lod1_bytes : 0) + (!lite || !hasPreview(m) ? m.bytes : 0), 0);
 const bar = $('bar'), barText = $('bartext');
 function progress() {
   const f = Math.min(1, stat.bytes / Math.max(total, 1)); bar.style.width = (f * 100).toFixed(1) + '%';
   barText.textContent = stat.done ? '' : `불러오는 중 ${Math.round(f * 100)}% · ${(stat.bytes / 1e6).toFixed(0)} / ${(total / 1e6).toFixed(0)} MB`;
   if (stat.done) $('load').classList.add('done');
 }
-async function load(rel, v) {
+async function load(rel, v, signal) {
   const url = new URL(withV(rel, v), ROOT).href; stat.req++;
-  const r = await fetch(url); if (!r.ok) { stat.failed++; throw new Error(`${r.status} ${rel}`); }
+  const r = await fetch(url, { signal }); if (!r.ok) { stat.failed++; throw new Error(`${r.status} ${rel}`); }
   const buf = await r.arrayBuffer(); stat.bytes += buf.byteLength; progress();
-  const g = await loader.parseAsync(buf, url); stat.loaded++; return g.scene;
+  const g = await (signal ? detailLoader : loader).parseAsync(buf, url); stat.loaded++; return g.scene;
 }
 // o83_perf2: identical materials shared across GLBs (one uniform refresh per material), one copy per shader variant, static matrices
 const o83 = { mats: new Map(), key: new WeakMap() }; stat.o83 = { meshes: 0, shared: 0, split: 0, skipped: 0 };
@@ -203,7 +207,15 @@ function heightAt(e, n) {
 const vbox = $('views');
 const views = Object.fromEntries(idx.views.map(v => [v.id, v]));
 function setView(eye, target, fov) { setWalk(false); camera.fov = fov || 45; camera.updateProjectionMatrix(); camera.position.set(...eye); orbit.target.set(...target); orbit.update(); }
-function go(id, share = true) { const v = views[id]; if (!v) return; setView(v.eye, v.target, v.fov); markView(id); if (share) shareURL({ view: id }); }
+function go(id, share = true) {
+  const v = views[id]; if (!v) return;
+  setView(v.eye, v.target, v.fov); markView(id);
+  if (share) {
+    if (sel) select(null, false);
+    closeMenu();
+    shareURL({ view: id, b: null });
+  }
+}
 function markView(id) { for (const b of vbox.children) b.classList.toggle('on', b.dataset.view === id); }
 for (const v of idx.views) { const b = document.createElement('button'); b.textContent = v.name; b.dataset.view = v.id; b.onclick = () => go(v.id); vbox.appendChild(b); }
 window.__setView = setView;
@@ -222,25 +234,75 @@ for (const v of veg) jobs.push(load(v.glb, v.v).then(o => groups[v.kind === 'for
 
 // buildings: LOD1 first (light), then LOD0 nearest-first
 const cam0 = (q.get('cam') || '').split(',').map(Number);
-if (cam0.length >= 6 && cam0.every(Number.isFinite)) setView(cam0.slice(0, 3), cam0.slice(3, 6), cam0[6] || 45); else go(views[q.get('view')] ? q.get('view') : 'overview', false);
-const mods = idx.modules.map(m => ({ ...m, holder: new THREE.Group() }));
+const hasCam = cam0.length >= 6 && cam0.every(Number.isFinite);
+const preset = idx.views.find(v => v.id === q.get('view'));
+if (hasCam) setView(cam0.slice(0, 3), cam0.slice(3, 6), cam0[6] || 45); else go(preset?.id || 'overview', false);
+const mods = idx.modules.map(m => ({ ...m, holder: new THREE.Group(), bounds: new THREE.Box3() }));
+const initialBuilding = mods.find(m => m.id === q.get('b')?.toUpperCase());
+let sel = null, focusPending = false;
 for (const m of mods) {
   m.holder.position.set(...m.translation); m.holder.name = m.id; groups.buildings.add(m.holder);
   const div = document.createElement('div'); div.className = 'lbl';
   div.innerHTML = `<b>${m.id}</b> ${m.name}`; m.div = div;
-  m.label = new CSS2DObject(div); m.label.position.set(0, (m.height_m || 20) + 5, 0); m.label.center.set(0.5, 1); m.label.visible = false; m.holder.add(m.label);
+  m.label = new CSS2DObject(div); m.label.center.set(0.5, 1); m.label.visible = false; m.holder.add(m.label);
   m.lw = 14 + 7.5 * (m.id.length + 1) + 12.5 * m.name.length;
 }
-const dropModel = o => o.traverse(c => { if (c.geometry) c.geometry.dispose(); for (const mt of c.material ? [].concat(c.material) : []) { for (const k in mt) if (mt[k] && mt[k].isTexture) mt[k].dispose(); mt.dispose(); } });   // o55_texmem: free the LOD1 stand-in (GPU buffers + textures) once LOD0 replaces it
-const setModel = (m, o) => { m.holder.children.filter(c => c !== m.label).forEach(c => { m.holder.remove(c); dropModel(c); }); m.holder.add(prep(o, { env: 1.35, glass: true, share: !!m.full })); };   // glass is metallic: needs the sky reflection
-await Promise.all(mods.filter(m => m.lod1).map(m => load(m.lod1, m.lod1_v).then(o => { if (!m.full) setModel(m, o); }).catch(fail)));
-const order = [...mods].sort((a, b) => camera.position.distanceTo(a.holder.position) - camera.position.distanceTo(b.holder.position));
+// Only dispose non-shared stand-ins and temporary lite details, never the scene's sky map.
+function dropModel(o) {
+  o.traverse(c => {
+    c.geometry?.dispose();
+    for (const mt of c.material ? [].concat(c.material) : []) {
+      GLASS.delete(mt);
+      for (const k in mt) if (k !== 'envMap' && mt[k]?.isTexture) mt[k].dispose();
+      mt.dispose();
+    }
+  });
+}
+function mount(m, model, full) {
+  if (!m.model) stat.modules++;
+  if (m.model) {
+    m.holder.remove(m.model);
+    if (m.model !== m.preview) dropModel(m.model);
+  }
+  m.holder.add(model);
+  m.model = model;
+  stat.lod0 += Number(full) - Number(!!m.full);
+  m.full = full;
+  // Absolute-coordinate modules (E1) have a zero translation. Use actual world bounds for labels and navigation.
+  m.bounds.setFromObject(m.holder, true);
+  m.bounds.getCenter(m.label.position).sub(m.holder.position);
+  m.label.position.y = m.bounds.max.y + 5 - m.holder.position.y;
+  if (sel === m) refreshSelection();
+}
+await Promise.all(mods.filter(hasPreview).map(async m => {
+  try {
+    const o = prep(await load(m.lod1, m.lod1_v), { env: 1.35, glass: true, share: false });
+    mount(m, o, false);
+    if (lite) m.preview = o;
+  } catch (e) { fail(e); }
+}));
+const order = [...mods].sort((a, b) => Number(b === initialBuilding) - Number(a === initialBuilding)
+  || camera.position.distanceTo(a.holder.position) - camera.position.distanceTo(b.holder.position));
 let next = 0;
-async function worker() { while (next < order.length) { const m = order[next++]; if (lite && m.lod1) continue;
-  try { const o = await load(m.lod0, m.v); m.full = true; setModel(m, o); stat.lod0++; } catch (e) { fail(e); } } }
+async function worker() {
+  while (next < order.length) {
+    // A selection made during startup gets the next free worker.
+    const selectedIndex = sel ? order.indexOf(sel, next) : -1;
+    if (selectedIndex > next) [order[next], order[selectedIndex]] = [sel, order[next]];
+    const m = order[next++];
+    if (lite && m.preview) continue;
+    try {
+      const o = await load(m.lod0, m.v);
+      mount(m, prep(o, { env: 1.35, glass: true }), true);
+    } catch (e) {
+      fail(e);
+      m.detailError = true;
+      if (m === sel) refreshSelection();
+    }
+  }
+}
 jobs.push(worker(), worker(), worker(), worker());
 for (const l of L.landmarks) if (loadLandmark(l)) jobs.push(load(l.glb, l.v).then(o => groups.landmarks.add(prep(o))).catch(fail));
-Promise.all(jobs).then(() => { stat.done = true; stat.loadSeconds = (performance.now() - stat.t0) / 1000; shadowDirty(); progress(); });
 
 // ---- UI ----
 let showLabels = q.get('labels') === '1';
@@ -277,9 +339,9 @@ addEventListener('resize', resize); resize();
 // labels: nearest first, hide any that would overlap one already placed
 const pv = new THREE.Vector3();
 function layoutLabels() {
-  if (!showLabels) { for (const m of mods) m.label.visible = m === sel; return; }
+  if (!showLabels) { for (const m of mods) m.label.visible = m === sel && !!m.model; return; }
   const w = innerWidth, h = innerHeight, placed = [], c = [];
-  for (const m of mods) { pv.set(m.translation[0], m.translation[1] + (m.height_m || 20) + 5, m.translation[2]); const dist = camera.position.distanceTo(pv); pv.project(camera);
+  for (const m of mods) { if (!m.model) continue; pv.copy(m.label.position).add(m.holder.position); const dist = camera.position.distanceTo(pv); pv.project(camera);
     if (pv.z > 1 || Math.abs(pv.x) > 1.05 || Math.abs(pv.y) > 1.05) { m.label.visible = false; continue; } c.push([dist, m, (pv.x + 1) * w / 2, (1 - pv.y) * h / 2]); }
   c.sort((a, b) => a[0] - b[0]);
   for (const [, m, x, y] of c) { const r = [x - m.lw / 2 - 4, y - 24, x + m.lw / 2 + 4, y + 2];
@@ -299,42 +361,103 @@ function camString() {
   let t = orbit.target; if (walk) { camera.getWorldDirection(dv); t = dv.multiplyScalar(10).add(camera.position); }
   return [...camera.position.toArray(), ...t.toArray()].map(r1).join(',') + (camera.fov !== 45 ? ',' + r1(camera.fov) : '');
 }
-function shareCam() { markView(null); shareURL({ view: null, cam: camString() }); }
+function shareCam() {
+  // A pending focus still has the old camera. A bare building link frames the new model after loading.
+  if (focusPending) { shareURL({ view: null, cam: null, walk: null }); return; }
+  markView(null);
+  shareURL({ view: null, cam: camString() });
+}
 let camAtStart = '', shareT = 0;   // share only real camera moves (a plain click also fires start/end); wait for damping to settle
-orbit.addEventListener('start', () => { camAtStart = camString(); });
+orbit.addEventListener('start', () => { focusPending = false; camAtStart = camString(); });
 orbit.addEventListener('end', () => { clearTimeout(shareT); shareT = setTimeout(() => { if (camString() !== camAtStart) shareCam(); }, 700); });
 $('share').onclick = async () => { shareCam(); let ok = false; try { await navigator.clipboard.writeText(location.href); ok = true; } catch (e) { }
   if (!ok) prompt('이 주소를 복사하세요', location.href); $('share').textContent = '복사됨'; setTimeout(() => { $('share').textContent = '링크 복사'; }, 1500); };
 if (q.get('walk') === '1') setWalk(true);
 
 // ---- building info (click a building): name, code, audit stages, last geometry change ----
-const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), bb = new THREE.Box3(), hitP = new THREE.Vector3();
-let sel = null, o83lbl = 8; const selBox = new THREE.Box3Helper(new THREE.Box3(), 0xffc23d); selBox.visible = false; scene.add(selBox);
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), hitP = new THREE.Vector3();
+let o83lbl = 8; const selBox = new THREE.Box3Helper(new THREE.Box3(), 0xffc23d); selBox.visible = false; scene.add(selBox);
 const fmtT = t => { const d = new Date(t); return !t || isNaN(d) ? '—' : d.toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }); };
 const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function pick(x, y) {
   ndc.set(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2); ray.setFromCamera(ndc, camera);
   const cand = [];
-  for (const m of mods) { bb.setFromObject(m.holder); if (!bb.isEmpty() && ray.ray.intersectBox(bb, hitP)) cand.push([hitP.distanceTo(ray.ray.origin), m]); }
+  for (const m of mods) if (m.model && ray.ray.intersectBox(m.bounds, hitP)) cand.push([hitP.distanceTo(ray.ray.origin), m]);
   cand.sort((a, b) => a[0] - b[0]); let best = null, bd = Infinity;
   for (const [d, m] of cand) { if (d > bd) break; const h = ray.intersectObject(m.holder, true).find(i => i.object.isMesh); if (h && h.distance < bd) { bd = h.distance; best = m; } }
   return best;
 }
-function select(m, share = true) {
-  sel = m; const box = $('info');
-  if (share) shareURL({ b: m ? m.id : null });
-  if (!m) { box.classList.remove('show'); selBox.visible = false; stat.selected = null; return; }
-  bb.setFromObject(m.holder); selBox.box.copy(bb); selBox.visible = !bb.isEmpty();
+function closeMenu() {
+  $('controls').classList.remove('open');
+  $('menu').setAttribute('aria-expanded', 'false');
+}
+const building = $('building');
+const collator = new Intl.Collator('ko', { numeric: true });
+for (const m of [...mods].sort((a, b) => collator.compare(a.id, b.id))) {
+  building.add(new Option(m.id + ' · ' + m.name, m.id));
+}
+building.disabled = false;
+building.onchange = () => select(mods.find(m => m.id === building.value), true, true);
+$('menu').onclick = () => $('menu').setAttribute('aria-expanded', $('controls').classList.toggle('open'));
+
+// Fit the bounding box in both landscape and portrait, retaining the orbit's bearing.
+function focusBuilding(m) {
+  const center = m.bounds.getCenter(new THREE.Vector3()), size = m.bounds.getSize(new THREE.Vector3());
+  camera.getWorldDirection(dv);
+  // A shallow angle hides lower buildings behind their neighbours.
+  dv.y = Math.min(dv.y, -Math.hypot(dv.x, dv.z) * Math.tan(THREE.MathUtils.degToRad(38)));
+  dv.normalize();
+  const right = new THREE.Vector3().crossVectors(dv, camera.up).normalize();
+  const up = new THREE.Vector3().crossVectors(right, dv);
+  const tan = Math.tan(THREE.MathUtils.degToRad(45 / 2));
+  let distance = 24;
+  for (let i = 0; i < 8; i++) {
+    const p = new THREE.Vector3(i & 1 ? 0.5 : -0.5, i & 2 ? 0.5 : -0.5, i & 4 ? 0.5 : -0.5).multiply(size);
+    const span = Math.max(Math.abs(p.dot(right)) / camera.aspect, Math.abs(p.dot(up)));
+    distance = Math.max(distance, 1.24 * span / tan - p.dot(dv));
+  }
+  setView(center.clone().addScaledVector(dv, -distance).toArray(), center.toArray(), 45);
+  markView(null);
+}
+function refreshSelection() {
+  const m = sel;
+  selBox.box.copy(m.bounds);
+  selBox.visible = !m.bounds.isEmpty();
+  $('info-go').disabled = !selBox.visible;
+  $('info-detail').textContent = m.full ? '상세 모델' : m.detailError
+    ? (m.model ? '상세 모델 로드 실패 · 원거리 모델 표시 중' : '모델 로드 실패') : '상세 모델 불러오는 중…';
+  if (focusPending && selBox.visible && (m.full || m.detailError)) {
+    focusPending = false;
+    focusBuilding(m);
+  }
+}
+function select(m, share = true, focus = false) {
+  const previous = sel, box = $('info');
+  sel = m;
+  stat.selected = m?.id ?? null;
+  building.value = m?.id ?? '';
+  focusPending = !!m && focus;
+  if (focusPending) clearTimeout(shareT);
+  if (share) shareURL({ b: stat.selected, ...(focusPending ? { view: null, cam: null } : {}) });
+  if (previous !== m && previous?.preview && previous !== liteE6) {
+    previous.pending?.abort();
+    previous.pending = null;
+    if (previous.full) mount(previous, previous.preview, false);
+  }
+  if (!m) { box.classList.remove('show'); selBox.visible = false; return; }
+  closeMenu();
   const st = m.stages || [];
   box.innerHTML = `<button id="info-x" title="닫기 (Esc)">✕</button><div class="t"><b>${esc(m.id)}</b> ${esc(m.name)}</div>`
-    + `<div class="r">감사 단계 <b>${m.stages_passed}/${m.stages_total}</b></div><div class="chips">${st.map(([k, ok]) => `<span class="${ok ? 'ok' : 'no'}">${ok ? '✓' : '·'} ${esc(k)}</span>`).join('')}</div>`
+    + `<div class="r">검수 단계 <b>${m.stages_passed}/${m.stages_total}</b></div><div class="chips">${st.map(([k, ok]) => `<span class="${ok ? 'ok' : 'no'}">${ok ? '✓' : '·'} ${esc(k)}</span>`).join('')}</div>`
     + `<div class="r">최근 형상 수정 <b>${esc(fmtT(m.updated))}</b></div>`
-    + `<div class="r s">높이 ${m.height_m ?? '—'} m · 삼각형 ${(m.triangles / 1000).toFixed(1)}k · ${(m.bytes / 1e6).toFixed(1)} MB${m.full ? '' : ' · 원거리 모델 표시 중'}</div>`
-    + `<div><button id="info-go">이 건물 보기</button></div>`;
-  box.classList.add('show'); stat.selected = m.id;
+    + `<div class="r s">높이 ${m.height_m == null ? '—' : r1(m.height_m)} m · 상세 ${(m.triangles / 1000).toFixed(1)}k 삼각형 · ${(m.bytes / 1e6).toFixed(1)} MB</div>`
+    + `<div id="info-detail" class="r s" role="status"></div><div><button id="info-go">이 건물 보기</button></div>`;
+  box.classList.add('show');
   $('info-x').onclick = () => select(null);
-  $('info-go').onclick = () => { const c = bb.getCenter(new THREE.Vector3()), r = Math.max(30, bb.getSize(new THREE.Vector3()).length() * 0.9);
-    camera.getWorldDirection(dv); dv.y = Math.min(dv.y, -0.35); dv.normalize(); setView(c.clone().addScaledVector(dv, -r).toArray(), c.toArray(), 45); shareCam(); };
+  $('info-go').onclick = () => { focusPending = false; focusBuilding(m); shareCam(); };
+  const detail = m.preview ? loadDetail(m) : null;
+  refreshSelection();
+  return detail;
 }
 let down = null;
 canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY, performance.now()]; });
@@ -342,47 +465,56 @@ canvas.addEventListener('pointerup', e => { if (!down || e.button !== 0) return;
   if (Math.hypot(e.clientX - x, e.clientY - y) < 5 && performance.now() - t < 500) select(pick(e.clientX, e.clientY)); });
 window.__pick = (x, y) => { const m = pick(x, y); select(m); return m ? m.id : null; };
 window.__d3mem = () => ({ ...renderer.info.memory, programs: (renderer.info.programs || []).length });
-if (q.get('b')) { const m = mods.find(x => x.id === q.get('b')); if (m) select(m, false); }
+
 if (idx.generated) $('upd').textContent = '미리보기 갱신 ' + fmtT(idx.generated);
 
 // Keep E6's cheap silhouette at entry. Once approached, retain its detail for this visit.
-const liteE6 = lite ? mods.find(m => m.id === 'E6' && m.lod1) : null;
+const liteE6 = mods.find(m => m.id === 'E6' && m.preview);
 // Omit sub-facade hardware at approach distance, restore it once near.
 const approachHidden = [];
 const fineMaterials = new Set(['seal', 'reveal', 'o208-core-shadow-decal',
   'array-cell', 'aluminum-light', 'steel', 'silver']);
 function revealNearE6() {
-  if (approachHidden.length && camera.position.distanceToSquared(liteE6.holder.position) <= 90 * 90) {
+  if (approachHidden.length && (sel === liteE6 || camera.position.distanceToSquared(liteE6.holder.position) <= 90 * 90)) {
     for (const mesh of approachHidden) mesh.visible = true;
     approachHidden.length = 0;
     shadowDirty();
   }
 }
-let detailPending = false, retryDetailAt = 0;
-async function refineE6(now) {
-  if (!liteE6 || liteE6.full || detailPending || now < retryDetailAt ||
-      camera.position.distanceToSquared(liteE6.holder.position) > 120 * 120) return;
-  detailPending = true;
+// In lite mode, retain a reusable preview per building. E6 also keeps its proximity upgrade.
+async function loadDetail(m) {
+  if (m.full || m.pending) return;
+  const controller = new AbortController();
+  m.pending = controller;
+  m.detailError = false;
+  if (!stat.done) total += m.bytes;
   try {
-    const model = await load(liteE6.lod0, liteE6.v);
-    model.traverse(mesh => {
+    const model = await load(m.lod0, m.v, controller.signal);
+    // A switch during GLTF parsing cannot cancel the decoder.
+    if (controller.signal.aborted) { dropModel(model); return; }
+    if (m === liteE6 && m !== sel) model.traverse(mesh => {
       if (mesh.isMesh && mesh.visible && fineMaterials.has(mesh.material.name)) {
         mesh.visible = false;
         approachHidden.push(mesh);
       }
     });
-    setModel(liteE6, model);
+    mount(m, prep(model, { env: 1.35, glass: true, share: false }), true);
     revealNearE6();
-    liteE6.full = true;
-    stat.lod0++;
-    shadowDirty();
   } catch (err) {
-    retryDetailAt = performance.now() + 60000;
+    if (controller.signal.aborted) return;
+    m.retryAt = performance.now() + 60000;
+    m.detailError = true;
+    if (m === sel) refreshSelection();
     fail(err);
   } finally {
-    detailPending = false;
+    if (m.pending === controller) m.pending = null;
   }
 }
+// A preset click during the preview batch clears b and supersedes the startup link.
+if (initialBuilding && new URLSearchParams(location.search).has('b')) {
+  jobs.push(select(initialBuilding, false, !hasCam && !preset && !walk));
+}
+Promise.all(jobs).then(() => { stat.done = true; stat.loadSeconds = (performance.now() - stat.t0) / 1000; shadowDirty(); progress(); });
 
 const statEl = $('stat'); let last = performance.now(), frames = 0, fpsT = last, slow = 0, tick = 0;
 renderer.setAnimationLoop(() => {
@@ -399,7 +531,11 @@ renderer.setAnimationLoop(() => {
   sky.position.copy(camera.position);
   renderer.info.reset();
   if (ao && composer) composer.render(); else renderer.render(scene, camera);
-  if (tick++ % 6 === 0) { layoutLabels(); if (liteE6 && !liteE6.full) refineE6(now); else if (approachHidden.length) revealNearE6(); }
+  if (tick++ % 6 === 0) {
+    layoutLabels();
+    if (liteE6 && !liteE6.full && now >= (liteE6.retryAt || 0) && camera.position.distanceToSquared(liteE6.holder.position) <= 120 * 120) loadDetail(liteE6);
+    else if (approachHidden.length) revealNearE6();
+  }
   o83lbl = (showLabels || sel) ? 8 : Math.max(0, o83lbl - 1); if (o83lbl > 0) labels.render(scene, camera);   // o83_perf2: only while a label can show
   if (now - fpsT > 1000) { stat.fps = frames * 1000 / (now - fpsT); frames = 0; fpsT = now; stat.triangles = renderer.info.render.triangles; stat.calls = renderer.info.render.calls;
     statEl.textContent = `건물 ${mods.length}동${lite ? ' (가벼운 모델)' : ` (상세 ${stat.lod0}/${mods.length})`} · ${stat.fps.toFixed(0)} fps · 삼각형 ${(stat.triangles / 1e6).toFixed(2)}M${stat.errors.length ? ' · 오류 ' + stat.errors.length : ''}`;

@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "R2",
  "code": "R2",
  "name": {
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "R2.lod1.glb",
-   "sha256": "643df48d0d2b7de802644d5bc511d3d7656e2aa605984f4eb6e7a95bf0bf92f3",
-   "bytes": 25744,
-   "triangles": 410,
-   "roundtrip_max_error_m": 9.155273374972239e-07,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "97097be16ab6c238ae02a8e99733756ec849a05e30f3d8c01ae0b39e7a18729b",
+   "bytes": 508080,
+   "triangles": 24525,
+   "materials": 5,
+   "textures": 2,
+   "images": 2,
+   "primitives": 5,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -85,25 +94,25 @@
   "bbox_local": [
    [
     -36.434,
-    -3.66,
-    -19.455
+    -3.6597,
+    -19.35
    ],
    [
-    31.843,
+    31.8431,
     36.136,
-    17.744
+    17.7443
    ]
   ],
   "bbox_campus_gltf": [
    [
     -102.644,
-    70.444,
-    129.345
+    70.4443,
+    129.45
    ],
    [
-    -34.367,
+    -34.3669,
     110.24,
-    166.544
+    166.5443
    ]
   ]
  },
@@ -315,7 +324,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -337,6 +346,6 @@
    "roof": 1362.7,
    "spandrel": 241.7
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

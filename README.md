@@ -5,7 +5,7 @@
 **대구경북과학기술원(DGIST) 캠퍼스를 건물 한 동씩 떼어 쓸 수 있게 재현한 3D 모델**
 
 [![Live viewer](https://img.shields.io/badge/%EB%B0%94%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-viewer-2f6fdb?style=for-the-badge)](https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/)
-![Version](https://img.shields.io/badge/version-v0.1.4-2f6fdb?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v0.1.5-2f6fdb?style=for-the-badge)
 ![Buildings](https://img.shields.io/badge/buildings-37-4c9a6a?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-glTF%202.0-6b6b6b?style=for-the-badge)
 ![Models](https://img.shields.io/badge/models-CC%20BY%204.0-e0a81c?style=for-the-badge)
@@ -23,11 +23,33 @@
 DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하는 데모나 영상·이미지 같은 콘텐츠를 만들 때 누구나 자유롭게 가져다 쓸 수 있도록 공개합니다. 건물 37동은 한 동씩 따로 떼어 쓸 수 있는 모듈로 나누어 두었고, 지형·도로·나무·물길도 각각 별도 파일입니다.
 
 > [!NOTE]
-> **작업 진행 중** — 지금 올라온 것은 중간본 **v0.1.4**(2026-12-12)입니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
+> **작업 진행 중** — 지금 올라온 것은 중간본 **v0.1.5**(2026-12-19)입니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. 건물 형상과 재질, 지형, 조경을 계속 고치고 있고, 고친 내용은 이 저장소에 이어서 올립니다. 실제와 다른 부분이 남아 있으며, 알려진 문제는 아래 [현재 상태](#현재-상태)에 적어 두었습니다.
 
 이 저장소는 DGIST의 공식 자료가 아니며, 학교와 무관한 개인 연구 프로젝트입니다.
 
+## v0.1.5 건물 비교
+
+가벼운 모드에서 보이는 **원거리 모델**입니다. 같은 카메라와 조명으로 Blender에서 렌더링했습니다. 각 사진의 **왼쪽이 v0.1.4, 오른쪽이 v0.1.5**입니다.
+
+| E16 비슬창의융합관 | R3 에너지연구동 |
+|---|---|
+| ![E16 유리창과 출입부 비교](docs/images/v015-e16.jpg) | ![R3 창과 옥상 비교](docs/images/v015-r3.jpg) |
+| **E8 학술정보관** | **H401 비슬빌리지** |
+| ![E8 유리벽과 지붕 비교](docs/images/v015-e8.jpg) | ![H401 옆면 창과 태양광 패널 비교](docs/images/v015-h401.jpg) |
+
+상세 모델 21개를 보정하고, 33동의 원거리 모델을 상세 모델에서 다시 만들었습니다. 건물을 선택하면 상세 모델로 전환됩니다. [변경 기록](CHANGELOG.md)에서 동별 수정 사항과 아직 확인이 필요한 부분을 볼 수 있습니다.
+
+### H401 출입구와 지형
+
+계단 하부와 옆벽에 맞춰 주변 지형과 걷기 모드의 높이 격자를 함께 조정했습니다. 두 계단을 가리던 흙을 낮추고 계단참 위의 관목 두 그루를 옆 녹지로 옮겼습니다. 지면 높이와 관목 위치는 기존 모델을 바탕으로 추정했습니다. 아래는 건물과 지형, 관목을 함께 놓고 같은 시점에서 렌더링한 모습입니다.
+
+| v0.1.4 | v0.1.5 |
+|---|---|
+| ![H401 계단과 관목 수정 전](docs/images/v015-h401-steps-before.jpg) | ![H401 계단과 관목 수정 후](docs/images/v015-h401-steps-after.jpg) |
+
 ## 둘러보기
+
+전경과 아래 사진은 이전 공개본의 뷰어 화면입니다. [동별 미리보기](modules/README.md#건물별-미리보기)에서 현재 상세 모델을 볼 수 있습니다.
 
 | | | |
 |:---:|:---:|:---:|
@@ -40,14 +62,14 @@ DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하�
 
 ## 바로 보기
 
-- **웹에서**: **https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/** — 설치 없이 브라우저로 열립니다.
+- **웹에서**: **https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/** — 설치 없이 브라우저로 열립니다. 배포된 버전은 작업 브랜치와 다를 수 있습니다.
 - **내 컴퓨터에서**: 저장소를 받은 뒤 폴더에서
   ```bash
   python3 -m http.server 8000
   ```
   을 실행하고 `http://localhost:8000/viewer/` 를 엽니다. 파일을 더블클릭하면 브라우저 보안 때문에 열리지 않습니다.
 
-서버 코드·API 키·외부 CDN 없이 정적 파일만으로 동작합니다. 처음 열 때 약 255 MB를 내려받고, 위쪽 막대에 진행률이 나옵니다.
+서버 코드·API 키·외부 CDN 없이 정적 파일만으로 동작합니다. 처음 열 때 모델과 환경 자료 약 260 MB를 내려받고, 위쪽 막대에 진행률이 나옵니다.
 
 ### 조작
 
@@ -55,11 +77,14 @@ DGIST 캠퍼스를 3D로 재현한 모델입니다. 연구 성과를 소개하�
 |---|---|
 | 궤도 모드 | 드래그 회전 · 우클릭 이동 · 휠 확대 |
 | 걷기 모드 | 드래그로 둘러보기 · W/A/S/D 이동 · Shift 빠르게 · 눈높이 1.6 m |
+| 건물 찾기 | 코드·이름 목록에서 고르면 해당 건물로 이동합니다. 휴대폰에서는 메뉴로 다른 도구를 열 수 있습니다. |
 | 건물 정보 | 건물을 누르면 이름·코드·검수 단계·최근 수정 시각이 나옵니다 |
-| 시점 공유 | '링크 복사' 버튼, 또는 주소에 `?view=E1` 처럼 |
+| 시점 공유 | '링크 복사' 버튼, 건물로 바로 가려면 `?b=E16`처럼 지정합니다. `?view=E1`은 미리 정한 시점입니다. |
 | 레이어 | 건물 이름·나무·숲·수면·지상부·조형물·배경 지형을 켜고 끄기 |
 
-느린 기기에서는 **가벼운 모드** `?lite=1`(약 65 MB, 원거리 모델·그림자 없음)로 여세요. 그 밖의 주소 옵션: `?view=west|E1|E8|gate|dorm|research|academic`, `?ao=1`(입체 음영), `?labels=1`, `?trees=0`, `?forest=0`, `?water=0`, `?grounds=0`, `?landmarks=0`, `?backdrop=0`, `?ui=0`, 태양 방향 `?az=222&el=40`.
+느린 기기에서는 **가벼운 모드** `?lite=1`(초기 모델·환경 자료 약 74 MB, 그림자 끔)로 여세요. 건물을 선택하면 해당 동의 상세 모델을 추가로 읽고, 선택을 해제하면 원거리 모델로 돌아갑니다. E2·E3·R1·R6은 처음부터 상세 모델을 쓰며, E6은 가까이 갔거나 한 번 선택하면 그 세션에서 상세 모델을 유지합니다.
+
+주소에 `?lite=1&b=H501`을 붙이면 가벼운 모드로 국제관을 볼 수 있습니다. `cam` 또는 `view`를 함께 지정하면 그 시점을 유지합니다. 그 밖의 주소 옵션: `?view=west|E1|E8|gate|dorm|research|academic`, `?ao=1`(입체 음영), `?labels=1`, `?trees=0`, `?forest=0`, `?water=0`, `?grounds=0`, `?landmarks=0`, `?backdrop=0`, `?ui=0`, 태양 방향 `?az=222&el=40`.
 
 ## 다른 도구에서 쓰기
 
@@ -87,6 +112,7 @@ water/                상동지, 교내 계류, 현풍천
 landmarks/            조형물·가로 시설
 viewer/               정적 웹 뷰어 + three.js r180
 docs/images/          이 문서의 이미지
+tools/                원거리 모델 생성과 건물·뷰어 검사
 VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 ```
 
@@ -94,7 +120,7 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 - 모든 GLB는 단위 m, **X = 동쪽, Y = 높이(EGM2008 정표고), Z = 남쪽**.
 - 원점은 WGS84 경도 128.457°, 위도 35.7062° 의 접평면입니다(높이 0 = EGM2008 0 m).
-- 건물 모듈은 각자 자기 기준점(지반 중심)이 원점이고, `index.json` 의 `translation` 만큼 옮기면 캠퍼스 위치에 놓입니다.
+- 건물은 `index.json`의 `translation`만큼 옮기면 캠퍼스 위치에 놓입니다. 이미 캠퍼스 좌표로 저장된 E1의 이동량은 0입니다.
 - `terrain/height-grid.f32`: float32 리틀엔디언, 행 0 = 남쪽. 크기와 원점은 `terrain/terrain.json`.
 
 ## 어떻게 만들었나
@@ -104,13 +130,29 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 - **지형·조경** — 공개 지형 자료(GEDTM30)를 드론으로 보정하고, 색은 토지피복도 구분에 따라 칠했습니다. 나무와 관목은 직접 만든 저폴리 모델입니다.
 - **검수** — 동마다 매스·주요 입면·전 면 디테일·색·종합의 5단계로 사진과 대조합니다. 고친 사람이 아닌 판정자가 따로 확인한 것만 통과로 셉니다.
 
+## 모델 변경 후 검사
+
+저장소 루트에서 실행합니다. 뷰어로 캠퍼스를 둘러볼 때는 이 도구들이 필요하지 않습니다.
+
+```sh
+# Python 3 + NumPy
+python3 tools/check_modules.py
+python3 tools/check_clearance.py
+# Node.js 24
+node tools/test_viewer.mjs
+```
+
+첫 검사는 모듈과 두 목록의 해시·용량·삼각형 수, 배치 좌표, 지상 레이어 파일, GLB 내부 참조, 이번에 제거한 재질 간 중복 면과 동일 인덱스 반복 면의 재발 여부를 확인합니다. 두 번째 명령은 R7·R3·H501·H401의 출입부 또는 설비와 지형 사이 높이 차이를 미터 단위로 출력합니다. 마지막 검사는 저장소에 포함된 three.js와 실제 건물 파일을 사용해 선택, 화면 맞춤, 상세 모델 전환과 로딩 실패 복구를 확인합니다. DOM과 GPU는 모의 환경이므로 화면 품질은 별도로 확인해야 합니다.
+
+원거리 모델을 다시 만들 때는 Blender 4.3에 NumPy와 Pillow가 있는 환경에서 `blender -b --python-exit-code 1 -P tools/build_lod1.py -- E16 H501`처럼 동 코드를 지정합니다. 기존 원거리 파일을 교체하므로 변경 전후를 비교하고 `module.json`, `modules/index.json`, `index.json`을 동기화한 뒤 검사합니다.
+
 ## 현재 상태
 
-<sub>v0.1.4 · 2026-12-12 기준</sub>
+<sub>v0.1.5 · 2026-12-19 기준</sub>
 
-- **건물 37동** — 5단계 검수 185칸 중 31칸 통과(매스 3동, 주요 입면 27동, 전 면 디테일 1동, 색 0동). 동별 판정은 `modules/<동>/module.json` 의 `quality`. v0.1.2(44칸)보다 줄어든 것은 E1·E2·E3·E4·E5·E8의 형상을 새로 바꾸면서 이전 형상에 대한 판정을 이어받지 않았기 때문이고(재판정 전), 건물 단계와 공통 항목을 합친 전체 진행률은 재판정 뒤 다시 계산합니다. 창 배치·출입부 같은 세부는 아직 실제와 차이가 나는 동이 많습니다.
+- **건물 37동** — 5단계 검수 185칸 중 31칸 통과(매스 3동, 주요 입면 27동, 전 면 디테일 1동, 색 0동). 이번 보정은 독립 검수 전이라 새 통과 판정을 추가하지 않았습니다. 동별 판정은 `modules/<동>/module.json` 의 `quality`. v0.1.2(44칸)보다 줄어든 것은 E1·E2·E3·E4·E5·E8의 형상을 새로 바꾸면서 이전 형상에 대한 판정을 이어받지 않았기 때문이고(재판정 전), 건물 단계와 공통 항목을 합친 전체 진행률은 재판정 뒤 다시 계산합니다. 창 배치·출입부 같은 세부는 아직 실제와 차이가 나는 동이 많습니다.
 - **재질** — 재질 종류를 이름 규칙으로 나눈 것이라 틀린 곳이 있을 수 있고, 유리 층 띠와 패널 줄눈은 형상이 아니라 텍스처입니다. 유리는 비치지 않는 반사 유리(뒤에 어두운 실내 판)로 만들었고, 실제보다 조금 푸르게 양식화했습니다.
-- **지형** — 높이 격자가 23 m 간격이라 건물 발치의 작은 단차는 표현되지 않습니다. 일부 동의 기단이 지면에서 조금 뜨거나 묻혀 보일 수 있습니다.
+- **지형** — 교내 지형 메시 간격은 약 5.86 m, 걷기 모드 높이 격자 간격은 약 2.93 m입니다. 건물 발치의 작은 단차는 표현되지 않을 수 있습니다. 일부 동의 기단이 지면에서 조금 뜨거나 묻혀 보일 수 있습니다.
 - **나무** — 사진·항공사진으로 위치를 읽은 나무는 일부이고, 나머지 가로수·잔디밭 나무·관목은 그럴듯하게 채운 추정 배치입니다.
 - **캠퍼스 밖** — 맥락을 보여 주는 배경으로, 산·들의 높이와 색만 있고 건물·도로는 없습니다.
 
@@ -124,7 +166,7 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 
 출처 표시 조건과 자료별 라이선스는 [LICENSE.md](LICENSE.md)와 [SOURCES.md](SOURCES.md)에 있습니다. 최소 표기 예:
 
-> DGIST campus 3D v0.1.4 (2026-12-12), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
+> DGIST campus 3D v0.1.5 (2026-12-19), CC BY 4.0. Contains: 연구개발특구진흥재단 DGIST 드론 항공영상(공공누리 제1유형), © OpenStreetMap contributors (ODbL), GEDTM30 (CC BY 4.0), 기후에너지환경부 토지피복지도(공공누리 제1유형), modified Copernicus Sentinel data 2026.
 
 'DGIST' 명칭과 사인 형상은 모델의 일부로 들어 있지만, 상표에 대한 권리를 부여하지 않습니다.
 
@@ -135,8 +177,9 @@ VERSION  LICENSE.md  SOURCES.md  CHANGELOG.md  PRECHECK.md
 **DGIST Campus 3D** is a 3D reconstruction of the DGIST (Daegu Gyeongbuk Institute of Science and Technology) campus in Korea. It is released so that anyone can freely use it for research demos and for content such as videos and images. All 37 buildings are separate glTF modules that can be used on their own, alongside terrain, roads, grounds, trees and water layers.
 
 - **View it online:** https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/ — or run `python3 -m http.server 8000` in the repository and open `http://localhost:8000/viewer/`.
+- **Find a building:** choose its code in the viewer, or use `?lite=1&b=H501` for a direct link. The lightweight viewer loads the selected building in full detail.
 - **Use the models:** import `modules/<id>/<id>.glb` into Blender, three.js, Unity or Unreal; place it with the `translation` in `index.json`. Units are metres, X = east, Y = height (EGM2008), Z = south.
 - **Licence:** models CC BY 4.0, code MIT. See [LICENSE.md](LICENSE.md) and [SOURCES.md](SOURCES.md) for attribution.
 
 > [!NOTE]
-> **Work in progress** — this is interim release **v0.1.4** (2026-12-12); see [CHANGELOG.md](CHANGELOG.md). Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.
+> **Work in progress** — this is interim release **v0.1.5** (2026-12-19); see [CHANGELOG.md](CHANGELOG.md). Geometry, materials, terrain and landscaping are still being corrected, and updates will keep landing here. This is not official DGIST material; it is an independent research project not affiliated with the university.

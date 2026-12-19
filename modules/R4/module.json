@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "R4",
  "code": "R4",
  "name": {
@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "R4.glb",
-   "sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
+   "sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6",
    "bytes": 7431164,
    "triangles": 103042,
    "materials": 43,
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "742f609fa15f0f0ace3a307b6df40ea1b43c44a576ff27c6c6602de9ab14a1a5",
-   "bytes": 29656,
-   "triangles": 358,
-   "roundtrip_max_error_m": 1.8615722723325234e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "a24fca649d726b28c4bf5a9ae68b2cdc1cda79d68d58ce47a07f1d60b5de1ee1",
+   "bytes": 349600,
+   "triangles": 20748,
+   "materials": 2,
+   "textures": 0,
+   "images": 0,
+   "primitives": 2,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -84,26 +93,26 @@
   ],
   "bbox_local": [
    [
-    -37.415,
-    -2.63,
-    -17.308
+    -38.4132,
+    -2.2673,
+    -17.3084
    ],
    [
-    34.314,
-    43.208,
-    22.877
+    35.1863,
+    43.3526,
+    22.789
    ]
   ],
   "bbox_campus_gltf": [
    [
-    -9.765,
-    73.797,
-    99.572
+    -10.7632,
+    74.1597,
+    99.5716
    ],
    [
-    61.964,
-    119.635,
-    139.757
+    62.8363,
+    119.7796,
+    139.669
    ]
   ]
  },
@@ -315,9 +324,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -339,6 +350,6 @@
    "roof": 1450.2,
    "spandrel": 291.3
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

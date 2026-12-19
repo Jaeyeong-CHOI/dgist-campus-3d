@@ -9,7 +9,12 @@
 |---|---|---|---|
 | DGIST 공식 자료(캠퍼스 안내·브로슈어 PDF) | DGIST 저작물 — 이용 허락 미확인 | 참조만(산출물에 원화소 미포함) | https://www.dgist.ac.kr/thumbnail/mtcltnData/MD_20260904112357130Hn81.pdf |
 | DGIST 대학원 모집요강 PDF | DGIST 저작물 — 이용 허락 미확인 | 참조만(산출물에 원화소 미포함) | https://keid-or-kr-attachments-prod.s3.eu-central-1.amazonaws.com/e3814243-e16e-496d-a0f7-9b58344e1421.%5BDGIST%5D2025%20GRADUATE%20ADMISSIONS%20GUIDE%20FOR%20INTERNATIONAL%20STUDENTS.pdf |
+| 2025 DGIST 대학원 안내서 `LIFE AT DGIST` 사진 | DGIST 저작물 — 이용 허락 미확인 | H207 벽돌 외관과 동 표지 대조용(원화소 미포함) | https://www.kecla.org/uploads/board/attach1/00100520250116czuez80299rlyjq.pdf#page=12 |
 | 국토교통부 건축HUB 건축물대장 표제부 | 공공데이터(이용허락범위 제한 없음) | 재배포 가능(출처 표시) | https://www.data.go.kr/data/15044720/fileData.do |
 | 기후에너지환경부 세분류 토지피복도 | KOGL Type 1 | 재배포 가능(출처 표시) | https://egis.me.go.kr/ |
 
 형상: 건축물대장 높이·OSM 윤곽(ODbL)·드론 3DGS DSM 정합. 세부(창·옥탑)는 공개 사진 육안 추정.
+
+### 2026-12-19 남서 유리대 중복 정리
+
+`a3-shaft-glass-0/1` 중 `a3-pv-room-glass-0/1`과 좌표가 같은 96면, 24.953 m²를 제거했습니다. 더 구체적인 설비실 유리를 유지했기 때문에 수정 전후 동일 시점 렌더의 픽셀 차이는 0이었습니다. 건물 경계·창 배열·UV·법선·재질·이미지·노드와 나머지 인덱스는 유지했습니다. 안내서 사진은 벽돌 외관과 동 표지를 확인하는 수준이며 해당 유리대의 세부 재질 판독에는 쓰지 않았습니다.
