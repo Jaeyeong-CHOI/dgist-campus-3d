@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T07:24:13+09:00",
+ "exported": "2026-12-20T07:26:15+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -323,9 +323,9 @@
    "name": "학생생활관 H201",
    "path": "H201/",
    "glb": "H201/H201.glb",
-   "sha256": "c4a81a7d9d1b98aa7da7e2ea17b2372ec15c63b2c00c7718ff4793742c55ee1e",
-   "bytes": 2759440,
-   "triangles": 32871,
+   "sha256": "aa18439fdcb5aed6050397e633bed71ec9e4080ca02ccc172d1f35045587f85b",
+   "bytes": 2759500,
+   "triangles": 32869,
    "materials": 35,
    "placement_translation": [
     414.79,

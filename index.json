@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "4e746b8f8bf2",
- "generated": "2026-12-20T07:24:13+09:00",
+ "build": "d0203f08014f",
+ "generated": "2026-12-20T07:26:15+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -620,8 +620,8 @@
    "name": "학생생활관 H201",
    "lod0": "modules/H201/H201.glb",
    "lod1": "modules/H201/H201.lod1.glb",
-   "bytes": 2759440,
-   "triangles": 32871,
+   "bytes": 2759500,
+   "triangles": 32869,
    "translation": [
     414.79,
     78.836,
@@ -632,9 +632,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "c4a81a7d9d1b",
-   "lod1_bytes": 924148,
-   "lod1_v": "645c4640bc0f",
+   "v": "aa18439fdcb5",
+   "lod1_bytes": 924184,
+   "lod1_v": "b86e0370621d",
    "style": "clean",
    "stages": [
     [
@@ -658,8 +658,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T07:19:12+09:00",
-   "lod1_updated": "2026-12-20T05:17:47+09:00"
+   "updated": "2026-12-20T07:26:15+09:00",
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H202",
@@ -955,8 +955,8 @@
    "bake_status": "n/a",
    "height_m": 36.0,
    "v": "07b3fe66601b",
-   "lod1_bytes": 822124,
-   "lod1_v": "7bbf4d30d0e1",
+   "lod1_bytes": 822732,
+   "lod1_v": "033dbcfd44b0",
    "style": "clean",
    "stages": [
     [
@@ -981,7 +981,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:15:35+09:00"
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H302",
@@ -1001,8 +1001,8 @@
    "bake_status": "n/a",
    "height_m": 36.0,
    "v": "5c77adedcba1",
-   "lod1_bytes": 788300,
-   "lod1_v": "2e8032cdf699",
+   "lod1_bytes": 788908,
+   "lod1_v": "52c5d73c42ab",
    "style": "clean",
    "stages": [
     [
@@ -1027,7 +1027,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:15:35+09:00"
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H401",
