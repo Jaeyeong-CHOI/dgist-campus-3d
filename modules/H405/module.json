@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H405.lod1.glb",
-   "sha256": "9b8eb527b7b666086f0923da6d3966bfb52d0574f92cc18813e9447e926867eb",
-   "bytes": 615324,
-   "triangles": 24468,
+   "sha256": "fa57a8791a3d010ba44d2f00ad593132d04f38df9196ebd159b26ffb6eb999a8",
+   "bytes": 622872,
+   "triangles": 24742,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 71 shaft frame faces to LOD0. Restored 71 missing frame triangles. Transferred brick UVs and vertex colors for 3107 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 39 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 455 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Retained exposed frame faces from the detailed model. Restored ten visible bronze vent louvers over the retained reviewed window frames.",
+   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 71 shaft frame faces to LOD0. Restored 71 missing frame triangles. Transferred brick UVs and vertex colors for 3107 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 39 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 455 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Retained exposed frame faces from the detailed model. Restored ten visible bronze vent louvers over the retained reviewed window frames. Restored 274 externally visible window-gasket faces from LOD0. Hidden vent-shadow candidates were excluded.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "fef864cb9f35d72528485a7a04c5ad4c5b2b5d1ac04c9e009aade64092a08d01"
   },
@@ -252,7 +252,7 @@
   "v015_base_lod0_sha256": "d2fd6eb40b4e3d868f88f9a05d41d97fb352a084880f1f5f96c274d92d635b36",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:15:35+09:00",
+ "exported": "2026-12-20T06:18:01+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

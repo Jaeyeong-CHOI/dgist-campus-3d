@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H404.lod1.glb",
-   "sha256": "889cf70fd7298d83a89017611a13bad7a8a77a590fffe91acd4afdd1d5a7e9d1",
-   "bytes": 745040,
-   "triangles": 29665,
+   "sha256": "06ae9ab7b0c360eb149af08841e29480bc95cb32f2252e134d8803175bcf574e",
+   "bytes": 786600,
+   "triangles": 30762,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 106 shaft frame faces to LOD0. Restored 106 missing frame triangles. Removed 27 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 4544 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 41 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 512 far triangles, preserving corner tints and UVs. Retained exposed frame faces from the detailed model. Restored louvres together with their full backing panels and preserved the frame edits.",
+   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 106 shaft frame faces to LOD0. Restored 106 missing frame triangles. Removed 27 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 4544 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 41 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 512 far triangles, preserving corner tints and UVs. Retained exposed frame faces from the detailed model. Restored louvres together with their full backing panels and preserved the frame edits. Restored 1,097 externally visible silver railing faces from LOD0. Existing louvre-background diagonals remain unchanged.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "28169028d110de9050f3392919ef36f10c30a3d71cd792ff9fc9996813b07855"
   },
@@ -252,7 +252,7 @@
   "v015_base_lod0_sha256": "4b7d6b3a33135a942bbda181e25372373cf3c8f9c548f70edc66ec3852181026",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:15:32+09:00",
+ "exported": "2026-12-20T06:18:01+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

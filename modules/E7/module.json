@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E7.lod1.glb",
-   "sha256": "583d30429559b85b7b8fef37956713c3f327b99e046c6791b59de1541b088704",
-   "bytes": 1186696,
-   "triangles": 56448,
+   "sha256": "4384d2c8efef385c4b13fcf3da2f9a146ab2ca685fc46e91d74c4ee3d4ea1419",
+   "bytes": 1204664,
+   "triangles": 57051,
    "materials": 4,
    "textures": 2,
    "images": 2,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Kept the original courtyard frames and applied the detailed per-vertex tint of the corner glazing. Retained all nonduplicated corner-band frame faces including oblique returns. Corrected ridge cap UVs in LOD0 only. Restored 7,075 visible exterior joint faces. Roof-joint candidates with uncertain support relationships were excluded.",
+   "source_note": "Kept the original courtyard frames and applied the detailed per-vertex tint of the corner glazing. Retained all nonduplicated corner-band frame faces including oblique returns. Corrected ridge cap UVs in LOD0 only. Restored 7,075 visible exterior joint faces. Roof-joint candidates with uncertain support relationships were excluded. Restored 603 clipped exterior-joint faces that resolve the remaining reviewed façade samples. Unsupported roof joints were excluded.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "c26a6ab7342d1bb03f68bfbe3b3f0bc32f837a9c4dd6060893bc1f5ea12e29c5"
   },
@@ -290,7 +290,7 @@
   "v015_base_lod0_sha256": "b1fe732f4539fd8a91c6031e7eebb639fa69bedb8904272da4b78a1419262d5c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:26:43+09:00",
+ "exported": "2026-12-20T06:18:00+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
