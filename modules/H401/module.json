@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H401.lod1.glb",
-   "sha256": "095540fa2582d464b186bb4642ed3e87675babd1aca3902d664e53817f1b9145",
-   "bytes": 726744,
-   "triangles": 24494,
+   "sha256": "4b5ab2727394717c5c7b49a69f50994aeb55835a406c2e0f522ea182fc8b748a",
+   "bytes": 843060,
+   "triangles": 27547,
    "materials": 8,
    "textures": 6,
    "images": 6,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 27 shaft frame faces to LOD0. Restored 27 missing frame triangles. Transferred brick UVs and vertex colors for 6795 uniquely matching faces with a 256px procedural tile from the detail model. Reoriented 17 faces on stair trims and walking surfaces. Restored procedural roof panel grid, tint and reflectance on 38 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 560 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored 3155 exposed guard rail returns connected to the existing fronts.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 27 shaft frame faces to LOD0. Restored 27 missing frame triangles. Transferred brick UVs and vertex colors for 6795 uniquely matching faces with a 256px procedural tile from the detail model. Reoriented 17 faces on stair trims and walking surfaces. Restored procedural roof panel grid, tint and reflectance on 38 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 560 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored 3155 exposed guard rail returns connected to the existing fronts. Matched exposed guard bars and supports to LOD0. Retain the reviewed rail surfaces when rebuilding. Retained exterior bronze louvres over the existing distance window guards. Thin diagonals visible through the louvers also occur in LOD0.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "ca3fdabb65053b870961736913bfddf7c9d345cd27cb3ecc2e02661ac964ca25"
   },
@@ -308,7 +308,7 @@
   "v015_base_lod0_sha256": "9f3920cf8812049df3eaeaa5e00a971752662b47741602a1ca98d4e06b9df904",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:12:04+09:00",
+ "exported": "2026-12-20T05:15:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
