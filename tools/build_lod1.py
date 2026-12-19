@@ -306,9 +306,14 @@ class FarModel(GlbWriter):
         name = material['name']
         pbr = material['pbrMetallicRoughness']
         factor = np.array(pbr.get('baseColorFactor', [1]*4)[:3], dtype=float)
+        timber = self.code == 'E15' and name in {
+            'o61-e15-timber-arch-band', 'o61-e15-timber-soffit'}
         if 'COLOR_0' in attrs:
             occlusion = self.src.accessor(attrs['COLOR_0'])
             assert occlusion.dtype in (np.uint8, np.float32)
+            if name == 'o61-e15-timber-soffit' and timber:
+                # Weight each corner as before welding the continuous surface.
+                occlusion = occlusion[faces.ravel()]
             factor *= occlusion[:, :3].mean(0) / (255 if occlusion.dtype == np.uint8 else 1)
         metal = pbr.get('metallicFactor', 1.)
         if 'metallicRoughnessTexture' in pbr:
@@ -355,7 +360,7 @@ class FarModel(GlbWriter):
             _, ids = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
             _, keep = np.unique(np.sort(ids.reshape(-1, 3), axis=1), axis=0, return_index=True)
             tris = tris[np.sort(keep)]
-        if uv is None and len(tris) >= 40 and name != 'r7-rail' and not is_facade:
+        if uv is None and len(tris) >= 40 and name != 'r7-rail' and not is_facade and not timber:
             tris = planar(tris)
         # Some input seams and tessellated corners collapse to a line.
         # Remove these before indexing, keeping the UV corners in lockstep.
@@ -381,9 +386,22 @@ class FarModel(GlbWriter):
         values = [tris.reshape(-1, 3), colors]
         if uv is not None:
             values.append(uv.reshape(-1, 2))
+        if timber:
+            assert key == ('matte', None, None)
+            values.append(self.src.accessor(attrs['NORMAL'])[faces[keep].ravel()])
         self.batches[key].append(np.hstack(values).astype('<f4'))
 
-    def write_batch(self, key, arrays):
+    def write_batch(self, key, arrays, reuse=None):
+        if self.code == 'E15' and key == ('matte', None, None) and reuse is None:
+            # The two curved timber surfaces share one finish with flat walls.
+            # Keep their normals separate at the rim and at the two end points.
+            curved = [a for a in arrays if a.shape[1] == 9]
+            flat = [a for a in arrays if a.shape[1] == 6]
+            assert len(curved) == 2 and len(curved) + len(flat) == len(arrays)
+            if flat:
+                self.write_batch(key, curved)
+                self.write_batch(key, flat, reuse=len(self.doc['materials']) - 1)
+                return
         finish, tex, cutoff = key
         metal, rough = {'glass': (.54, .28), 'metal': (.64, .45), 'matte': (0., .82)}[finish]
         pbr = dict(metallicFactor=metal, roughnessFactor=rough)
@@ -416,11 +434,14 @@ class FarModel(GlbWriter):
             textures.append(dict(source=len(images)))
             images.append(dict(bufferView=self.buffer(data), mimeType=mime))
             attrs['TEXCOORD_0'] = self.attribute(vertices[:, 6:8], 'VEC2')
+        if vertices.shape[1] == 9:
+            attrs['NORMAL'] = self.attribute(vertices[:, 6:9], 'VEC3')
         wide = len(vertices) > 65535
         index = self.attribute(faces.ravel().astype('<u4' if wide else '<u2'), 'SCALAR', 5125 if wide else 5123)
         self.doc['meshes'][0]['primitives'].append(dict(attributes=attrs, indices=index,
-                                                       material=len(self.doc['materials'])))
-        self.doc['materials'].append(mat)
+                                                       material=len(self.doc['materials']) if reuse is None else reuse))
+        if reuse is None:
+            self.doc['materials'].append(mat)
 
     def save(self, path):
         for key, arrays in self.batches.items():

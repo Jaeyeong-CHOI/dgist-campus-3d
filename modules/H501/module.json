@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "51ba2c69d5ada1b1977a7afdb7fa1a26bb7f98cb5e0276e9bac05dbfa959cf1a",
+   "sha256": "6ebb7798d24ef0b59c00d5690039acdc64fe1badb3950f0be1387398b60feb54",
    "bytes": 2248564,
    "triangles": 28920,
    "materials": 50,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "6b542e0f6adf2751f6446912a5202972633c0d766dd3e2eb3f3a2c32959e8782",
+   "sha256": "8a52e09f14798abc8498f1497733660c7449954b8169432dcef1602ada065981",
    "bytes": 386884,
    "triangles": 18476,
    "materials": 6,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored entrance mullions, silver sashes and side frames. Preserve manually reviewed trim and existing colours when rebuilding.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "51ba2c69d5ada1b1977a7afdb7fa1a26bb7f98cb5e0276e9bac05dbfa959cf1a"
+   "source_sha256": "6ebb7798d24ef0b59c00d5690039acdc64fe1badb3950f0be1387398b60feb54"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T04:17:43+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

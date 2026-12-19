@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E15.glb",
-   "sha256": "d2b86c2995c83cbc91628a8032fc015c2365bb9c9d7bdbd8f1c0518c60f71108",
-   "bytes": 708124,
+   "sha256": "c2ea6d64bce7eab7fe2ca5ef483657d3d0f9299f3f642a754201bc21426fc7d3",
+   "bytes": 641556,
    "triangles": 2992,
    "materials": 9,
    "textures": 9,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "E15.lod1.glb",
-   "sha256": "53f444b29135d2c4ac3aa1f00b9f002d5f2cc11bd9bcfe056c57c3f06a51a14b",
-   "bytes": 53412,
+   "sha256": "8c1c9b20a540037efe9893c4ae901d5fa44ed425364fa92b511ec4d714163ddc",
+   "bytes": 62720,
    "triangles": 2992,
    "materials": 2,
    "textures": 0,
    "images": 0,
-   "primitives": 2,
+   "primitives": 3,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Smoothed the continuous metal vault using the same angle-weighted normals in both models.",
+   "source_note": "Continuous timber arch and soffit normals from the detailed model. Corner colors preserved.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d2b86c2995c83cbc91628a8032fc015c2365bb9c9d7bdbd8f1c0518c60f71108"
+   "source_sha256": "c2ea6d64bce7eab7fe2ca5ef483657d3d0f9299f3f642a754201bc21426fc7d3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -316,7 +316,7 @@
   "v015_base_lod0_sha256": "45fd2f72e5a016d5b86036f873e71d80e1293d586468564d24de01bd0ffa6c09",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:17:59+09:00",
+ "exported": "2026-12-20T04:17:43+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "7c839d52d506",
- "generated": "2026-12-20T03:23:17+09:00",
+ "build": "cf551b9046ae",
+ "generated": "2026-12-20T04:17:43+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -114,7 +114,7 @@
    "name": "야외음악당",
    "lod0": "modules/E15/E15.glb",
    "lod1": "modules/E15/E15.lod1.glb",
-   "bytes": 708124,
+   "bytes": 641556,
    "triangles": 2992,
    "translation": [
     239.68,
@@ -126,9 +126,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 5.35,
-   "v": "d2b86c2995c8",
-   "lod1_bytes": 53412,
-   "lod1_v": "53f444b29135",
+   "v": "c2ea6d64bce7",
+   "lod1_bytes": 62720,
+   "lod1_v": "8c1c9b20a540",
    "style": "clean",
    "stages": [
     [
@@ -152,8 +152,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:17:59+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "updated": "2026-12-20T04:17:43+09:00",
+   "lod1_updated": "2026-12-20T04:17:43+09:00"
   },
   {
    "id": "E16",
@@ -1276,9 +1276,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.08,
-   "v": "51ba2c69d5ad",
+   "v": "6ebb7798d24e",
    "lod1_bytes": 386884,
-   "lod1_v": "6b542e0f6adf",
+   "lod1_v": "8a52e09f1479",
    "style": "clean",
    "stages": [
     [
@@ -1302,8 +1302,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_updated": "2026-12-20T03:19:34+09:00"
+   "updated": "2026-12-20T04:17:43+09:00",
+   "lod1_updated": "2026-12-20T04:17:43+09:00"
   },
   {
    "id": "POND-SMALL",
