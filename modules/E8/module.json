@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "cff5e0b1a76de7dfb2b051decc3c696ebf8b97a68e4e41bfe0606b2d7623e07a",
-   "bytes": 699604,
-   "triangles": 30147,
+   "sha256": "feae8450f15f1bac99b72069546699716d17ed595ccac5e658f1f7294780d084",
+   "bytes": 743180,
+   "triangles": 32828,
    "materials": 3,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Added the north-west lobby mullions from the detailed model. Kept the previously reviewed vertex colours and triangulation elsewhere.",
+   "source_note": "Restored selected horizontal and vertical aluminium caps. Preserve this manual edit and the existing lobby when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "241872c7fa9d9d4abd570008dbaaa716e006835facb0232ea2400dd86b630a99"
   },
@@ -426,7 +426,7 @@
   "v015_base_lod0_sha256": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:26:48+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

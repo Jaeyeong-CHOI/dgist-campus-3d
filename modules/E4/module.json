@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E4.lod1.glb",
-   "sha256": "03395045b813d7138eb5f2137084d2a2eb05662db7188f46fe8b03f1ebfe657f",
-   "bytes": 458024,
-   "triangles": 22193,
+   "sha256": "3bf2c9904bf62d6a1873b5f882beeaa4442036631b3e823deda1152ae8f1e82f",
+   "bytes": 483844,
+   "triangles": 23089,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Restored courtyard and outer window fronts, vertical joints and the upper grid of the glazed roof.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d"
   },
@@ -266,7 +266,7 @@
   "v015_base_lod0_sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
   "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -185,6 +185,27 @@ def compact_e1(src, dest):
     writer.save(dest)
 
 
+def facade_trim(code, name, tris):
+    """Project-specific window fronts. Ignore the superseded E4 inset glazing."""
+    if name == 'o20-glazed-roof-mullion':
+        top = np.cross(tris[:,1] - tris[:,0], tris[:,2] - tris[:,0])[:,1]
+        return tris[(top > 0) & (np.ptp(tris[:,:,1], axis=1) < .001)]
+    x, y, z = tris.mean(1).T
+    dx, dy, _ = np.ptp(tris, axis=1).T
+    north = (z < -3) & (y > 3) & (y < 32)
+    if code == 'E4':
+        north &= (x > 30) | (.269*x - .963*z > 23.45)
+    if name == 'seal':
+        east = (z > -3) & (dy > 20) & (.965*x + .26*z > (65 if code == 'E4' else 55))
+        stair = (x < 8) if code == "E4" else False
+        return tris[(north & ((dx > 1) | stair)) | east]
+    assert name == 'mullion'
+    n = np.cross(tris[:,1]-tris[:,0], tris[:,2]-tris[:,0])
+    n /= np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-12)
+    south = (z > 3) & (dy > .5) & (y > 4) & (x < 56)
+    return tris[(np.abs(n[:,1]) < .01) & ((north & (n[:,2] < -.95)) | (south & (n[:,2] > .95)))]
+
+
 class FarModel(GlbWriter):
     def __init__(self, code, src):
         self.src = src
@@ -203,6 +224,8 @@ class FarModel(GlbWriter):
             extra.add('r7-rail')
         if code == 'R3':
             extra.update({'o21c-r3-corner-mullion', 'o21c-r3-balcony-rail'})
+        if code in {'E4', 'E5'}:
+            extra.update({'mullion', 'seal', 'o20-glazed-roof-mullion'})
         if extra:
             self.shell.extend(s for s in src.surfaces() if s[0]['name'] in extra)
         super().__init__(code, dict(
@@ -247,6 +270,11 @@ class FarModel(GlbWriter):
                 factor *= self.src.mean(tex, srgb=True)
                 tex = None
         tris = pos[faces]
+        is_facade = self.code in {'E4', 'E5'} and name in {
+            'mullion', 'seal', 'o20-glazed-roof-mullion'}
+        if is_facade:
+            assert uv is None
+            tris = facade_trim(self.code, name, tris)
         if name in {'R4_mullion', 'R4L_b30-pv-module', 'R4L_b30-pv-pergola-beam',
                     'r7-bay-mullion', 'r7-anodized', 'e8-pressure-cap',
                     'e8-o363-mullion-cap-aluminium', 'o15-cw-transom-stair-tower',
@@ -272,7 +300,7 @@ class FarModel(GlbWriter):
             _, ids = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
             _, keep = np.unique(np.sort(ids.reshape(-1, 3), axis=1), axis=0, return_index=True)
             tris = tris[np.sort(keep)]
-        if uv is None and len(tris) >= 40 and name != 'r7-rail':
+        if uv is None and len(tris) >= 40 and name != 'r7-rail' and not is_facade:
             tris = planar(tris)
         # Some input seams and tessellated corners collapse to a line.
         # Remove these before indexing, keeping the UV corners in lockstep.
@@ -287,7 +315,15 @@ class FarModel(GlbWriter):
         key = ('glass' if glass else 'metal' if metal > .4 else 'matte',
                tex, material.get('alphaCutoff', .5) if mask else None)
         color = np.clip(np.rint(factor*255), 0, 255)
-        values = [tris.reshape(-1, 3), np.tile(color, (len(tris)*3, 1))]
+        colors = np.tile(color, (len(tris)*3, 1))
+        tint_glass = self.code == 'E16' or (
+            self.code == 'E7' and name == 'o20-curtain-wall-glass-e7-corner-band')
+        if tint_glass and glass and uv is not None and 'COLOR_0' in attrs:
+            # The detailed glazing stores variations in tint at the corners.
+            assert occlusion.dtype == np.uint8
+            tint = occlusion[faces[keep].ravel(), :3] * np.array(pbr['baseColorFactor'][:3])
+            colors = np.clip(np.rint(tint), 0, 255)
+        values = [tris.reshape(-1, 3), colors]
         if uv is not None:
             values.append(uv.reshape(-1, 2))
         self.batches[key].append(np.hstack(values).astype('<f4'))
@@ -334,6 +370,17 @@ class FarModel(GlbWriter):
     def save(self, path):
         for key, arrays in self.batches.items():
             self.write_batch(key, arrays)
+        if self.code == 'E15':
+            # The first batch is the metal vault with continuous detailed normals.
+            material, pos, faces, attrs = self.shell[0]
+            assert material['name'] == 'o61-e15-silver-vault-roof'
+            prim = self.doc['meshes'][0]['primitives'][0]
+            assert self.doc['materials'][prim['material']]['name'] == 'far-metal'
+            n = self.src.accessor(attrs['NORMAL'])
+            _, sorted_ids = np.unique(pos[faces.ravel()], axis=0, return_index=True)
+            normals = n[faces.ravel()[sorted_ids]]
+            assert len(normals) == self.doc['accessors'][prim['attributes']['POSITION']]['count']
+            prim['attributes']['NORMAL'] = self.attribute(normals, 'VEC3')
         super().save(path)
 
 

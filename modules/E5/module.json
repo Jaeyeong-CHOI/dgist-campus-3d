@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E5.lod1.glb",
-   "sha256": "42b6f073e9f6ea074f416632e59298dc0e6c877c115fa15354be2b3a01819367",
-   "bytes": 419476,
-   "triangles": 23223,
+   "sha256": "1c3cc3a89ab048016346d12c5cac6e1c1d60bf5c0c2e29459d7773a973460ef9",
+   "bytes": 460568,
+   "triangles": 24429,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Restored exposed window fronts, stair joints and the upper grid of the glazed roof.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "ae57e7f5dc1f3bd3a95bdd12ac164acb95bfe8324f139ca12774d1502f4b7cc0"
   },
@@ -248,7 +248,7 @@
   "v015_base_lod0_sha256": "12d5309df9f67547449eed3826d57892d37839e2d090b5f6d50ff34dde8426a3",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

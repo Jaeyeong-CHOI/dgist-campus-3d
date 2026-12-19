@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E7.lod1.glb",
-   "sha256": "fc8b2f298afd2ffe09b43040fcfeb0f49013b0a5308e4efc79dbc82fe9ad6fc8",
-   "bytes": 957752,
+   "sha256": "b3300639c9ac7ca5010bedfad5e43a3a0abd5e51b98ba3497363580e8e71107d",
+   "bytes": 959624,
    "triangles": 44343,
    "materials": 4,
    "textures": 2,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Retained exposed courtyard window frames by limiting the occlusion test to nearby surfaces for this assembly.",
+   "source_note": "Kept the original courtyard frames and applied the detailed per-vertex tint of the corner glazing.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "f10d8967aed12fa2cb53b53634f9e3e1dd10c63166825662b3eb49048d7f1803"
   },
@@ -290,7 +290,7 @@
   "v015_base_lod0_sha256": "b1fe732f4539fd8a91c6031e7eebb639fa69bedb8904272da4b78a1419262d5c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:28:56+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

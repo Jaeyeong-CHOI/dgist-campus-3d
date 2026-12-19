@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T03:14:21+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -79,8 +79,8 @@
    "name": "야외음악당",
    "path": "E15/",
    "glb": "E15/E15.glb",
-   "sha256": "f5e2dd45b478494d24a697522de5ea965fa543c4130af5ff663d1749cdbfef4c",
-   "bytes": 781948,
+   "sha256": "d2b86c2995c83cbc91628a8032fc015c2365bb9c9d7bdbd8f1c0518c60f71108",
+   "bytes": 708124,
    "triangles": 2992,
    "materials": 9,
    "placement_translation": [
@@ -117,8 +117,8 @@
    },
    "license_class": "A",
    "stages_passed": 1,
-   "lod1_bytes": 368992,
-   "lod1_v": "533473df4e97"
+   "lod1_bytes": 373408,
+   "lod1_v": "c7c60f24e6e3"
   },
   {
    "id": "E2",

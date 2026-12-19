@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E15.glb",
-   "sha256": "f5e2dd45b478494d24a697522de5ea965fa543c4130af5ff663d1749cdbfef4c",
-   "bytes": 781948,
+   "sha256": "d2b86c2995c83cbc91628a8032fc015c2365bb9c9d7bdbd8f1c0518c60f71108",
+   "bytes": 708124,
    "triangles": 2992,
    "materials": 9,
    "textures": 9,
@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "E15.lod1.glb",
-   "sha256": "0ed00f3e4a494a41dbfedbcc9bfdd1c311515cca2ca49eb6318c8fdfd9dfcedc",
-   "bytes": 47044,
+   "sha256": "53f444b29135d2c4ac3aa1f00b9f002d5f2cc11bd9bcfe056c57c3f06a51a14b",
+   "bytes": 53412,
    "triangles": 2992,
    "materials": 2,
    "textures": 0,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Smoothed the continuous metal vault using the same angle-weighted normals in both models.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "f5e2dd45b478494d24a697522de5ea965fa543c4130af5ff663d1749cdbfef4c"
+   "source_sha256": "d2b86c2995c83cbc91628a8032fc015c2365bb9c9d7bdbd8f1c0518c60f71108"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -316,7 +316,7 @@
   "v015_base_lod0_sha256": "45fd2f72e5a016d5b86036f873e71d80e1293d586468564d24de01bd0ffa6c09",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T23:14:21+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -331,6 +331,6 @@
    "roofmetal": 148.8,
    "wood": 190.1
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

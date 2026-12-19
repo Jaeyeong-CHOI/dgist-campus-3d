@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E6.lod1.glb",
-   "sha256": "d5cd76f29ae4d6945c9c4c1b40522039c309e3b261ab8d9ba793a21edf7ceae7",
-   "bytes": 363692,
-   "triangles": 16999,
+   "sha256": "3588a50fbfa0a45154cf0904bd6be82130e104bb1316db38ddc09ebb861c968f",
+   "bytes": 528248,
+   "triangles": 23461,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Selected exterior window faces, seals and ground-floor mullions restored manually. Preserve these faces when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "021703bf3ce6d24d4950dc00b9c476e10f650d8e42cd154b474667cfd89cb02f"
   },
@@ -246,7 +246,7 @@
   "v015_base_lod0_sha256": "fe5d98246b0d244ed0f95a47cb9ba4aaac0208f288f3919f5b0a3bc27b591179",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T03:17:59+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
