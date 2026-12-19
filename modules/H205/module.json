@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H205.glb",
-   "sha256": "9ac4a4307a14f1e2f2de650630e72e60412099959959233f67ab3149d1925b5e",
-   "bytes": 2939204,
-   "triangles": 37306,
+   "sha256": "5862fa4f8e4bfc5598a003da16a9913762a2e3988c473562773a5ddb0f2bb9e3",
+   "bytes": 2938992,
+   "triangles": 37249,
    "materials": 38,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H205.lod1.glb",
-   "sha256": "008d50e97872c1d0990ef6eda6088a5f96e0812a3512e6ffdc0017f854b7e1b0",
-   "bytes": 519904,
-   "triangles": 25816,
+   "sha256": "ef89a08117b9896a868e607a03d68ee20aaab45d5a2c73688c22ba511fd8e7a3",
+   "bytes": 515784,
+   "triangles": 25129,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Retained the previous planar triangulation and removed repeated, same-winding index triples after welding. The detailed source lost exact duplicates only.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "9ac4a4307a14f1e2f2de650630e72e60412099959959233f67ab3149d1925b5e"
+   "source_sha256": "5862fa4f8e4bfc5598a003da16a9913762a2e3988c473562773a5ddb0f2bb9e3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "e56be235fedb6bccc0cab716821b4d897a70bcfd7f5a6898ea855272a85d4410",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T21:56:34+09:00",
+ "exported": "2026-12-19T23:17:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -310,6 +310,6 @@
    "roof": 1142.8,
    "roofmetal": 46.2
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "Existing tools/build_lod1.py output with identical oriented triangles deduplicated. Material statistics refer to the original export."
  }
 }

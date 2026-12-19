@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H203.glb",
-   "sha256": "c81116ee01462cd04403bc22dd2d71c78c1e6b89220035a23dce414dbdc5edd6",
-   "bytes": 2687000,
-   "triangles": 35243,
+   "sha256": "e50e78c03dcdad55b758d969dee92a3e70c1e1c4d92e1496e25cc9a293b5156b",
+   "bytes": 2686504,
+   "triangles": 35222,
    "materials": 33,
    "textures": 14,
    "images": 14,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H203.lod1.glb",
-   "sha256": "939c87642767aa6f67f1ad90ce62eb6a1e9f911ad61238897ebec30b1cca35a7",
-   "bytes": 333676,
-   "triangles": 16879,
+   "sha256": "f7bffefb21519513c6b4cdedc67c67d4bcf6102e81232b626bc99b6aca71652e",
+   "bytes": 333552,
+   "triangles": 16858,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Retained the previous planar triangulation and removed repeated, same-winding index triples after welding. The detailed source lost exact duplicates only.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "c81116ee01462cd04403bc22dd2d71c78c1e6b89220035a23dce414dbdc5edd6"
+   "source_sha256": "e50e78c03dcdad55b758d969dee92a3e70c1e1c4d92e1496e25cc9a293b5156b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -296,9 +296,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "c81116ee01462cd04403bc22dd2d71c78c1e6b89220035a23dce414dbdc5edd6",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T23:17:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -319,6 +321,6 @@
    "roofmetal": 138.1,
    "spandrel": 74.5
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "Existing tools/build_lod1.py output with identical oriented triangles deduplicated. Material statistics refer to the original export."
  }
 }

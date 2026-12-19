@@ -273,6 +273,13 @@ class FarModel(GlbWriter):
             mat.update(alphaMode='MASK', alphaCutoff=cutoff)
         # glTF's flat normals allow welding positions on architectural corners.
         vertices, faces = np.unique(np.vstack(arrays), axis=0, return_inverse=True)
+        # Welding can make previously separate triangles identical. Rotate
+        # only the lookup keys so opposite windings and UV seams survive.
+        faces = faces.reshape(-1, 3)
+        corners = (faces.argmin(axis=1)[:, None] + np.arange(3)) % 3
+        keys = np.take_along_axis(faces, corners, axis=1)
+        _, first = np.unique(keys, axis=0, return_index=True)
+        faces = faces[np.sort(first)]
         xyz = vertices[:, :3]
         rgb = np.column_stack((vertices[:, 3:6], np.full(len(xyz), 255))).astype('u1')
         attrs = dict(POSITION=self.attribute(xyz, 'VEC3', min=xyz.min(0).tolist(), max=xyz.max(0).tolist()),

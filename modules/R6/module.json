@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R6.glb",
-   "sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
-   "bytes": 772656,
-   "triangles": 11756,
+   "sha256": "608df66bcc3eb787e3589e415dce9f0eb0319be0ca6d3dcee04bb612be953848",
+   "bytes": 762576,
+   "triangles": 11612,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R6.glb",
-   "sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
-   "bytes": 772656,
-   "triangles": 11756,
+   "sha256": "608df66bcc3eb787e3589e415dce9f0eb0319be0ca6d3dcee04bb612be953848",
+   "bytes": 762576,
+   "triangles": 11612,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "exact full-detail native payload shared at both visual LOD levels;772656bytes; no stale geometry"
+   "source_note": "Same updated file as LOD0. Original legacy LOD file unused."
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -351,9 +351,11 @@
    "source_sha256": "1a4531363ff80b86e2fc11981e90a72d6bfd1bd6e601d365c5ad1cc0839242f0",
    "LOD_policy": "same exact payload at both levels",
    "ecology_policy": "exact-payload composition receipt required by wrapping late hook"
-  }
+  },
+  "v015_base_lod0_sha256": "feed1e21fed2772de47202f58cd1c250b45b01084a27b7277683768e20c10095",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T23:17:18+09:00",
  "style": "authored",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

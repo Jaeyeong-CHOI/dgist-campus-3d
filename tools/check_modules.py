@@ -38,6 +38,17 @@ EXPECTED_MATERIAL_FACE_COUNTS = {
 }
 
 
+# These models were checked for same-winding copies. Index identity
+# includes all vertex attributes within the primitive. Legacy zero-area
+# faces and two-sided geometry with reversed winding are outside this test.
+CHECK_ORIENTED_COPIES = {
+    'E16', 'E3', 'E4', 'E5', 'E6', 'E7', 'H101',
+    'H201', 'H202', 'H203', 'H204', 'H205', 'H206', 'H207',
+    'H301', 'H302', 'H401', 'H402', 'H403', 'H404', 'H405',
+    'H501', 'R1', 'R2', 'R3', 'R5', 'R6', 'S1',
+}
+
+
 def read(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
@@ -83,6 +94,13 @@ def inspect_glb(path):
             if generated:
                 a, b, c = pos[index.reshape(-1, 3)].astype(float).transpose(1, 0, 2)
                 assert np.any(np.cross(b - a, c - a) != 0, axis=1).all(), path
+            if path.name.split('.')[0] in CHECK_ORIENTED_COPIES:
+                faces = index.reshape(-1, 3)
+                a, b, c = pos[faces].astype(float).transpose(1, 0, 2)
+                faces = faces[np.any(np.cross(b - a, c - a) != 0, axis=1)]
+                corners = (faces.argmin(axis=1)[:, None] + np.arange(3)) % 3
+                keys = np.take_along_axis(faces, corners, axis=1)
+                assert len(np.unique(keys, axis=0)) == len(keys), (path, p['material'])
             triangles += len(index) // 3
             name = doc['materials'][p['material']]['name']
             material_face_counts[name] = material_face_counts.get(name, 0) + len(index) // 3
