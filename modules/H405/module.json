@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H405.lod1.glb",
-   "sha256": "0431c2b0a085aa0b03e97439bb6b6a94db95fac3ed236bca7b3f7310277a9b87",
-   "bytes": 503388,
-   "triangles": 19015,
+   "sha256": "6b86c6c29354fa38ac19c48f3087a33a1faf4eca98017eee872ffb1db157381e",
+   "bytes": 504840,
+   "triangles": 19068,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 71 shaft frame faces to LOD0. Restored 71 missing frame triangles. Transferred brick UVs and vertex colors for 3107 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 39 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 455 far triangles, preserving corner tints and UVs.",
+   "source_note": "Restored selected window divider seals and matching central frames. Preserve manually reviewed trim and existing colours when rebuilding. Matched 71 shaft frame faces to LOD0. Restored 71 missing frame triangles. Transferred brick UVs and vertex colors for 3107 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 39 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 455 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "fef864cb9f35d72528485a7a04c5ad4c5b2b5d1ac04c9e009aade64092a08d01"
   },
@@ -252,7 +252,7 @@
   "v015_base_lod0_sha256": "d2fd6eb40b4e3d868f88f9a05d41d97fb352a084880f1f5f96c274d92d635b36",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:55:08+09:00",
+ "exported": "2026-12-20T05:06:22+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

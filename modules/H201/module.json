@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H201.lod1.glb",
-   "sha256": "de6565d96cdd5cfb48c609f120fb6821d19be7c9990fef5001b569b266e0af4c",
-   "bytes": 666044,
-   "triangles": 20998,
+   "sha256": "19368c5029a74f33fc1381181f557f90173c34da292d1f29ed546598c6e8ab95",
+   "bytes": 666120,
+   "triangles": 21000,
    "materials": 8,
    "textures": 6,
    "images": 6,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Removed 16 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 8736 uniquely matching faces with a 256px procedural tile from the detail model. Closed two narrow seams between west entry jambs and brickwork. Carried the authored window colour and metallic-roughness maps at 256 px onto 375 far triangles, preserving corner tints and UVs.",
+   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Removed 16 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 8736 uniquely matching faces with a 256px procedural tile from the detail model. Closed two narrow seams between west entry jambs and brickwork. Carried the authored window colour and metallic-roughness maps at 256 px onto 375 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "e5b3fa284634918276f2194e6b47048e051306054e83eecc4ceb172dd4c00fee"
   },
@@ -300,7 +300,7 @@
   "v015_base_lod0_sha256": "1b7d9cb94699973f266a3ba50613c9474cb71317130d806e3a3c59bb95c2fa46",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:55:08+09:00",
+ "exported": "2026-12-20T05:06:22+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

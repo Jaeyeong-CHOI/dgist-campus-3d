@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H302.lod1.glb",
-   "sha256": "cafa6e6b4927137f23727cff437268c4f8fce08ff5c2edf3e7f51f93bd7fb8a2",
-   "bytes": 629196,
-   "triangles": 19869,
+   "sha256": "58722048b3fe4c9f67a78a8e02af09caf53ab1cd8970b838232a79a09ccb9b05",
+   "bytes": 632204,
+   "triangles": 19965,
    "materials": 8,
    "textures": 6,
    "images": 6,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 5678 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 826 more faces with unmodulated brick UVs from LOD0. Restored procedural roof panel grid, tint and reflectance on 42 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 607 far triangles, preserving corner tints and UVs.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 5678 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 826 more faces with unmodulated brick UVs from LOD0. Restored procedural roof panel grid, tint and reflectance on 42 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 607 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "98c768c7b01c63671c89fd03faed822afe97b020c86c5c95f5fa7e4ce3598295"
   },
@@ -354,7 +354,7 @@
   "v015_base_lod0_sha256": "45215bb0d8196e962748ad615235a5b6e6d7ab8ff49ef2aa40b06f89fd1e5e6c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:55:08+09:00",
+ "exported": "2026-12-20T05:06:22+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
