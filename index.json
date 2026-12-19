@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "f5f1c713238d",
- "generated": "2026-12-20T08:16:40+09:00",
+ "build": "c09b9c934ca0",
+ "generated": "2026-12-20T08:17:18+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -679,8 +679,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "29bca716fead",
-   "lod1_bytes": 874884,
-   "lod1_v": "85a6a4f0d5c4",
+   "lod1_bytes": 889284,
+   "lod1_v": "72ac01dc4255",
    "style": "clean",
    "stages": [
     [
@@ -705,7 +705,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:12:05+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H203",
@@ -725,8 +725,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "7935886342a0",
-   "lod1_bytes": 879156,
-   "lod1_v": "b8e86ef66f56",
+   "lod1_bytes": 894756,
+   "lod1_v": "5a0770561f33",
    "style": "clean",
    "stages": [
     [
@@ -751,7 +751,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:12:05+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H204",
@@ -771,8 +771,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "36cfd44f617b",
-   "lod1_bytes": 830156,
-   "lod1_v": "9a9950d12079",
+   "lod1_bytes": 844556,
+   "lod1_v": "66f8fb4cfbb6",
    "style": "clean",
    "stages": [
     [
@@ -797,7 +797,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:17:47+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H205",
@@ -1047,8 +1047,8 @@
    "bake_status": "n/a",
    "height_m": 36.0,
    "v": "6291d5d2774f",
-   "lod1_bytes": 843060,
-   "lod1_v": "4b5ab2727394",
+   "lod1_bytes": 843944,
+   "lod1_v": "0255b57b592b",
    "style": "clean",
    "stages": [
     [
@@ -1073,7 +1073,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:15:34+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H402",
@@ -1093,8 +1093,8 @@
    "bake_status": "n/a",
    "height_m": 35.08,
    "v": "09003b198174",
-   "lod1_bytes": 642444,
-   "lod1_v": "75eb62cdcd7c",
+   "lod1_bytes": 644040,
+   "lod1_v": "93fbf735d816",
    "style": "clean",
    "stages": [
     [
@@ -1119,7 +1119,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:15:34+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H403",
@@ -1139,8 +1139,8 @@
    "bake_status": "n/a",
    "height_m": 30.14,
    "v": "54920f472aae",
-   "lod1_bytes": 975256,
-   "lod1_v": "a7e6e4d45327",
+   "lod1_bytes": 977384,
+   "lod1_v": "c5e0b1d6c9dc",
    "style": "clean",
    "stages": [
     [
@@ -1165,7 +1165,7 @@
     ]
    ],
    "updated": "2026-12-20T07:19:12+09:00",
-   "lod1_updated": "2026-12-20T06:18:01+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H404",
@@ -1185,8 +1185,8 @@
    "bake_status": "n/a",
    "height_m": 30.14,
    "v": "0f54bd4f834e",
-   "lod1_bytes": 786600,
-   "lod1_v": "06ae9ab7b0c3",
+   "lod1_bytes": 787208,
+   "lod1_v": "008ea11528d5",
    "style": "clean",
    "stages": [
     [
@@ -1211,7 +1211,7 @@
     ]
    ],
    "updated": "2026-12-20T07:19:12+09:00",
-   "lod1_updated": "2026-12-20T06:18:01+09:00"
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H405",
