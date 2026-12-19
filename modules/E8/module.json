@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E8.glb",
-   "sha256": "e737363e06f81dfb8a83da81a40bf888e21c98a34b2f0b3202b7d492aef904b3",
-   "bytes": 4420024,
-   "triangles": 46760,
+   "sha256": "fce1d574d744f85b3c18f42328a0a67267af994025a852db400e45132573874b",
+   "bytes": 4404492,
+   "triangles": 46488,
    "materials": 38,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "4b9c07924a5e871f13f231fa044591685f57274c0c143cf5db514f4f18cb256a",
-   "bytes": 677196,
-   "triangles": 29108,
+   "sha256": "01c3e46dcad0460430cc9c584b6467d7c22a55f9dfd94fa8065ee2be2b8781e3",
+   "bytes": 675564,
+   "triangles": 28836,
    "materials": 3,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Removed the same covered soffit faces from both levels, retaining original far vertex colours.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "e737363e06f81dfb8a83da81a40bf888e21c98a34b2f0b3202b7d492aef904b3"
+   "source_sha256": "fce1d574d744f85b3c18f42328a0a67267af994025a852db400e45132573874b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -426,7 +426,7 @@
   "v015_base_lod0_sha256": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T00:22:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -446,6 +446,6 @@
    "spandrel": 42.0,
    "wood": 202.6
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

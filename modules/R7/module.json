@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "b4bf5ed04b44ccdadc4b3d91bb88a6c27e08ffc4f38226aa680d0305384a6d21",
+   "sha256": "d4014a20688a39f0920791e27552276cec8a3551bfd5025e74de47301e42f2e5",
    "bytes": 2045164,
    "triangles": 15271,
    "materials": 43,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "88b583621489a331d301631a3bff675371ff559c35837558ac1deb4ce87da63a",
+   "sha256": "10742b721c2d9b4bb350a6781606d9a559c684c0a173965980e287d0bd5655e8",
    "bytes": 304108,
    "triangles": 10655,
    "materials": 4,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Canopy edge UVs updated in both levels.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "b4bf5ed04b44ccdadc4b3d91bb88a6c27e08ffc4f38226aa680d0305384a6d21"
+   "source_sha256": "d4014a20688a39f0920791e27552276cec8a3551bfd5025e74de47301e42f2e5"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -310,7 +310,7 @@
   "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T23:17:18+09:00",
+ "exported": "2026-12-20T00:22:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -331,6 +331,6 @@
    "spandrel": 630.6,
    "stone": 3883.7
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

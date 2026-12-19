@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "ce4c335f7472",
- "generated": "2026-12-19T23:17:18+09:00",
+ "build": "fe36374c849c",
+ "generated": "2026-12-20T00:22:04+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -172,9 +172,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 21.1,
-   "v": "74ccda9b3001",
+   "v": "f8a31ad466c7",
    "lod1_bytes": 368992,
-   "lod1_v": "4daadd68c608",
+   "lod1_v": "533473df4e97",
    "style": "clean",
    "stages": [
     [
@@ -198,8 +198,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T00:22:04+09:00",
+   "lod1_updated": "2026-12-20T00:22:04+09:00"
   },
   {
    "id": "E2",
@@ -448,9 +448,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 22.4,
-   "v": "5142a96e0748",
+   "v": "e6e946a9d51f",
    "lod1_bytes": 920132,
-   "lod1_v": "c4620170b3d4",
+   "lod1_v": "78d3ed64281c",
    "style": "clean",
    "stages": [
     [
@@ -474,16 +474,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T00:22:04+09:00",
+   "lod1_updated": "2026-12-20T00:22:04+09:00"
   },
   {
    "id": "E8",
    "name": "학술정보관",
    "lod0": "modules/E8/E8.glb",
    "lod1": "modules/E8/E8.lod1.glb",
-   "bytes": 4420024,
-   "triangles": 46760,
+   "bytes": 4404492,
+   "triangles": 46488,
    "translation": [
     -166.5,
     80.009,
@@ -494,9 +494,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 25.39,
-   "v": "e737363e06f8",
-   "lod1_bytes": 677196,
-   "lod1_v": "4b9c07924a5e",
+   "v": "fce1d574d744",
+   "lod1_bytes": 675564,
+   "lod1_v": "01c3e46dcad0",
    "style": "clean",
    "stages": [
     [
@@ -520,8 +520,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T00:22:04+09:00",
+   "lod1_updated": "2026-12-20T00:22:04+09:00"
   },
   {
    "id": "GUEST",
@@ -1537,7 +1537,7 @@
    "name": "차세대융복합연구센터",
    "lod0": "modules/R5/R5.glb",
    "lod1": "modules/R5/R5.lod1.glb",
-   "bytes": 2303052,
+   "bytes": 2304456,
    "triangles": 21044,
    "translation": [
     90.44,
@@ -1549,7 +1549,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 25.0,
-   "v": "41acc23bc85c",
+   "v": "f909e1bd6fa3",
    "lod1_bytes": 362972,
    "lod1_v": "80748d040f34",
    "style": "clean",
@@ -1575,7 +1575,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
+   "updated": "2026-12-20T00:22:04+09:00",
    "lod1_updated": "2026-12-19T23:17:18+09:00"
   },
   {
@@ -1641,9 +1641,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 26.2,
-   "v": "b4bf5ed04b44",
+   "v": "d4014a20688a",
    "lod1_bytes": 304108,
-   "lod1_v": "88b583621489",
+   "lod1_v": "10742b721c2d",
    "style": "clean",
    "stages": [
     [
@@ -1667,8 +1667,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T00:22:04+09:00",
+   "lod1_updated": "2026-12-20T00:22:04+09:00"
   },
   {
    "id": "S1",
