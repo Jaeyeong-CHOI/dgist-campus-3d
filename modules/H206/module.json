@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H206.glb",
-   "sha256": "bda721c98619b486fa62394f2f420657e5998b33a384491e3cf756450ce621f2",
-   "bytes": 3183540,
-   "triangles": 39611,
+   "sha256": "6fae8ccf96eace4661ab911425a41b69d2070d03e9969da72899417b0437048a",
+   "bytes": 3182536,
+   "triangles": 39587,
    "materials": 39,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H206.lod1.glb",
-   "sha256": "ef1eab0f5fbabdd9bcae8d1681ac2b691b3a0859030d56eee2673184e9833db4",
-   "bytes": 707816,
-   "triangles": 29365,
+   "sha256": "1e07b4bfdefc640d9252e84918757614d73c0ff35f6584ffe5f7fd83a1078942",
+   "bytes": 708656,
+   "triangles": 29377,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 6137 uniquely matching faces with a 256px procedural tile from the detail model. Matched 18 shaft frame triangles, restored 18 missing triangles and kept only the visible glazing.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "bda721c98619b486fa62394f2f420657e5998b33a384491e3cf756450ce621f2"
+   "source_sha256": "6fae8ccf96eace4661ab911425a41b69d2070d03e9969da72899417b0437048a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -280,7 +280,7 @@
   "v015_base_lod0_sha256": "b2c0d97ff8570e861043cc06c1a40b8cd2d7532233290b46cd368a803f094392",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:23:16+09:00",
+ "exported": "2026-12-20T04:24:55+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
