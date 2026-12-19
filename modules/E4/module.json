@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E4.glb",
-   "sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d",
-   "bytes": 4129368,
+   "sha256": "bcfbd986b8be40a05e6adcfdd21012b6f05b78f6365c8eda5d57f54c946b24b0",
+   "bytes": 3637888,
    "triangles": 42428,
    "materials": 43,
    "textures": 16,
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "source_note": "Restored courtyard and outer window fronts, vertical joints and the upper grid of the glazed roof.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d"
+   "source_sha256": "bcfbd986b8be40a05e6adcfdd21012b6f05b78f6365c8eda5d57f54c946b24b0"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -266,7 +266,7 @@
   "v015_base_lod0_sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
   "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-20T03:17:59+09:00",
+ "exported": "2026-12-20T03:21:35+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

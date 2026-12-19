@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R1.glb",
-   "sha256": "8aac61db2c280dbe3f3aa89ef1608d92e6d97a90d0cdfee2dcf293eb7088f0a2",
-   "bytes": 2259636,
+   "sha256": "5d4975bb5b88188567093ab01e52a8326bc299fa114689b381bd0200df4c0b3b",
+   "bytes": 2226676,
    "triangles": 28461,
    "materials": 67,
    "textures": 15,
@@ -28,7 +28,23 @@
    "extensionsUsed": [],
    "extensionsRequired": []
   },
-  "lod1": null,
+  "lod1": {
+   "file": "R1.lod1.glb",
+   "sha256": "f9b7d510bb8364e08fa4b5e636019cc1dd27167f39ed75c48056c9a9a1cd814c",
+   "bytes": 1656336,
+   "triangles": 27865,
+   "materials": 64,
+   "textures": 8,
+   "images": 8,
+   "primitives": 65,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "5d4975bb5b88188567093ab01e52a8326bc299fa114689b381bd0200df4c0b3b",
+   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views."
+  },
   "preview": "preview.jpg",
   "grounds_layer": null
  },
@@ -290,7 +306,7 @@
   "v015_base_lod0_sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:19:53+09:00",
+ "exported": "2026-12-20T03:21:35+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -312,6 +328,6 @@
    "roofmetal": 1720.7,
    "spandrel": 656.8
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

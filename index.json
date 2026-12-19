@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "e77943878b29",
- "generated": "2026-12-20T03:19:34+09:00",
+ "build": "5cabb7e0a0d0",
+ "generated": "2026-12-20T03:21:35+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -252,7 +252,7 @@
    "name": "전기전자컴퓨터공학관",
    "lod0": "modules/E3/E3.glb",
    "lod1": "modules/E3/E3.glb",
-   "bytes": 5132824,
+   "bytes": 4263788,
    "triangles": 35963,
    "translation": [
     -351.77,
@@ -264,9 +264,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 38.59059524536133,
-   "v": "6598a4f66fae",
-   "lod1_bytes": 5132824,
-   "lod1_v": "6598a4f66fae",
+   "v": "d618278e61b9",
+   "lod1_bytes": 4263788,
+   "lod1_v": "d618278e61b9",
    "style": "authored",
    "stages": [
     [
@@ -290,15 +290,15 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T02:20:56+09:00"
+   "updated": "2026-12-20T03:21:35+09:00",
+   "lod1_updated": "2026-12-20T03:21:35+09:00"
   },
   {
    "id": "E4",
    "name": "뇌과학관",
    "lod0": "modules/E4/E4.glb",
    "lod1": "modules/E4/E4.lod1.glb",
-   "bytes": 4129368,
+   "bytes": 3637888,
    "triangles": 42428,
    "translation": [
     -346.57,
@@ -310,7 +310,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.66,
-   "v": "1d927a18558c",
+   "v": "bcfbd986b8be",
    "lod1_bytes": 483844,
    "lod1_v": "3bf2c9904bf6",
    "style": "clean",
@@ -336,7 +336,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
+   "updated": "2026-12-20T03:21:35+09:00",
    "lod1_updated": "2026-12-20T03:17:59+09:00"
   },
   {
@@ -344,7 +344,7 @@
    "name": "로봇및기계전자공학관",
    "lod0": "modules/E5/E5.glb",
    "lod1": "modules/E5/E5.lod1.glb",
-   "bytes": 4897592,
+   "bytes": 3645616,
    "triangles": 41005,
    "translation": [
     -321.11,
@@ -356,7 +356,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 28.62,
-   "v": "ae57e7f5dc1f",
+   "v": "b8bc0eb650aa",
    "lod1_bytes": 460568,
    "lod1_v": "1c3cc3a89ab0",
    "style": "clean",
@@ -382,7 +382,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
+   "updated": "2026-12-20T03:21:35+09:00",
    "lod1_updated": "2026-12-20T03:17:59+09:00"
   },
   {
@@ -1355,8 +1355,8 @@
    "id": "R1",
    "name": "연구행정동",
    "lod0": "modules/R1/R1.glb",
-   "lod1": null,
-   "bytes": 2259636,
+   "lod1": "modules/R1/R1.lod1.glb",
+   "bytes": 2226676,
    "triangles": 28461,
    "translation": [
     28.65,
@@ -1368,7 +1368,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.2,
-   "v": "8aac61db2c28",
+   "v": "5d4975bb5b88",
    "style": "clean",
    "stages": [
     [
@@ -1392,7 +1392,10 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:19:53+09:00"
+   "updated": "2026-12-20T03:21:35+09:00",
+   "lod1_updated": "2026-12-20T03:21:35+09:00",
+   "lod1_v": "f9b7d510bb83",
+   "lod1_bytes": 1656336
   },
   {
    "id": "R2",

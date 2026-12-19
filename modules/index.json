@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T03:19:34+09:00",
+ "exported": "2026-12-20T03:21:35+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -147,8 +147,8 @@
    "name": "전기전자컴퓨터공학관",
    "path": "E3/",
    "glb": "E3/E3.glb",
-   "sha256": "6598a4f66fae46434a1d797d0b6cc5d44b60eda24fbe4622521eb85af91d23c9",
-   "bytes": 5132824,
+   "sha256": "d618278e61b97c7711d01cba351d43284f99407437d96fdc53b45ed41bb7932e",
+   "bytes": 4263788,
    "triangles": 35963,
    "materials": 32,
    "placement_translation": [
@@ -169,8 +169,8 @@
    "name": "뇌과학관",
    "path": "E4/",
    "glb": "E4/E4.glb",
-   "sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d",
-   "bytes": 4129368,
+   "sha256": "bcfbd986b8be40a05e6adcfdd21012b6f05b78f6365c8eda5d57f54c946b24b0",
+   "bytes": 3637888,
    "triangles": 42428,
    "materials": 43,
    "placement_translation": [
@@ -191,8 +191,8 @@
    "name": "로봇및기계전자공학관",
    "path": "E5/",
    "glb": "E5/E5.glb",
-   "sha256": "ae57e7f5dc1f3bd3a95bdd12ac164acb95bfe8324f139ca12774d1502f4b7cc0",
-   "bytes": 4897592,
+   "sha256": "b8bc0eb650aab798436ebdb47f5b59fc95dbf1e452672a1ff3fe2a92c56e4580",
+   "bytes": 3645616,
    "triangles": 41005,
    "materials": 44,
    "placement_translation": [
@@ -675,8 +675,8 @@
    "name": "연구행정동",
    "path": "R1/",
    "glb": "R1/R1.glb",
-   "sha256": "8aac61db2c280dbe3f3aa89ef1608d92e6d97a90d0cdfee2dcf293eb7088f0a2",
-   "bytes": 2259636,
+   "sha256": "5d4975bb5b88188567093ab01e52a8326bc299fa114689b381bd0200df4c0b3b",
+   "bytes": 2226676,
    "triangles": 28461,
    "materials": 67,
    "placement_translation": [

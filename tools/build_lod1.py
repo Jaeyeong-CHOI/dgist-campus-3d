@@ -185,6 +185,61 @@ def compact_e1(src, dest):
     writer.save(dest)
 
 
+def compact_r1(src, dest):
+    """Keep R1's painted materials, UVs, vertex colours and geometric normals.
+    Omit fine bump maps only, leaving glass reflectance and both ID masks intact.
+    """
+    import copy
+    writer = GlbWriter('R1', copy.deepcopy(src.doc))
+    doc = writer.doc
+    doc['asset']['generator'] = 'DGIST Campus 3D / build_lod1'
+    assert len(doc['meshes']) == 1
+    parts = doc['meshes'][0]['primitives']
+    material_ids = sorted({p['material'] for p in parts})
+    doc['materials'] = [doc['materials'][i] for i in material_ids]
+    doc['images'], doc['textures'] = [], []
+    tex_ids = {}
+    for mat in doc['materials']:
+        mat.pop('normalTexture', None)
+        assert not {'occlusionTexture', 'emissiveTexture', 'extensions'} & mat.keys()
+        pbr = mat['pbrMetallicRoughness']
+        for kind in ('baseColorTexture', 'metallicRoughnessTexture'):
+            if kind not in pbr:
+                continue
+            t = pbr[kind]['index']
+            if t not in tex_ids:
+                tex_ids[t] = len(tex_ids)
+                data, mime = src.image(t)
+                doc['images'].append(dict(bufferView=writer.buffer(data), mimeType=mime))
+                doc['textures'].append(dict(src.doc['textures'][t], source=tex_ids[t]))
+            pbr[kind]['index'] = tex_ids[t]
+    for part in parts:
+        part['material'] = material_ids.index(part['material'])
+        pbr = doc['materials'][part['material']]['pbrMetallicRoughness']
+        attrs = part['attributes']
+        if not {'baseColorTexture', 'metallicRoughnessTexture'} & pbr.keys():
+            attrs.pop('TEXCOORD_0', None)
+        assert set(attrs) <= {'POSITION', 'NORMAL', 'COLOR_0', 'TEXCOORD_0'}
+        faces = src.accessor(part['indices']).reshape(-1, 3)
+        xyz = src.accessor(attrs['POSITION'])
+        a, b, c = xyz[faces].astype(float).transpose(1, 0, 2)
+        faces = faces[np.any(np.cross(b-a, c-a) != 0, axis=1)]
+        used, indices = np.unique(faces.ravel(), return_inverse=True)
+        assert len(used) <= 65535 and len(used)
+        for name, old in attrs.items():
+            spec = src.doc['accessors'][old]
+            values = src.accessor(old)[used]
+            if name == 'POSITION':
+                options = dict(min=values.min(0).tolist(), max=values.max(0).tolist())
+            elif spec.get('normalized'):
+                options = dict(normalized=True)
+            else:
+                options = {}
+            attrs[name] = writer.attribute(values, spec['type'], spec['componentType'], **options)
+        part['indices'] = writer.attribute(indices.ravel().astype('<u2'), 'SCALAR', 5123)
+    writer.save(dest)
+
+
 def facade_trim(code, name, tris):
     """Project-specific window fronts. Ignore the superseded E4 inset glazing."""
     if name == 'o20-glazed-roof-mullion':
@@ -391,7 +446,10 @@ if __name__ == '__main__':
         if code == 'E1':
             compact_e1(Source(path), dest)
             continue
-        if not dest.exists() or code in {'E2', 'E3', 'R1', 'R6'}:
+        if code == 'R1':
+            compact_r1(Source(path), dest)
+            continue
+        if not dest.exists() or code in {'E2', 'E3', 'R6'}:
             raise ValueError(f'No independent far model for {code}')
         model = FarModel(code, Source(path))
         for surface in model.shell:
