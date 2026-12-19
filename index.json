@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "492c2ac57f56",
- "generated": "2026-12-19T21:49:10+09:00",
+ "build": "c9a3def668e3",
+ "generated": "2026-12-19T21:56:34+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -161,7 +161,7 @@
    "lod0": "modules/E16/E16.glb",
    "lod1": "modules/E16/E16.lod1.glb",
    "bytes": 1853064,
-   "triangles": 15987,
+   "triangles": 15979,
    "translation": [
     104.36,
     80.926,
@@ -172,9 +172,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 21.1,
-   "v": "7cf69a0f9f26",
-   "lod1_bytes": 369376,
-   "lod1_v": "94733671f8c5",
+   "v": "a6bbb4505e77",
+   "lod1_bytes": 369072,
+   "lod1_v": "6902fd578b26",
    "style": "clean",
    "stages": [
     [
@@ -198,8 +198,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "E2",
@@ -345,7 +345,7 @@
    "lod0": "modules/E5/E5.glb",
    "lod1": "modules/E5/E5.lod1.glb",
    "bytes": 4902104,
-   "triangles": 41204,
+   "triangles": 41167,
    "translation": [
     -321.11,
     82.984,
@@ -356,9 +356,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 28.62,
-   "v": "12d5309df9f6",
-   "lod1_bytes": 420324,
-   "lod1_v": "9952e90f86e3",
+   "v": "5a4caab82fed",
+   "lod1_bytes": 420104,
+   "lod1_v": "b91e27bcec56",
    "style": "clean",
    "stages": [
     [
@@ -382,8 +382,8 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:52:01+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "E6",
@@ -391,7 +391,7 @@
    "lod0": "modules/E6/E6.glb",
    "lod1": "modules/E6/E6.lod1.glb",
    "bytes": 3914728,
-   "triangles": 40756,
+   "triangles": 40754,
    "translation": [
     -296.12,
     87.998,
@@ -402,9 +402,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 29.8,
-   "v": "fe5d98246b0d",
-   "lod1_bytes": 366244,
-   "lod1_v": "49362ba6fe48",
+   "v": "75ae0fe7fe4f",
+   "lod1_bytes": 366232,
+   "lod1_v": "64191e4e9861",
    "style": "clean",
    "stages": [
     [
@@ -428,8 +428,8 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:13:38+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "E7",
@@ -804,8 +804,8 @@
    "name": "학생생활관 H205",
    "lod0": "modules/H205/H205.glb",
    "lod1": "modules/H205/H205.lod1.glb",
-   "bytes": 2939312,
-   "triangles": 37324,
+   "bytes": 2939204,
+   "triangles": 37306,
    "translation": [
     529.02,
     85.302,
@@ -816,9 +816,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "3f2602b9d01d",
-   "lod1_bytes": 520300,
-   "lod1_v": "567aff5850c0",
+   "v": "9ac4a4307a14",
+   "lod1_bytes": 519904,
+   "lod1_v": "008d50e97872",
    "style": "clean",
    "stages": [
     [
@@ -842,16 +842,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "H206",
    "name": "학생생활관 H206",
    "lod0": "modules/H206/H206.glb",
    "lod1": "modules/H206/H206.lod1.glb",
-   "bytes": 3052048,
-   "triangles": 39618,
+   "bytes": 3051352,
+   "triangles": 39612,
    "translation": [
     569.31,
     86.83,
@@ -862,9 +862,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "de4d9ae37c84",
-   "lod1_bytes": 542272,
-   "lod1_v": "668e389bc410",
+   "v": "2fe0356fa223",
+   "lod1_bytes": 542220,
+   "lod1_v": "296122749f0b",
    "style": "clean",
    "stages": [
     [
@@ -888,8 +888,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "H207",
@@ -897,7 +897,7 @@
    "lod0": "modules/H207/H207.glb",
    "lod1": "modules/H207/H207.lod1.glb",
    "bytes": 3026568,
-   "triangles": 41617,
+   "triangles": 41521,
    "translation": [
     534.18,
     81.321,
@@ -908,9 +908,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "9a9208549fbf",
-   "lod1_bytes": 607852,
-   "lod1_v": "7aafac664313",
+   "v": "5067973d44ee",
+   "lod1_bytes": 605740,
+   "lod1_v": "77402aec48c4",
    "style": "clean",
    "stages": [
     [
@@ -934,8 +934,8 @@
      false
     ]
    ],
-   "updated": "2026-11-27T16:51:45+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   },
   {
    "id": "H301",
@@ -1674,8 +1674,8 @@
    "name": "종합체육관",
    "lod0": "modules/S1/S1.glb",
    "lod1": "modules/S1/S1.lod1.glb",
-   "bytes": 2112496,
-   "triangles": 23998,
+   "bytes": 2112300,
+   "triangles": 23965,
    "translation": [
     229.22,
     50.377,
@@ -1686,9 +1686,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 17.4,
-   "v": "ce32b0561856",
-   "lod1_bytes": 457140,
-   "lod1_v": "48e80f67bfe0",
+   "v": "0f7590eb0886",
+   "lod1_bytes": 456948,
+   "lod1_v": "8ae25a4417ec",
    "style": "clean",
    "stages": [
     [
@@ -1712,8 +1712,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-19T21:56:34+09:00",
+   "lod1_updated": "2026-12-19T21:56:34+09:00"
   }
  ],
  "layers": {
@@ -2015,8 +2015,8 @@
    {
     "id": "H501",
     "glb": "grounds/building-aprons/H501.glb",
-    "bytes": 43912,
-    "v": "13fe8410c6af"
+      "bytes": 39092,
+      "v": "8ca2a4f53a81"
    }
   ],
   "water": [

@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H206.glb",
-   "sha256": "de4d9ae37c8449cc46d32fb35e3f65c0b4e56256ff7404e87ade83821f84050d",
-   "bytes": 3052048,
-   "triangles": 39618,
+   "sha256": "2fe0356fa2235477eb7c1aef9cfaea9d21eaa5b06c1a6fb063a67a5e8dfc6ca1",
+   "bytes": 3051352,
+   "triangles": 39612,
    "materials": 39,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H206.lod1.glb",
-   "sha256": "668e389bc410869e536d500b4b185d7f3922e341402949e12a0e326ea431ca19",
-   "bytes": 542272,
-   "triangles": 27975,
+   "sha256": "296122749f0b94f2e093b7f045701b0d68f9454222eeabaf20d237d94dd10e86",
+   "bytes": 542220,
+   "triangles": 27969,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "de4d9ae37c8449cc46d32fb35e3f65c0b4e56256ff7404e87ade83821f84050d"
+   "source_sha256": "2fe0356fa2235477eb7c1aef9cfaea9d21eaa5b06c1a6fb063a67a5e8dfc6ca1"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -280,7 +280,7 @@
   "v015_base_lod0_sha256": "b2c0d97ff8570e861043cc06c1a40b8cd2d7532233290b46cd368a803f094392",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T21:56:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

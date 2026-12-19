@@ -15,13 +15,14 @@ import numpy as np
 
 
 MODULES = Path(__file__).resolve().parents[1] / 'modules'
+ROOT = MODULES.parent
 WIDTH, HEIGHT = 800, 600
 # Bearing from the model towards the camera (south = 0, east = 90)
 # and elevation. Prefer the ID sign, main entry and the longer elevation.
 VIEWS = {
     'E1': (10, 21), 'E2': (-48, 21), 'E3': (15, 20),
     'E4': (16, 21), 'E5': (16, 20), 'E6': (-49, 21),
-    'E7': (28, 29), 'E8': (21, 21),
+    'E7': (21, 32), 'E8': (21, 21),
     'E14': (23, 28), 'E15': (92, 15), 'E16': (34, 19),
     'R1': (-40, 20), 'R2': (8, 19), 'R3': (-34, 19),
     'R4': (5, 19), 'R5': (13, 21), 'R6': (37, 21), 'R7': (140, 20),
@@ -72,6 +73,33 @@ def studio(scene, eye, right, ground):
     bpy.context.object.data.materials.append(material)
 
 
+def terrain_background(scene, code):
+    """Use the real slope for E7, whose 315 m corridor spans several levels."""
+    if code != 'E7':
+        return False
+    index = json.loads((ROOT / 'index.json').read_text(encoding='utf-8'))
+    module = next(item for item in index['modules'] if item['id'] == code)
+    origin = np.asarray(module['translation'], dtype=float)
+    grid = index['layers']['terrain']['height_grid']
+    height = np.fromfile(ROOT / grid['file'], dtype='<f4').reshape(grid['rows'], grid['cols'])
+    row, col = np.indices(height.shape)
+    east = col * grid['step_m'] + grid['east0_m'] - origin[0]
+    north = row * grid['step_m'] + grid['north0_m'] + origin[2]
+    up = height - origin[1]
+    vertices = np.stack((east, north, up), axis=2).reshape(-1, 3)
+    stride = grid['cols']
+    start = np.arange(len(vertices)).reshape(height.shape)[:-1, :-1].ravel()
+    faces = start[:, None] + np.array((0, 1, stride + 1, stride))
+    mesh = bpy.data.meshes.new('Campus terrain background')
+    mesh.from_pydata(vertices.tolist(), [], faces.tolist())
+    obj = bpy.data.objects.new('Campus terrain background', mesh)
+    scene.collection.objects.link(obj)
+    material = bpy.data.materials.new('Terrain background')
+    material.diffuse_color = (.615, .65, .705, 1)
+    mesh.materials.append(material)
+    return True
+
+
 def frame(scene, points, bearing, elevation):
     az, el = math.radians(bearing), math.radians(elevation)
     eye = Vector((math.sin(az) * math.cos(el), -math.cos(az) * math.cos(el), math.sin(el)))
@@ -102,7 +130,9 @@ def render(code):
     bpy.context.view_layer.update()
     points = world_positions()
     eye, right, w, h = frame(scene, points, *VIEWS[code])
-    studio(scene, eye, right, float(points[:, 2].min()) - .02)
+    has_terrain = terrain_background(scene, code)
+    ground = float(points[:, 2].min()) - (30 if has_terrain else .02)
+    studio(scene, eye, right, ground)
 
     scene.render.engine = 'CYCLES'
     scene.cycles.samples = 24

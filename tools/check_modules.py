@@ -10,6 +10,34 @@ import struct
 import numpy as np
 
 
+# Exact cross-material copies already removed from these modules. Keeping this
+# short list makes their fixes regression-testable without treating every
+# intentional seam or zero-area legacy face in the catalogue as an error.
+RESOLVED_OVERLAPS = {
+    'E6.glb': [('silver', 'white')],
+    'E16.glb': [('mullion', 'frame')],
+    'H205.glb': [('a3-shaft-glass-0', 'a3-pv-room-glass-0')],
+    'H206.glb': [('brick', 'roof-concrete')],
+    'H207.glb': [('a3-shaft-glass-0', 'a3-pv-room-glass-0'),
+                 ('a3-shaft-glass-1', 'a3-pv-room-glass-1')],
+}
+
+# Same-material faces which used to repeat the exact same three indices inside
+# one primitive. This is narrower than the cross-material position check above
+# and therefore does not reject separate meshes which intentionally meet.
+RESOLVED_REPEATED_FACES = {
+    'E5.glb': {'steel'},
+    'S1.glb': {'r7-tan'},
+}
+
+# Face-count guards keep the non-identical triangulation removed from E6's
+# fascia, and the repeated-index cleanup in E5, from silently regressing.
+EXPECTED_MATERIAL_FACE_COUNTS = {
+    'E5.glb': {'steel': 35},
+    'E6.glb': {'white': 272},
+}
+
+
 def read(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
@@ -42,6 +70,8 @@ def inspect_glb(path):
     if generated:
         assert len({m['name'] for m in doc['materials']}) == len(doc['materials']), path
     triangles = primitives = 0
+    material_faces = {}
+    material_face_counts = {}
     for mesh in doc['meshes']:
         for p in mesh['primitives']:
             primitives += 1
@@ -54,6 +84,22 @@ def inspect_glb(path):
                 a, b, c = pos[index.reshape(-1, 3)].astype(float).transpose(1, 0, 2)
                 assert np.any(np.cross(b - a, c - a) != 0, axis=1).all(), path
             triangles += len(index) // 3
+            name = doc['materials'][p['material']]['name']
+            material_face_counts[name] = material_face_counts.get(name, 0) + len(index) // 3
+            if name in RESOLVED_REPEATED_FACES.get(path.name, set()):
+                faces = np.sort(index.reshape(-1, 3), axis=1)
+                assert len(np.unique(faces, axis=0)) == len(faces), (path, name)
+            if any(name in pair for pair in RESOLVED_OVERLAPS.get(path.name, [])):
+                faces = pos[index.reshape(-1, 3)]
+                keys = material_faces.setdefault(name, set())
+                for face in faces:
+                    points = sorted(map(tuple, np.round(face.astype(float), 5)))
+                    keys.add(tuple(value for point in points for value in point))
+    for first, second in RESOLVED_OVERLAPS.get(path.name, []):
+        assert first in material_faces and second in material_faces, (path, first, second)
+        assert not material_faces[first] & material_faces[second], (path, first, second)
+    for name, count in EXPECTED_MATERIAL_FACE_COUNTS.get(path.name, {}).items():
+        assert material_face_counts.get(name) == count, (path, name, material_face_counts.get(name), count)
     return dict(file=path.name, sha256=hashlib.sha256(raw).hexdigest(), bytes=len(raw),
                 triangles=triangles, materials=len(doc['materials']), textures=len(doc.get('textures', [])),
                 images=len(doc.get('images', [])), primitives=primitives, nodes=len(doc['nodes']),
@@ -68,6 +114,18 @@ def main():
     assert len(entries) == len(catalog['modules']) == catalog['count'] == len(index['modules'])
     assert set(entries) == {m['id'] for m in index['modules']}
     assert index['version'] == catalog['version'] == Path('VERSION').read_text().strip()
+    expected_build = hashlib.sha256(json.dumps(
+        [index['modules'], index['layers']], sort_keys=True).encode()).hexdigest()[:12]
+    assert index['build'] == expected_build, (index['build'], expected_build)
+    for layer in index['layers'].values():
+        if not isinstance(layer, list):
+            continue
+        for asset in layer:
+            if 'glb' not in asset:
+                continue
+            raw = Path(asset['glb']).read_bytes()
+            assert len(raw) == asset['bytes'], asset['id']
+            assert hashlib.sha256(raw).hexdigest().startswith(asset['v']), asset['id']
     models = {}
     for m in index['modules']:
         code = m['id']

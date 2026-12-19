@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H207.glb",
-   "sha256": "9a9208549fbf7400297f7928ce135f6005b3ddfb5a8733244fa2a6f2ddc3f583",
+   "sha256": "5067973d44ee39df40d001fdfe2742dec5d969e34ead82120c24eda047689ae2",
    "bytes": 3026568,
-   "triangles": 41617,
+   "triangles": 41521,
    "materials": 37,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H207.lod1.glb",
-   "sha256": "7aafac664313f5b051da7ab684e549571b28473126ccd35efdee3873299fc896",
-   "bytes": 607852,
-   "triangles": 29623,
+   "sha256": "77402aec48c47d2c89930438fb17e65f547313375a396b3ec49aa6d5d27e70a0",
+   "bytes": 605740,
+   "triangles": 29527,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -43,7 +43,7 @@
    "extensionsRequired": [],
    "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "9a9208549fbf7400297f7928ce135f6005b3ddfb5a8733244fa2a6f2ddc3f583"
+   "source_sha256": "5067973d44ee39df40d001fdfe2742dec5d969e34ead82120c24eda047689ae2"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -292,9 +292,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "9a9208549fbf7400297f7928ce135f6005b3ddfb5a8733244fa2a6f2ddc3f583",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-19T21:56:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
