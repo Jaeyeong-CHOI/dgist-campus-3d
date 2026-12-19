@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "67041decb5c559d0d3851523061b775244f3dc95df8cca44b6763cd90dab89c8",
-   "bytes": 390484,
-   "triangles": 22207,
+   "sha256": "9ffe4068fc115c60f366968c7025eb96fee18a550bd07ae9efffe9d50d43e764",
+   "bytes": 399616,
+   "triangles": 22793,
    "materials": 2,
    "textures": 0,
    "images": 0,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction. Restored missing front halves on 108 vertical frames and closed exposed returns on the south wing in LOD1 only. Removed one triangle from each of 290 exact reverse duplicates in double-sided distance materials. LOD0 was unavailable for direct comparison.",
+   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction. Restored missing front halves on 108 vertical frames and closed exposed returns on the south wing in LOD1 only. Removed one triangle from each of 290 exact reverse duplicates in double-sided distance materials. LOD0 was unavailable for direct comparison. Restored 586 visible mullion return, cap, railing and beam faces from the recovered LOD0. Existing unresolved open edges and other omitted detail remain documented.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
   },
@@ -328,7 +328,7 @@
   "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:28:26+09:00",
+ "exported": "2026-12-20T06:16:02+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
