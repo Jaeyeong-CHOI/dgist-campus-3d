@@ -10,7 +10,26 @@
    3680
   ],
   "texture_m_per_px": 0.34,
-  "water_carving": "pond basin (Sangdong-ji) and the Hyeonpung stream channel are cut into this mesh only; height-grid.f32 is not carved"
+  "water_carving": "pond basin (Sangdong-ji) and the Hyeonpung stream channel are cut into this mesh only; height-grid.f32 is not carved",
+  "h401_entrance": {
+   "basis": "v0.1.5 estimated grade adjustment from H401 stair and side wall geometry. No site survey.",
+   "extent_xz_m": [
+    [
+     383.7890625,
+     421.875
+    ],
+    [
+     404.296875,
+     442.3828125
+    ]
+   ],
+   "vertices": 19,
+   "triangles": 58,
+   "min_delta_y_m": -1.391,
+   "max_delta_y_m": 0.046,
+   "walk_grid_updated": true,
+   "surface_area_projected_m2": 248.91
+  }
  },
  "backdrop": {
   "file": "terrain-backdrop.glb",

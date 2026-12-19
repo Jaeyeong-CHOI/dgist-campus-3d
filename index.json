@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "8853ee75414f",
- "generated": "2026-12-19T20:29:11+09:00",
+ "build": "4ff947057f2d",
+ "generated": "2026-12-19T20:38:11+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -1715,7 +1715,7 @@
   "terrain": {
    "glb": "terrain/terrain-campus.glb",
    "bytes": 6109488,
-   "v": "7a402085b2db",
+   "v": "39b69eebff9a",
    "backdrop": "terrain/terrain-backdrop.glb",
    "backdrop_bytes": 2591800,
    "backdrop_v": "263ccfe6c2ec",
@@ -1729,7 +1729,7 @@
     "step_m": 2.9296875,
     "row0": "south",
     "interp": "bilinear",
-    "v": "b9ab572eee8c"
+    "v": "f1c4504edb9f"
    },
    "o235_colour": {
     "candidate": "colour-v5 A6",
@@ -2045,7 +2045,7 @@
     "id": "shrubs",
     "glb": "vegetation/shrubs.glb",
     "bytes": 53620,
-    "v": "a635b739ca84",
+    "v": "550066e43459",
     "name": "관목",
     "kind": "trees",
     "lite": true

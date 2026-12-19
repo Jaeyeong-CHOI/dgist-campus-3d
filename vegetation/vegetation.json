@@ -3,28 +3,40 @@
  "layers": {
   "campus": {
    "file": "vegetation/trees-campus.glb",
-   "bytes": 118080,
-   "instances": 1596,
-   "triangles": 202364
+   "bytes": 92088,
+   "instances": 1058,
+   "triangles": 132464
   },
   "shrubs": {
    "file": "vegetation/shrubs.glb",
-   "bytes": 57868,
-   "instances": 1011,
-   "triangles": 20220
+   "bytes": 53620,
+   "instances": 913,
+   "triangles": 18260
   },
   "forest": {
    "file": "vegetation/forest.glb",
-   "bytes": 729656,
-   "instances": 13352,
-   "triangles": 446512,
-   "near_instances": 4187
+   "bytes": 733260,
+   "instances": 13312,
+   "triangles": 532704,
+   "near_instances": 4369
   },
   "forest_backdrop": {
    "file": "vegetation/forest-backdrop.glb",
-   "bytes": 519696,
-   "instances": 9689,
-   "triangles": 201122
+   "bytes": 528716,
+   "instances": 9830,
+   "triangles": 255580
+  },
+  "trees-o33-e1garden": {
+   "file": "vegetation/trees-o33-e1garden.glb",
+   "bytes": 44388,
+   "instances": 156,
+   "triangles": 19600
+  },
+  "trees-s3-street": {
+   "file": "vegetation/trees-s3-street.glb",
+   "bytes": 78940,
+   "instances": 417,
+   "triangles": 54264
   }
  },
  "campus_tree_position_sources": {
@@ -43,6 +55,8 @@
   "landcover-*: placed inside green / roadside / park classes of the 2025 land-cover map (KOGL type 1)",
   "street-row-estimated, lawn-estimated, shrubs: plausible fill, not surveyed",
   "forest: jittered 5 m lattice inside land-cover forest classes; species mix by class (broadleaf / conifer / mixed)",
-  "season: early autumn palette (mostly green with some yellow and russet crowns)"
+  "season: early autumn palette (mostly green with some yellow and russet crowns)",
+  "Layer counts use distinct plant locations, combining trunks and crowns. campus_tree_position_sources describes the original placement before the campus trees were split into separate files.",
+  "H401 entrance (v0.1.5) — four shrubs adjusted for the revised grade, including two repositioned off the landing. Estimated placement."
  ]
 }
