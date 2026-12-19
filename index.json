@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "732590699c3b",
- "generated": "2026-12-20T05:02:46+09:00",
+ "build": "95ca81e71534",
+ "generated": "2026-12-20T05:05:19+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -22,8 +22,8 @@
    "name": "대학본부",
    "lod0": "modules/E1/E1.glb",
    "lod1": "modules/E1/E1.lod1.glb",
-   "bytes": 3825060,
-   "triangles": 54380,
+   "bytes": 3801348,
+   "triangles": 54068,
    "translation": [
     0,
     0,
@@ -34,7 +34,7 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 53.69995628914566,
-   "v": "f9bdcb974a64",
+   "v": "dd3d077f6f3e",
    "style": "authored",
    "stages": [
     [
@@ -58,10 +58,10 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:36:02+09:00",
-   "lod1_v": "4b85ff458d42",
-   "lod1_bytes": 757756,
-   "lod1_updated": "2026-12-20T04:36:02+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_v": "63c620fab17c",
+   "lod1_bytes": 752140,
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E14",
@@ -80,9 +80,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 7.6,
-   "v": "108e24edeb1b",
+   "v": "f4f6e4b59f7e",
    "lod1_bytes": 66052,
-   "lod1_v": "f2a1633492b8",
+   "lod1_v": "b171ca1f00a9",
    "style": "clean",
    "stages": [
     [
@@ -106,8 +106,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:23:17+09:00",
-   "lod1_updated": "2026-12-20T03:23:17+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E15",
@@ -126,7 +126,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 5.35,
-   "v": "c2ea6d64bce7",
+   "v": "6faaffdd9646",
    "lod1_bytes": 62720,
    "lod1_v": "8c1c9b20a540",
    "style": "clean",
@@ -152,7 +152,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:17:43+09:00",
+   "updated": "2026-12-20T05:05:17+09:00",
    "lod1_updated": "2026-12-20T04:17:43+09:00"
   },
   {
@@ -218,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "affd78b6d428",
+   "v": "8ae2eda28172",
    "lod1_bytes": 1669264,
-   "lod1_v": "affd78b6d428",
+   "lod1_v": "8ae2eda28172",
    "style": "clean",
    "stages": [
     [
@@ -244,15 +244,15 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:36:02+09:00",
-   "lod1_updated": "2026-12-20T04:36:02+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E3",
    "name": "전기전자컴퓨터공학관",
    "lod0": "modules/E3/E3.glb",
    "lod1": "modules/E3/E3.glb",
-   "bytes": 4262200,
+   "bytes": 4262304,
    "triangles": 35950,
    "translation": [
     -351.77,
@@ -264,9 +264,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 38.59059524536133,
-   "v": "bd679d0e8de8",
-   "lod1_bytes": 4262200,
-   "lod1_v": "bd679d0e8de8",
+   "v": "be1cf9f0a7c3",
+   "lod1_bytes": 4262304,
+   "lod1_v": "be1cf9f0a7c3",
    "style": "authored",
    "stages": [
     [
@@ -290,8 +290,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:27:52+09:00",
-   "lod1_updated": "2026-12-20T04:27:52+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E4",
@@ -495,8 +495,8 @@
    "bake_status": "n/a",
    "height_m": 25.39,
    "v": "487327ff66fa",
-   "lod1_bytes": 751888,
-   "lod1_v": "b05aecd7e25c",
+   "lod1_bytes": 768500,
+   "lod1_v": "9257e47a3786",
    "style": "clean",
    "stages": [
     [
@@ -521,7 +521,7 @@
     ]
    ],
    "updated": "2026-12-20T04:57:38+09:00",
-   "lod1_updated": "2026-12-20T04:24:04+09:00"
+   "lod1_updated": "2026-12-20T05:05:18+09:00"
   },
   {
    "id": "GUEST",
@@ -1277,8 +1277,8 @@
    "bake_status": "n/a",
    "height_m": 37.08,
    "v": "e80675ff2655",
-   "lod1_bytes": 429868,
-   "lod1_v": "83379b21dec5",
+   "lod1_bytes": 481528,
+   "lod1_v": "49634dea2271",
    "style": "clean",
    "stages": [
     [
@@ -1303,7 +1303,7 @@
     ]
    ],
    "updated": "2026-12-20T05:01:30+09:00",
-   "lod1_updated": "2026-12-20T05:01:30+09:00"
+   "lod1_updated": "2026-12-20T05:05:18+09:00"
   },
   {
    "id": "POND-SMALL",
@@ -1415,8 +1415,8 @@
    "bake_status": "n/a",
    "height_m": 30.1,
    "v": "c44a599bd2b1",
-   "lod1_bytes": 613648,
-   "lod1_v": "d6cfcf56da51",
+   "lod1_bytes": 655828,
+   "lod1_v": "500aabdd7cc6",
    "style": "clean",
    "stages": [
     [
@@ -1441,7 +1441,7 @@
     ]
    ],
    "updated": "2026-12-20T05:02:46+09:00",
-   "lod1_updated": "2026-12-20T05:02:46+09:00"
+   "lod1_updated": "2026-12-20T05:05:19+09:00"
   },
   {
    "id": "R3",
@@ -1461,8 +1461,8 @@
    "bake_status": "n/a",
    "height_m": 38.44,
    "v": "fe6d1a4d7123",
-   "lod1_bytes": 645984,
-   "lod1_v": "ea67c2b33e0a",
+   "lod1_bytes": 702536,
+   "lod1_v": "6a0cbd09f9a6",
    "style": "clean",
    "stages": [
     [
@@ -1487,7 +1487,7 @@
     ]
    ],
    "updated": "2026-12-20T05:02:46+09:00",
-   "lod1_updated": "2026-12-20T05:02:46+09:00"
+   "lod1_updated": "2026-12-20T05:05:19+09:00"
   },
   {
    "id": "R4",
@@ -1553,8 +1553,8 @@
    "bake_status": "n/a",
    "height_m": 25.0,
    "v": "ba72b658609c",
-   "lod1_bytes": 417340,
-   "lod1_v": "c3bab5ba88d5",
+   "lod1_bytes": 471492,
+   "lod1_v": "457ece221e6d",
    "style": "clean",
    "stages": [
     [
@@ -1579,7 +1579,7 @@
     ]
    ],
    "updated": "2026-12-20T05:02:46+09:00",
-   "lod1_updated": "2026-12-20T05:02:46+09:00"
+   "lod1_updated": "2026-12-20T05:05:19+09:00"
   },
   {
    "id": "R6",

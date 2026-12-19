@@ -30,18 +30,18 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "b05aecd7e25c984bbd641586d85a037ec3ab171e1057573db9d3c27c5edf03fd",
-   "bytes": 751888,
+   "sha256": "9257e47a37860ac8edb096b2a36339a6e56edbb6da64ff9fa699423273d9e53a",
+   "bytes": 768500,
    "triangles": 33562,
    "materials": 3,
-   "textures": 1,
-   "images": 1,
+   "textures": 2,
+   "images": 2,
    "primitives": 3,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected horizontal and vertical aluminium caps. Preserve this manual edit and the existing lobby when rebuilding. Restored exposed rooftop caps and end faces (734 triangles). Corrected zinc roof seam alignment in LOD0 only.",
+   "source_note": "Restored selected horizontal and vertical aluminium caps. Preserve this manual edit and the existing lobby when rebuilding. Restored exposed rooftop caps and end faces (734 triangles). Corrected zinc roof seam alignment in LOD0 only. Restored the reviewed window tint and roughness from the detailed model.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "487327ff66fadb0d8de681860e53fd44057ce64e394178f90507cada49901613"
   },
@@ -426,7 +426,7 @@
   "v015_base_lod0_sha256": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:57:38+09:00",
+ "exported": "2026-12-20T05:05:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

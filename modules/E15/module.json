@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "E15.glb",
-   "sha256": "c2ea6d64bce7eab7fe2ca5ef483657d3d0f9299f3f642a754201bc21426fc7d3",
+   "sha256": "6faaffdd9646728485949aa3d82c40d8af70a46a2a048366cb8446bdb6f7d901",
    "bytes": 641556,
    "triangles": 2992,
    "materials": 9,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Continuous timber arch and soffit normals from the detailed model. Corner colors preserved.",
+   "source_note": "Continuous timber arch and soffit normals from the detailed model. Corner colors preserved. Continuous detail edge UVs. Existing distance model retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "c2ea6d64bce7eab7fe2ca5ef483657d3d0f9299f3f642a754201bc21426fc7d3"
+   "source_sha256": "6faaffdd9646728485949aa3d82c40d8af70a46a2a048366cb8446bdb6f7d901"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -316,7 +316,7 @@
   "v015_base_lod0_sha256": "45fd2f72e5a016d5b86036f873e71d80e1293d586468564d24de01bd0ffa6c09",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:17:43+09:00",
+ "exported": "2026-12-20T05:05:17+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -30,18 +30,18 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "83379b21dec5141c1551fc916b96ba2593eb7d5b5fa17c6a975421fa9e1930be",
-   "bytes": 429868,
+   "sha256": "49634dea227178511cf26a2ede441ab083b496665a8970845ddb0a34969ab751",
+   "bytes": 481528,
    "triangles": 20933,
    "materials": 7,
-   "textures": 4,
-   "images": 4,
+   "textures": 6,
+   "images": 6,
    "primitives": 7,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07"
   },
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:01:30+09:00",
+ "exported": "2026-12-20T05:05:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
