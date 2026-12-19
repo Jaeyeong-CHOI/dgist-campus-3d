@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E8.lod1.glb",
-   "sha256": "01c3e46dcad0460430cc9c584b6467d7c22a55f9dfd94fa8065ee2be2b8781e3",
-   "bytes": 675564,
-   "triangles": 28836,
+   "sha256": "cff5e0b1a76de7dfb2b051decc3c696ebf8b97a68e4e41bfe0606b2d7623e07a",
+   "bytes": 699604,
+   "triangles": 30147,
    "materials": 3,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Added the north-west lobby mullions from the detailed model. Kept the previously reviewed vertex colours and triangulation elsewhere.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "241872c7fa9d9d4abd570008dbaaa716e006835facb0232ea2400dd86b630a99"
   },
@@ -426,7 +426,7 @@
   "v015_base_lod0_sha256": "e6e907b647cc0a5355ca80f8dbbc4d4603cee28986ef4698588426123a917834",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T02:26:48+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "10742b721c2d9b4bb350a6781606d9a559c684c0a173965980e287d0bd5655e8",
-   "bytes": 304108,
-   "triangles": 10655,
+   "sha256": "cee16723ddd97dc9da8c522f1c0330d2ba7cd50cfe4fe0e9dbcf31afd5407ab9",
+   "bytes": 328244,
+   "triangles": 12515,
    "materials": 4,
    "textures": 2,
    "images": 2,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Retained all anodized frame faces from the detailed model, including returns visible at oblique angles.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "101afc67a74bdf3485f212384112e004ea9e86727c0912d05db013213ba3016a"
   },
@@ -310,7 +310,7 @@
   "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T02:26:48+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

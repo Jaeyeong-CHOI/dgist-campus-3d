@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R5.lod1.glb",
-   "sha256": "48f9983719894fb96fe27bc87dcae9e23e36dcf56e8a15f13ffb6838c0fe0542",
-   "bytes": 362448,
-   "triangles": 17601,
+   "sha256": "0e78f0ede792f4b10bb539fbd53da5d1c912ceecb93a4f903cf1ec1b8020374a",
+   "bytes": 364152,
+   "triangles": 17730,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Existing far triangulation retained except for fully covered horizontal soffit faces, verified within each vertex colour.",
+   "source_note": "Added 129 externally visible front faces of window frames from the detailed model after visibility filtering. Preserve this manual adjustment when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "4ba2d682c82247625dc72bab98f9d2814c8f4c4fe507d2d56b7f2525c9d7cb1f"
   },
@@ -470,7 +470,7 @@
   "v015_base_lod0_sha256": "b26f25e5114ff59ecd5f0d9cf0eca3c590adde8decd4f9da11277532dc841846",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T01:21:18+09:00",
+ "exported": "2026-12-20T02:26:48+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

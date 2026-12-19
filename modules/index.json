@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T02:24:09+09:00",
+ "exported": "2026-12-20T02:26:48+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -101,8 +101,8 @@
    "name": "비슬창의융합관",
    "path": "E16/",
    "glb": "E16/E16.glb",
-   "sha256": "2573b08dfb8cc31d14e7c2d34c307d18444431e7d583fcd54e749f2548d9dd58",
-   "bytes": 1847996,
+   "sha256": "7fe5304ad6feb0f0b3cd090b919fa19b7c2fe994a0db0f0dd1604953be94c8b3",
+   "bytes": 1848932,
    "triangles": 15863,
    "materials": 42,
    "placement_translation": [

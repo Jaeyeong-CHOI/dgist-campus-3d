@@ -33,6 +33,9 @@ KEEP_GLAZING = {'E14', 'E16', 'E7', 'E8', 'R7'}
 
 
 def skip(code, name):
+    # The north-west entrance loses its full lobby grid without these.
+    if code == 'E8' and name == 'o16-lobby-mullion':
+        return False
     if name in TRIM or name.endswith(('-window-guard-rail', '-brick-band-groove')):
         return True
     if code.startswith('H') and name in {'frame', 'bronze'}:
@@ -237,7 +240,11 @@ class FarModel(GlbWriter):
                     'e8-o363-mullion-cap-aluminium', 'o15-cw-transom-stair-tower',
                     'o20-mullion-e7-corner-band', 'h501-curtain-wall-aluminium', 'o59-r5-north-mullion-light-grey'}:
             assert uv is None
-            tris = self.visible_trim(tris)
+            # The normal ray misses exposed returns at oblique angles on R7.
+            # R5 also has manually retained faces. Compare its window grid
+            # against the checked-in GLB before replacing it.
+            if (self.code, name) != ('R7', 'r7-anodized'):
+                tris = self.visible_trim(tris)
         if uv is None and len(tris) >= 40:
             tris = planar(tris)
         # Some input seams and tessellated corners collapse to a line.
