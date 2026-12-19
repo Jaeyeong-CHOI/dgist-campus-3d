@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "POND-SMALL.glb",
-   "sha256": "d19bbe21fd5fd3e3127fb0dd1d8775fe0b8fd9de43b3bdd3b8b710af59dd5386",
-   "bytes": 479604,
-   "triangles": 615,
+   "sha256": "733e1ea3d709ea0c9fa628b3a2b1a85d473280b7a4d5fe5611bdb56b5b72a836",
+   "bytes": 479972,
+   "triangles": 619,
    "materials": 11,
    "textures": 11,
    "images": 11,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "POND-SMALL.lod1.glb",
-   "sha256": "cd018b1ba120f2057e44ae6cda55f41925f8f873386311843cfe78e6083a77f3",
-   "bytes": 15568,
-   "triangles": 615,
+   "sha256": "f1e3b007d531f362eeb21ab5a025febceec7cbb35de866a66e8f1469909b229c",
+   "bytes": 15592,
+   "triangles": 619,
    "materials": 3,
    "textures": 0,
    "images": 0,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Extended the rear of eight window frames to the backing in both models. The two layers of glass are unchanged. Removed one metal triangle exactly coincident with a timber soffit edge. Finish unconfirmed.",
+   "source_note": "Extended the rear of eight window frames to the backing in both models. The two layers of glass are unchanged. Removed one metal triangle exactly coincident with a timber soffit edge. Finish unconfirmed. Closed the lower boundaries of the roof slab and window back panel.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d19bbe21fd5fd3e3127fb0dd1d8775fe0b8fd9de43b3bdd3b8b710af59dd5386"
+   "source_sha256": "733e1ea3d709ea0c9fa628b3a2b1a85d473280b7a4d5fe5611bdb56b5b72a836"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -210,7 +210,7 @@
   "v015_base_lod0_sha256": "44bcf0ff69f764e28540b9d108b1604005cc2d4d9b7c0b4db5793fc2ab81cd9e",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:29:25+09:00",
+ "exported": "2026-12-20T04:33:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

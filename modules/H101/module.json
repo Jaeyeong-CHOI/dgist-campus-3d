@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H101.glb",
-   "sha256": "e2e214015558fb35f106f1a0b96d88703864296fa06f1d9deb2305f25567e0ce",
-   "bytes": 1800796,
-   "triangles": 18422,
+   "sha256": "eba8a6cf4ed07a98a1befe927c2315adf6161c9fdc13a5e01c8c0678ebc0a392",
+   "bytes": 1793148,
+   "triangles": 18324,
    "materials": 29,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H101.lod1.glb",
-   "sha256": "ab399c0b1ff2499d59623d26ed72afad6f28615594aecfe337f7964cb46b9cb9",
-   "bytes": 423352,
-   "triangles": 16423,
+   "sha256": "03da63d1cb4817ebb5e7cfaf3fed764d205a808740e337c3be493d86822d1019",
+   "bytes": 422764,
+   "triangles": 16325,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and exposed window frames. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 3819 uniquely matching faces with a 256px procedural tile from the detail model. Matched 9 shaft frame triangles, restored 9 missing triangles and kept only the visible glazing.",
+   "source_note": "Restored selected window divider seals and exposed window frames. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 3819 uniquely matching faces with a 256px procedural tile from the detail model. Matched 9 shaft frame triangles, restored 9 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "e2e214015558fb35f106f1a0b96d88703864296fa06f1d9deb2305f25567e0ce"
+   "source_sha256": "eba8a6cf4ed07a98a1befe927c2315adf6161c9fdc13a5e01c8c0678ebc0a392"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -304,7 +304,7 @@
   "v015_base_lod0_sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:55+09:00",
+ "exported": "2026-12-20T04:33:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

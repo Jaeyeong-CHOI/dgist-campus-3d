@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "S1.lod1.glb",
-   "sha256": "6a6a064d82a84efb3b3a5bf03659845d99e5460885ca34d07bb49d69706e5eea",
-   "bytes": 494864,
-   "triangles": 22669,
+   "sha256": "15662ed88099783896ddbb078b97d4b08bf5ea657458f85ff67a916625375d65",
+   "bytes": 494948,
+   "triangles": 22675,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face. Closed 60 gaps along the edge of the southeast stairs in both models.",
+   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face. Closed 60 gaps along the edge of the southeast stairs in both models. Restored six triangles along the north horizontal window frames.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "f0c8404dd69c59133f88d845256cfed1745ccee827bf5872b0df39ea02d4d85b"
   },
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:04+09:00",
+ "exported": "2026-12-20T04:33:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

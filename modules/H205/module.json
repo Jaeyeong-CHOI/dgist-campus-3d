@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H205.glb",
-   "sha256": "8d19932f9dad442f60c1ebdcea0002cb36a13d99c70ae7012ffe029c43decb3e",
-   "bytes": 3089816,
-   "triangles": 37171,
+   "sha256": "eddc0a0d16e32cffc1971107b9fe7dbb7a7c618fbe973daa5ddfeb8221b0c776",
+   "bytes": 3073120,
+   "triangles": 36957,
    "materials": 38,
    "textures": 17,
    "images": 17,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H205.lod1.glb",
-   "sha256": "24e721539f440147d4d363dbff160f6c63297ffd4782f3283de2f2b0768606da",
-   "bytes": 664192,
-   "triangles": 27043,
+   "sha256": "e0a4bcbf4f0b40557dc992b4bccc7836c49889110d1f69c4453aa8862949e601",
+   "bytes": 662908,
+   "triangles": 26829,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 4893 uniquely matching faces with a 256px procedural tile from the detail model. Matched 69 shaft frame triangles, restored 69 missing triangles and kept only the visible glazing.",
+   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 4893 uniquely matching faces with a 256px procedural tile from the detail model. Matched 69 shaft frame triangles, restored 69 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "8d19932f9dad442f60c1ebdcea0002cb36a13d99c70ae7012ffe029c43decb3e"
+   "source_sha256": "eddc0a0d16e32cffc1971107b9fe7dbb7a7c618fbe973daa5ddfeb8221b0c776"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "e56be235fedb6bccc0cab716821b4d897a70bcfd7f5a6898ea855272a85d4410",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:55+09:00",
+ "exported": "2026-12-20T04:33:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
