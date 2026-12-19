@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "E2.glb",
-   "sha256": "2d3f13f1a3a60c5c1a7d5ecd8d13b6ed9afd2726597b25fd3767d36cb82d60ad",
+   "sha256": "4b057e50cb8167853e0a1ec31f08487dc8e8931884d25597d9f60f871fcd731a",
    "bytes": 1669264,
    "triangles": 23922,
    "materials": 7,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "E2.glb",
-   "sha256": "2d3f13f1a3a60c5c1a7d5ecd8d13b6ed9afd2726597b25fd3767d36cb82d60ad",
+   "sha256": "4b057e50cb8167853e0a1ec31f08487dc8e8931884d25597d9f60f871fcd731a",
    "bytes": 1669264,
    "triangles": 23922,
    "materials": 7,
@@ -257,7 +257,7 @@
   "v015_base_lod0_sha256": "b9f6e0d97d2a12fffc371b3b88fca524292b62995698262da7eac31c0a6c265f",
   "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-19T21:49:10+09:00",
+ "exported": "2026-12-20T00:23:54+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "campus/o349_academic/E2-native-v5/build.py",

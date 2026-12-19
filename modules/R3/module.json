@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "R3.glb",
-   "sha256": "9fc2d2592436b22068909a540cd85d27d4da1ac8ee6341f8299b94d892ff39fe",
-   "bytes": 3306588,
+   "sha256": "071ae90dff726cc1353d93b5049f016589461845905b23ff378e73392e93c49f",
+   "bytes": 3307164,
    "triangles": 41160,
    "materials": 71,
    "textures": 15,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Retained the previous planar triangulation and removed repeated, same-winding index triples after welding. The detailed source lost exact duplicates only.",
+   "source_note": "Unchanged far model. Corrected detailed surface attributes are not stored for these far materials.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "9fc2d2592436b22068909a540cd85d27d4da1ac8ee6341f8299b94d892ff39fe"
+   "source_sha256": "071ae90dff726cc1353d93b5049f016589461845905b23ff378e73392e93c49f"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T23:17:18+09:00",
+ "exported": "2026-12-20T00:23:54+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -345,6 +345,6 @@
    "roof": 1290.0,
    "spandrel": 437.5
   },
-  "lod1_note": "Existing tools/build_lod1.py output with identical oriented triangles deduplicated. Material statistics refer to the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }
