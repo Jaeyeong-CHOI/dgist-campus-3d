@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "5cabb7e0a0d0",
- "generated": "2026-12-20T03:21:35+09:00",
+ "build": "7c839d52d506",
+ "generated": "2026-12-20T03:23:17+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -22,8 +22,8 @@
    "name": "대학본부",
    "lod0": "modules/E1/E1.glb",
    "lod1": "modules/E1/E1.lod1.glb",
-   "bytes": 3834132,
-   "triangles": 54548,
+   "bytes": 3825060,
+   "triangles": 54380,
    "translation": [
     0,
     0,
@@ -34,7 +34,7 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 53.69995628914566,
-   "v": "e8b777099788",
+   "v": "65ef7ced0d16",
    "style": "authored",
    "stages": [
     [
@@ -58,10 +58,10 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_v": "ba12b2085628",
-   "lod1_bytes": 760108,
-   "lod1_updated": "2026-12-20T02:24:09+09:00"
+   "updated": "2026-12-20T03:23:17+09:00",
+   "lod1_v": "0d85b9615998",
+   "lod1_bytes": 757756,
+   "lod1_updated": "2026-12-20T03:23:17+09:00"
   },
   {
    "id": "E14",
@@ -80,9 +80,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 7.6,
-   "v": "892c64f0716f",
+   "v": "108e24edeb1b",
    "lod1_bytes": 66052,
-   "lod1_v": "10b2fea73fab",
+   "lod1_v": "f2a1633492b8",
    "style": "clean",
    "stages": [
     [
@@ -106,8 +106,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_updated": "2026-12-20T02:24:09+09:00"
+   "updated": "2026-12-20T03:23:17+09:00",
+   "lod1_updated": "2026-12-20T03:23:17+09:00"
   },
   {
    "id": "E15",
@@ -218,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "9b63f21cf914",
+   "v": "5a2646a67ff1",
    "lod1_bytes": 1669264,
-   "lod1_v": "9b63f21cf914",
+   "lod1_v": "5a2646a67ff1",
    "style": "clean",
    "stages": [
     [
@@ -244,8 +244,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_updated": "2026-12-20T02:24:09+09:00"
+   "updated": "2026-12-20T03:23:17+09:00",
+   "lod1_updated": "2026-12-20T03:23:17+09:00"
   },
   {
    "id": "E3",
@@ -528,8 +528,8 @@
    "name": "영빈관",
    "lod0": "modules/GUEST/GUEST.glb",
    "lod1": "modules/GUEST/GUEST.lod1.glb",
-   "bytes": 1483692,
-   "triangles": 6024,
+   "bytes": 1483528,
+   "triangles": 6015,
    "translation": [
     -145.26,
     95.14,
@@ -540,7 +540,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 8.12,
-   "v": "8f613e8c30c6",
+   "v": "6545bf540df5",
    "lod1_bytes": 115488,
    "lod1_v": "437bc1a6a252",
    "style": "clean",
@@ -566,7 +566,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
+   "updated": "2026-12-20T03:23:17+09:00",
    "lod1_updated": "2026-12-20T02:24:09+09:00"
   },
   {
@@ -1310,7 +1310,7 @@
    "name": "상동지 동측 소형 부속동",
    "lod0": "modules/POND-SMALL/POND-SMALL.glb",
    "lod1": "modules/POND-SMALL/POND-SMALL.lod1.glb",
-   "bytes": 479640,
+   "bytes": 479644,
    "triangles": 616,
    "translation": [
     197.56,
@@ -1322,9 +1322,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 3.2,
-   "v": "1e6cf06868cb",
+   "v": "295dc27db1dc",
    "lod1_bytes": 15588,
-   "lod1_v": "e67aa3880998",
+   "lod1_v": "8acec364eb97",
    "style": "clean",
    "stages": [
     [
@@ -1348,8 +1348,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T03:23:17+09:00",
+   "lod1_updated": "2026-12-20T03:23:17+09:00"
   },
   {
    "id": "R1",
@@ -1598,9 +1598,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "99d746a20046",
+   "v": "e8819663c64c",
    "lod1_bytes": 762576,
-   "lod1_v": "99d746a20046",
+   "lod1_v": "e8819663c64c",
    "style": "authored",
    "stages": [
     [
@@ -1624,8 +1624,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_updated": "2026-12-20T02:24:09+09:00"
+   "updated": "2026-12-20T03:23:17+09:00",
+   "lod1_updated": "2026-12-20T03:23:17+09:00"
   },
   {
    "id": "R7",

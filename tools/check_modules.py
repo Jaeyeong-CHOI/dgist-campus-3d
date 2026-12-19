@@ -42,7 +42,7 @@ EXPECTED_MATERIAL_FACE_COUNTS = {
 # with nonzero area. Other legacy detail files are still being reviewed.
 CHECK_NONZERO_AREA = {
     'E3.glb', 'E4.glb', 'E5.glb', 'E6.glb', 'E7.glb', 'E8.glb',
-    'E16.glb', 'R7.glb', 'S1.glb', 'POND-SMALL.glb',
+    'E16.glb', 'R7.glb', 'S1.glb', 'POND-SMALL.glb', 'GUEST.glb',
 }
 
 

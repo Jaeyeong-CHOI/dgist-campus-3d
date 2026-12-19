@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "GUEST.glb",
-   "sha256": "8f613e8c30c6e6bb07ebb16b4121137ae7d856fc99978ab672d8151bd5a719f2",
-   "bytes": 1483692,
-   "triangles": 6024,
+   "sha256": "6545bf540df53100a88e972d7cd42f77d28a0fbbc85c836dd5cacc90edcc4b05",
+   "bytes": 1483528,
+   "triangles": 6015,
    "materials": 33,
    "textures": 16,
    "images": 16,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Extended the tops of three western columns to the soffit in both models.",
+   "source_note": "Far file unchanged. Detailed slab shading corrected and nine zero-area triangles removed. The western piloti remain connected.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "8f613e8c30c6e6bb07ebb16b4121137ae7d856fc99978ab672d8151bd5a719f2"
+   "source_sha256": "6545bf540df53100a88e972d7cd42f77d28a0fbbc85c836dd5cacc90edcc4b05"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -314,7 +314,7 @@
   "v015_base_lod0_sha256": "b9c06404977cece410c275b75b83b54380bfd3c62830880aa67689ab613519d5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:24:09+09:00",
+ "exported": "2026-12-20T03:23:17+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

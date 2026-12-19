@@ -24,8 +24,8 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "bytes": 3834132,
-   "triangles": 54548,
+   "bytes": 3825060,
+   "triangles": 54380,
    "materials": 10,
    "primitives": 10,
    "nodes": 10,
@@ -34,15 +34,15 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "sha256": "e8b777099788416444daf3400c6aeaf4b870690f0c57506191cc23fd66235b8a"
+   "sha256": "65ef7ced0d169ce5ca7f01aa5eead87704b71273d6b67794bd58cd9575e6445c"
   },
   "lod1": {
    "generator": "tools/build_lod1.py",
-   "source_note": "Extended 192 rooftop panes to the existing grid in both models. Original transforms and ten PBR materials retained.",
+   "source_note": "Joined the undersides of garden beds and paths and removed 14 fully enclosed components. Upper surfaces and node transforms unchanged.",
    "file": "E1.lod1.glb",
-   "sha256": "ba12b208562865b3a93690ff0a06c763441d071962d8fe5522bdddc86f26bf69",
-   "bytes": 760108,
-   "triangles": 54545,
+   "sha256": "0d85b9615998463f9f2cbdeb296cccec7ef7645d577cb5ebe9e81f1a014d37fd",
+   "bytes": 757756,
+   "triangles": 54377,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -51,7 +51,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_sha256": "e8b777099788416444daf3400c6aeaf4b870690f0c57506191cc23fd66235b8a"
+   "source_sha256": "65ef7ced0d169ce5ca7f01aa5eead87704b71273d6b67794bd58cd9575e6445c"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -228,7 +228,7 @@
   "v015_base_lod0_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:24:09+09:00",
+ "exported": "2026-12-20T03:23:17+09:00",
  "style": "authored",
  "clean_materials": {
   "status": "E1 authored opaque material preservation after normal clean/export",
