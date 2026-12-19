@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R2.glb",
-   "sha256": "d5e102e557604f889a7cf5abe5446c1ddec416d3732b44615f866b57cc51da08",
-   "bytes": 3406212,
-   "triangles": 37000,
+   "sha256": "c44a599bd2b1f1f763585b66b3a9d915d0b631d0ec79a002bd02f04e347d093b",
+   "bytes": 3411208,
+   "triangles": 37064,
    "materials": 68,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R2.lod1.glb",
-   "sha256": "52571da4e46f31081d30d045c3b248d9c1af9064d7196ee0f3f00622ba36acfe",
-   "bytes": 611216,
-   "triangles": 27834,
+   "sha256": "d6cfcf56da51c3eca3bdadd1acc7a364a7b4c2e001ce68ecde24f130c6ff6e00",
+   "bytes": 613648,
+   "triangles": 27898,
    "materials": 6,
    "textures": 3,
    "images": 3,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry.",
+   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry. Connected 8 additional exposed frame edges to recessed glazing.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d5e102e557604f889a7cf5abe5446c1ddec416d3732b44615f866b57cc51da08"
+   "source_sha256": "c44a599bd2b1f1f763585b66b3a9d915d0b631d0ec79a002bd02f04e347d093b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -326,7 +326,7 @@
   "v015_base_lod0_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:36:33+09:00",
+ "exported": "2026-12-20T05:02:46+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

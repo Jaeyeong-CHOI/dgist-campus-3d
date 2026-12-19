@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R3.glb",
-   "sha256": "84e04158a9be88e380314e27190fd2b0bae8c0b279424e6601da34920b9ec14b",
-   "bytes": 3322148,
-   "triangles": 41352,
+   "sha256": "fe6d1a4d7123a2cc54ce253c00a1ce539d5555625130071af15555840e3b9cd3",
+   "bytes": 3329016,
+   "triangles": 41440,
    "materials": 71,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R3.lod1.glb",
-   "sha256": "659a752ed4f581084f467da8fff316dbd4dc756ac4070a702da38a7f44dd62da",
-   "bytes": 642640,
-   "triangles": 29700,
+   "sha256": "ea67c2b33e0a27635f1765cc8e7f74ecc68d2600e1044b506f973e055d28efd7",
+   "bytes": 645984,
+   "triangles": 29788,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry. Returned frames to recessed glazing in 40 east-facing window bays. Restored 750 upper frame and equipment support faces. Restored the authored solar grid and panel reflectance on 200 triangles without replacing the reviewed far geometry.",
+   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry. Returned frames to recessed glazing in 40 east-facing window bays. Restored 750 upper frame and equipment support faces. Restored the authored solar grid and panel reflectance on 200 triangles without replacing the reviewed far geometry. Connected 11 additional exposed frame edges to recessed glazing.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "84e04158a9be88e380314e27190fd2b0bae8c0b279424e6601da34920b9ec14b"
+   "source_sha256": "fe6d1a4d7123a2cc54ce253c00a1ce539d5555625130071af15555840e3b9cd3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:36:33+09:00",
+ "exported": "2026-12-20T05:02:46+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

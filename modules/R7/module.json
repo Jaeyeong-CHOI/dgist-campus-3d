@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "58f9e9b4edc4256e7fa537864eb50f732787d1e3c4f5b1dbd29749c6d1c1ce75",
-   "bytes": 1986764,
-   "triangles": 13775,
+   "sha256": "b04a63c0a0bfccedb64b0ebbb80b774ef0a36a9ad2856b1c61bdfac6881b01ca",
+   "bytes": 2014244,
+   "triangles": 14127,
    "materials": 43,
    "textures": 13,
    "images": 13,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "b0f2d54c51a29e6b87a5c52e4c2ae0ecd9f01bcbdbe0fc2580ba35d1d25bfbeb",
-   "bytes": 334788,
-   "triangles": 12739,
+   "sha256": "5f0fe8f3ba3efc973e06f0bded18caf55119888fcf3d7421033b62b5a84131ef",
+   "bytes": 348164,
+   "triangles": 13091,
    "materials": 4,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the roof metal posts with the previously restored facade frames intact. Closed 17 frame edges to lower glazing in the western wing. Extended two metal posts and one rooftop unit down to the roof.",
+   "source_note": "Restored the roof metal posts with the previously restored facade frames intact. Closed 17 frame edges to lower glazing in the western wing. Extended two metal posts and one rooftop unit down to the roof. Connected 44 additional exposed frame edges to recessed glazing.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "58f9e9b4edc4256e7fa537864eb50f732787d1e3c4f5b1dbd29749c6d1c1ce75"
+   "source_sha256": "b04a63c0a0bfccedb64b0ebbb80b774ef0a36a9ad2856b1c61bdfac6881b01ca"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -310,7 +310,7 @@
   "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:25:16+09:00",
+ "exported": "2026-12-20T05:02:46+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
