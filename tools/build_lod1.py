@@ -335,6 +335,7 @@ class FarModel(GlbWriter):
         if is_facade:
             assert uv is None
             tris = facade_trim(self.code, name, tris)
+        e7_corner = (self.code, name) == ('E7', 'o20-mullion-e7-corner-band')
         if name in {'R4_mullion', 'R4L_b30-pv-module', 'R4L_b30-pv-pergola-beam',
                     'r7-bay-mullion', 'r7-anodized', 'e8-pressure-cap',
                     'e8-o363-mullion-cap-aluminium', 'o15-cw-transom-stair-tower',
@@ -343,11 +344,9 @@ class FarModel(GlbWriter):
             # The normal ray misses exposed returns at oblique angles on R7.
             # R5 also has manually retained faces. Compare its window grid
             # against the checked-in GLB before replacing it.
-            # Across E7's open courtyard, the opposite wing can intercept
-            # the normal ray. Only nearby surfaces can mask a frame return.
-            if (self.code, name) == ('E7', 'o20-mullion-e7-corner-band'):
-                tris = self.visible_trim(tris, distance=2.0)
-            elif (self.code, name) != ('R7', 'r7-anodized'):
+            # E7 corner returns remain visible at oblique angles even
+            # where rays perpendicular to those faces hit glazing.
+            if not e7_corner and (self.code, name) != ('R7', 'r7-anodized'):
                 tris = self.visible_trim(tris)
         if name == 'r7-rail' and self.code == 'R7':
             # This roof post ends on a coincident cap in the roof metal.
@@ -355,12 +354,12 @@ class FarModel(GlbWriter):
             on_cap = np.all(np.abs(tris[:, :, 1] - 26.) < .0001, axis=1)
             near_post = np.linalg.norm(center[:, [0, 2]] - [-21.202, -8.975], axis=1) < .05
             tris = tris[~(on_cap & near_post)]
-        if name == 'r7-rail' and self.code == 'S1':
-            # Two opposite-winding copies share the same double-sided finish.
+        if e7_corner or (name == 'r7-rail' and self.code == 'S1'):
+            # Keep one triangle per position set for this double-sided finish.
             _, ids = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
             _, keep = np.unique(np.sort(ids.reshape(-1, 3), axis=1), axis=0, return_index=True)
             tris = tris[np.sort(keep)]
-        if uv is None and len(tris) >= 40 and name != 'r7-rail' and not is_facade and not timber:
+        if uv is None and len(tris) >= 40 and name != 'r7-rail' and not is_facade and not timber and not e7_corner:
             tris = planar(tris)
         # Some input seams and tessellated corners collapse to a line.
         # Remove these before indexing, keeping the UV corners in lockstep.

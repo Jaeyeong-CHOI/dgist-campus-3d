@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "9111b643ae3c",
- "generated": "2026-12-20T04:25:16+09:00",
+ "build": "50fd8a125e0e",
+ "generated": "2026-12-20T04:27:52+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -252,8 +252,8 @@
    "name": "전기전자컴퓨터공학관",
    "lod0": "modules/E3/E3.glb",
    "lod1": "modules/E3/E3.glb",
-   "bytes": 4263788,
-   "triangles": 35963,
+   "bytes": 4262200,
+   "triangles": 35950,
    "translation": [
     -351.77,
     76.298,
@@ -264,9 +264,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 38.59059524536133,
-   "v": "d618278e61b9",
-   "lod1_bytes": 4263788,
-   "lod1_v": "d618278e61b9",
+   "v": "bd679d0e8de8",
+   "lod1_bytes": 4262200,
+   "lod1_v": "bd679d0e8de8",
    "style": "authored",
    "stages": [
     [
@@ -290,8 +290,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:21:35+09:00",
-   "lod1_updated": "2026-12-20T03:21:35+09:00"
+   "updated": "2026-12-20T04:27:52+09:00",
+   "lod1_updated": "2026-12-20T04:27:52+09:00"
   },
   {
    "id": "E4",
@@ -449,8 +449,8 @@
    "bake_status": "n/a",
    "height_m": 22.4,
    "v": "f10d8967aed1",
-   "lod1_bytes": 959624,
-   "lod1_v": "b3300639c9ac",
+   "lod1_bytes": 1030640,
+   "lod1_v": "7c4ddb3fc5e0",
    "style": "clean",
    "stages": [
     [
@@ -475,7 +475,7 @@
     ]
    ],
    "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "lod1_updated": "2026-12-20T04:27:52+09:00"
   },
   {
    "id": "E8",
@@ -1507,8 +1507,8 @@
    "bake_status": "n/a",
    "height_m": 37.77,
    "v": "4cbf60b40ea9",
-   "lod1_bytes": 347568,
-   "lod1_v": "ff1c056e802e",
+   "lod1_bytes": 361336,
+   "lod1_v": "dc9240008080",
    "style": "clean",
    "stages": [
     [
@@ -1533,7 +1533,7 @@
     ]
    ],
    "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "lod1_updated": "2026-12-20T04:27:52+09:00"
   },
   {
    "id": "R5",
@@ -1586,8 +1586,8 @@
    "name": "차세대반도체융합연구소",
    "lod0": "modules/R6/R6.glb",
    "lod1": "modules/R6/R6.glb",
-   "bytes": 762576,
-   "triangles": 11612,
+   "bytes": 755016,
+   "triangles": 11504,
    "translation": [
     -47.58,
     77.829,
@@ -1598,9 +1598,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "e8819663c64c",
-   "lod1_bytes": 762576,
-   "lod1_v": "e8819663c64c",
+   "v": "e5636d431b37",
+   "lod1_bytes": 755016,
+   "lod1_v": "e5636d431b37",
    "style": "authored",
    "stages": [
     [
@@ -1624,8 +1624,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:23:17+09:00",
-   "lod1_updated": "2026-12-20T03:23:17+09:00"
+   "updated": "2026-12-20T04:27:52+09:00",
+   "lod1_updated": "2026-12-20T04:27:52+09:00"
   },
   {
    "id": "R7",

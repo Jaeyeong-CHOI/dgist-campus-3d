@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "ff1c056e802edc293cf135dd9a443289ca060c214a1b49a467e061a7a3c5f4c6",
-   "bytes": 347568,
-   "triangles": 20410,
+   "sha256": "dc9240008080a3d77aec588b10208f34fd019cef96efbae105b58badb241dc79",
+   "bytes": 361336,
+   "triangles": 21093,
    "materials": 2,
    "textures": 0,
    "images": 0,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Removed only same-winding triangles repeating the same three vertex indices within one primitive.",
+   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
   },
@@ -328,7 +328,7 @@
   "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:14:21+09:00",
+ "exported": "2026-12-20T04:27:52+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

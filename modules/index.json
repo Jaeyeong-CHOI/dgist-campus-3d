@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T04:25:16+09:00",
+ "exported": "2026-12-20T04:27:52+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -147,9 +147,9 @@
    "name": "전기전자컴퓨터공학관",
    "path": "E3/",
    "glb": "E3/E3.glb",
-   "sha256": "d618278e61b97c7711d01cba351d43284f99407437d96fdc53b45ed41bb7932e",
-   "bytes": 4263788,
-   "triangles": 35963,
+   "sha256": "bd679d0e8de8a68dbc65970f7a26cbf31b4e010e5002920dbb62ba2cea6baa48",
+   "bytes": 4262200,
+   "triangles": 35950,
    "materials": 32,
    "placement_translation": [
     -351.77,
@@ -785,9 +785,9 @@
    "name": "차세대반도체융합연구소",
    "path": "R6/",
    "glb": "R6/R6.glb",
-   "sha256": "e8819663c64c730a07724ca87c6cc4dff0ccfd5e14ba63ce2b1d09333ba73407",
-   "bytes": 762576,
-   "triangles": 11612,
+   "sha256": "e5636d431b3772567c2d03e242fafdebc3c9796c0c27d9ff02c8b059c9c9f158",
+   "bytes": 755016,
+   "triangles": 11504,
    "materials": 10,
    "placement_translation": [
     -47.58,
