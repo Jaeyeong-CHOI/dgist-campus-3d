@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T04:55:08+09:00",
+ "exported": "2026-12-20T04:57:38+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -101,7 +101,7 @@
    "name": "비슬창의융합관",
    "path": "E16/",
    "glb": "E16/E16.glb",
-   "sha256": "44cb6ead13fbdf5125e4b010026f854caa640d0bd7dce2853c3fdc38231f3747",
+   "sha256": "69008f07b5ce52ba47354cc316480f0a19a981d4581b483338ab668ef53738ba",
    "bytes": 1848932,
    "triangles": 15863,
    "materials": 42,
@@ -118,7 +118,7 @@
    "license_class": "A",
    "stages_passed": 1,
    "lod1_bytes": 373408,
-   "lod1_v": "c7c60f24e6e3"
+   "lod1_v": "143408702f90"
   },
   {
    "id": "E2",
@@ -235,7 +235,7 @@
    "name": "컨실리언스홀",
    "path": "E7/",
    "glb": "E7/E7.glb",
-   "sha256": "f10d8967aed12fa2cb53b53634f9e3e1dd10c63166825662b3eb49048d7f1803",
+   "sha256": "c26a6ab7342d1bb03f68bfbe3b3f0bc32f837a9c4dd6060893bc1f5ea12e29c5",
    "bytes": 3745924,
    "triangles": 62579,
    "materials": 44,
@@ -257,7 +257,7 @@
    "name": "학술정보관",
    "path": "E8/",
    "glb": "E8/E8.glb",
-   "sha256": "241872c7fa9d9d4abd570008dbaaa716e006835facb0232ea2400dd86b630a99",
+   "sha256": "487327ff66fadb0d8de681860e53fd44057ce64e394178f90507cada49901613",
    "bytes": 4396232,
    "triangles": 46401,
    "materials": 38,

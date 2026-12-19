@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "E16.glb",
-   "sha256": "44cb6ead13fbdf5125e4b010026f854caa640d0bd7dce2853c3fdc38231f3747",
+   "sha256": "69008f07b5ce52ba47354cc316480f0a19a981d4581b483338ab668ef53738ba",
    "bytes": 1848932,
    "triangles": 15863,
    "materials": 42,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "E16.lod1.glb",
-   "sha256": "c7c60f24e6e3946ea510c0aa0c9073b3fb964cf9051ef8f9f3649d99ff100f10",
+   "sha256": "143408702f9018d27c30f79bc27d2e1f6575435ccfdd2f20f19287f87256d5ec",
    "bytes": 373408,
    "triangles": 15751,
    "materials": 3,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored per-vertex glass tint from detailed baseColorFactor and COLOR_0. Position and UV unchanged. Detailed south fin normals and UVs corrected. Existing far file retained.",
+   "source_note": "Restored per-vertex glass tint from detailed baseColorFactor and COLOR_0. Position and UV unchanged. Detailed south fin normals and UVs corrected. Existing far file retained. Oriented 90 white panel faces consistently in both models.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "44cb6ead13fbdf5125e4b010026f854caa640d0bd7dce2853c3fdc38231f3747"
+   "source_sha256": "69008f07b5ce52ba47354cc316480f0a19a981d4581b483338ab668ef53738ba"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -270,7 +270,7 @@
   "v015_base_lod0_sha256": "669bbf7ef6744a8f20670f1631deaeda4a345ca11ea75ee9fbf9177766dbf8d6",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:24:04+09:00",
+ "exported": "2026-12-20T04:57:38+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

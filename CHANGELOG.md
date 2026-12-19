@@ -213,6 +213,12 @@
 - [H205](docs/images/v015-h205-detail-ac.jpg) · [H206](docs/images/v015-h206-detail-ac.jpg) · [H207](docs/images/v015-h207-detail-ac.jpg) · [H301](docs/images/v015-h301-detail-ac.jpg) · [H302](docs/images/v015-h302-detail-ac.jpg)
 - [H401](docs/images/v015-h401-detail-ac.jpg) · [H402](docs/images/v015-h402-detail-ac.jpg) · [H403](docs/images/v015-h403-detail-ac.jpg) · [H404](docs/images/v015-h404-detail-ac.jpg) · [H405](docs/images/v015-h405-detail-ac.jpg)
 
+### 2026-12-20 지붕 줄눈과 외장 패널 방향
+
+- [E8 학술정보관](docs/images/v015-e8-detail-ad.jpg) 옥상 아연판 7면의 줄눈이 경계에서 최대 0.554주기 어긋나던 것을 맞췄습니다. [E7](docs/images/v015-e7-detail-ad.jpg) 남측 캐노피와 기둥의 금속 마감 24면에서 무늬 좌표를 고쳐 한 축이 사라진 면이 8개에서 0개로 줄었습니다. 상세 모델의 무늬 좌표만 수정했습니다.
+- [E16](docs/images/v015-e16-detail-ad.jpg) 남서쪽 흰 외장 패널 90면의 방향을 두 모델에서 바로잡았습니다. 이웃 삼각형이 공통 모서리를 같은 방향으로 따라가던 곳은 36개에서 0개로 줄었습니다. 상세 모델의 법선도 맞췄습니다. 원거리 전체 재생성 시 유리 1면이 늘어 기존 수동 보정본에서 해당 패널만 수정했습니다.
+- E7의 격자와 E16의 붉은색은 검사 표시입니다. 건물의 배치·높이·외곽과 사진 검수 결과는 그대로입니다.
+
 ### 건물 외관
 
 상세 모델 37개를 고치고 원거리 모델 34개를 다시 만들었습니다. 두 목록에는 같은 건물이 포함됩니다. [이전 버전과 비교한 이미지](README.md#v015-건물-비교)는 모두 원거리 모델입니다.
