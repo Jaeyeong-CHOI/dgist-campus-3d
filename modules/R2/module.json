@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R2.lod1.glb",
-   "sha256": "500aabdd7cc6a88bea5691cc2f0f14105f8cc5634f87c634ed0a987e4a3dd861",
-   "bytes": 655828,
-   "triangles": 27898,
+   "sha256": "d54abc803a0fe350d860d2db84024c71b29f09bece22142fdcaa6df54198fce1",
+   "bytes": 671380,
+   "triangles": 28610,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry. Connected 8 additional exposed frame edges to recessed glazing. Transferred glazing tint, UVs and reflection maps to 1835 matching far triangles, retaining existing window returns.",
+   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays. Restored 779 exposed frame and metal faces. Restored the authored solar grid and panel reflectance on 858 triangles without replacing the reviewed far geometry. Connected 8 additional exposed frame edges to recessed glazing. Transferred glazing tint, UVs and reflection maps to 1835 matching far triangles, retaining existing window returns. Restored 712 visible metal-band, vertical-member side and west-door-frame faces from LOD0.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "c44a599bd2b1f1f763585b66b3a9d915d0b631d0ec79a002bd02f04e347d093b"
   },
@@ -326,7 +326,7 @@
   "v015_base_lod0_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:05:19+09:00",
+ "exported": "2026-12-20T06:16:56+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
