@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "d8fcf8978c6b",
- "generated": "2026-12-20T07:22:53+09:00",
+ "build": "4e746b8f8bf2",
+ "generated": "2026-12-20T07:24:13+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -449,8 +449,8 @@
    "bake_status": "n/a",
    "height_m": 22.4,
    "v": "c26a6ab7342d",
-   "lod1_bytes": 1204664,
-   "lod1_v": "4384d2c8efef",
+   "lod1_bytes": 1204708,
+   "lod1_v": "e98f0278d3bf",
    "style": "clean",
    "stages": [
     [
@@ -475,7 +475,7 @@
     ]
    ],
    "updated": "2026-12-20T04:57:38+09:00",
-   "lod1_updated": "2026-12-20T06:18:00+09:00"
+   "lod1_updated": "2026-12-20T07:24:13+09:00"
   },
   {
    "id": "E8",
@@ -1645,8 +1645,8 @@
    "bake_status": "n/a",
    "height_m": 26.2,
    "v": "b04a63c0a0bf",
-   "lod1_bytes": 558936,
-   "lod1_v": "fbc3256c27f3",
+   "lod1_bytes": 559284,
+   "lod1_v": "1943f3bef13c",
    "style": "clean",
    "stages": [
     [
@@ -1671,7 +1671,7 @@
     ]
    ],
    "updated": "2026-12-20T05:02:46+09:00",
-   "lod1_updated": "2026-12-20T05:18:09+09:00"
+   "lod1_updated": "2026-12-20T07:24:13+09:00"
   },
   {
    "id": "S1",
