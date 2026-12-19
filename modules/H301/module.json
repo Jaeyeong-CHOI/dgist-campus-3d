@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H301.lod1.glb",
-   "sha256": "6f8158f6a111806b2573298b45150109014bbe65a5435b0011fbf93f367b858c",
-   "bytes": 654832,
-   "triangles": 20158,
+   "sha256": "eba5552ff0631e09172bad9e18aa3769e8d39f49c352b33b8046380e164f43c8",
+   "bytes": 740192,
+   "triangles": 24357,
    "materials": 8,
    "textures": 6,
    "images": 6,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 6491 uniquely matching faces with a 256px procedural tile from the detail model. Reoriented 24 faces on six stair trims. Restored procedural roof panel grid, tint and reflectance on 70 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 686 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 6491 uniquely matching faces with a 256px procedural tile from the detail model. Reoriented 24 faces on six stair trims. Restored procedural roof panel grid, tint and reflectance on 70 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 686 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored 4199 exposed guard rail returns connected to the existing fronts.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "d78450fe8d724a8e7b01aa955cc94227dec3cee76e76766ec6e62a282b9eae72"
   },
@@ -300,7 +300,7 @@
   "v015_base_lod0_sha256": "92ee1fb146ca097e589b1a9b181f1f9ada6441b5996bc1ab6d57e699e2d0d5b5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:06:22+09:00",
+ "exported": "2026-12-20T05:12:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

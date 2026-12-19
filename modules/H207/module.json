@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H207.lod1.glb",
-   "sha256": "bf3b2b8a741b7c4ec44c2354e21fd453a5887064a1273f2166535a98bd23a9a5",
-   "bytes": 803668,
-   "triangles": 30362,
+   "sha256": "18a1a7232691c62f7f1a85a9ba1f168bd57b9a3c539de865a207447a1590ae7c",
+   "bytes": 986264,
+   "triangles": 36986,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 5238 uniquely matching faces with a 256px procedural tile from the detail model. Matched 192 shaft frame triangles, restored 192 missing triangles and kept only the visible glazing. Extended the same procedural finish to 8 more faces with unmodulated brick UVs from LOD0. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 352 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 448 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model.",
+   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 5238 uniquely matching faces with a 256px procedural tile from the detail model. Matched 192 shaft frame triangles, restored 192 missing triangles and kept only the visible glazing. Extended the same procedural finish to 8 more faces with unmodulated brick UVs from LOD0. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 352 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 448 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored selected exterior frame surfaces from the detailed model after the vent and glass corrections.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "cfda236173f526371ba9b2b92f44b83c3976a9d3bf5e10e98b54b8ed1fe2a4e0"
   },
@@ -296,7 +296,7 @@
   "v015_base_lod0_sha256": "9a9208549fbf7400297f7928ce135f6005b3ddfb5a8733244fa2a6f2ddc3f583",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:06:22+09:00",
+ "exported": "2026-12-20T05:12:07+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
