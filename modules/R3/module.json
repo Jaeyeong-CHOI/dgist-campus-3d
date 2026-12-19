@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "R3.glb",
-   "sha256": "071ae90dff726cc1353d93b5049f016589461845905b23ff378e73392e93c49f",
+   "sha256": "dcc45815be16b123c39620cc26f24f50cb7111edf2df97d7eab5fa8840e332ff",
    "bytes": 3307164,
    "triangles": 41160,
    "materials": 71,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Unchanged far model. Corrected detailed surface attributes are not stored for these far materials.",
+   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "071ae90dff726cc1353d93b5049f016589461845905b23ff378e73392e93c49f"
+   "source_sha256": "dcc45815be16b123c39620cc26f24f50cb7111edf2df97d7eab5fa8840e332ff"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T00:23:54+09:00",
+ "exported": "2026-12-20T02:19:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
