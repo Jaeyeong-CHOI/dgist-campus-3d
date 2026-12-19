@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "POND-SMALL.glb",
-   "sha256": "295dc27db1dc5f151eef78becc5b470cb920c2fe4be0a83e116f192a8315142d",
-   "bytes": 479644,
-   "triangles": 616,
+   "sha256": "d19bbe21fd5fd3e3127fb0dd1d8775fe0b8fd9de43b3bdd3b8b710af59dd5386",
+   "bytes": 479604,
+   "triangles": 615,
    "materials": 11,
    "textures": 11,
    "images": 11,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "POND-SMALL.lod1.glb",
-   "sha256": "8acec364eb97b7dd11a4197bea947ed2eafbe26c2269cfe064b640478bab715d",
-   "bytes": 15588,
-   "triangles": 616,
+   "sha256": "cd018b1ba120f2057e44ae6cda55f41925f8f873386311843cfe78e6083a77f3",
+   "bytes": 15568,
+   "triangles": 615,
    "materials": 3,
    "textures": 0,
    "images": 0,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Extended the rear of eight window frames to the backing in both models. The two layers of glass are unchanged.",
+   "source_note": "Extended the rear of eight window frames to the backing in both models. The two layers of glass are unchanged. Removed one metal triangle exactly coincident with a timber soffit edge. Finish unconfirmed.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "295dc27db1dc5f151eef78becc5b470cb920c2fe4be0a83e116f192a8315142d"
+   "source_sha256": "d19bbe21fd5fd3e3127fb0dd1d8775fe0b8fd9de43b3bdd3b8b710af59dd5386"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -210,7 +210,7 @@
   "v015_base_lod0_sha256": "44bcf0ff69f764e28540b9d108b1604005cc2d4d9b7c0b4db5793fc2ab81cd9e",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:23:17+09:00",
+ "exported": "2026-12-20T04:29:25+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

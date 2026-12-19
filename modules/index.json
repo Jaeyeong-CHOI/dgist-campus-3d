@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T04:27:52+09:00",
+ "exported": "2026-12-20T04:29:25+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -653,9 +653,9 @@
    "name": "상동지 동측 소형 부속동",
    "path": "POND-SMALL/",
    "glb": "POND-SMALL/POND-SMALL.glb",
-   "sha256": "295dc27db1dc5f151eef78becc5b470cb920c2fe4be0a83e116f192a8315142d",
-   "bytes": 479644,
-   "triangles": 616,
+   "sha256": "d19bbe21fd5fd3e3127fb0dd1d8775fe0b8fd9de43b3bdd3b8b710af59dd5386",
+   "bytes": 479604,
+   "triangles": 615,
    "materials": 11,
    "placement_translation": [
     197.56,

@@ -30,8 +30,8 @@
   },
   "lod1": {
    "file": "H203.lod1.glb",
-   "sha256": "124b9eff66897041804eee7fdd9b95e73b3c302b7f1603521029ab0b3f86b72c",
-   "bytes": 521664,
+   "sha256": "3acdf87d8a2351188032e52628d20a9a78562b9d460b38bcf3b8a4fd0e2ac131",
+   "bytes": 522352,
    "triangles": 19611,
    "materials": 5,
    "textures": 2,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 24 shaft frame faces to LOD0. Transferred brick UVs and vertex colors for 6345 uniquely matching faces with a 256px procedural tile from the detail model.",
+   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding. Matched 24 shaft frame faces to LOD0. Transferred brick UVs and vertex colors for 6345 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 22 more faces with unmodulated brick UVs from LOD0.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "7a80d38c2806cbfb17e3118c3825f79ca5df63ea3163034eb8e3ff9a8a91f225"
   },
@@ -300,7 +300,7 @@
   "v015_base_lod0_sha256": "c81116ee01462cd04403bc22dd2d71c78c1e6b89220035a23dce414dbdc5edd6",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T04:23:16+09:00",
+ "exported": "2026-12-20T04:29:25+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "50fd8a125e0e",
- "generated": "2026-12-20T04:27:52+09:00",
+ "build": "fcab642f5b81",
+ "generated": "2026-12-20T04:29:25+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -679,8 +679,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "5501cc3de80b",
-   "lod1_bytes": 483280,
-   "lod1_v": "522afce89774",
+   "lod1_bytes": 483544,
+   "lod1_v": "dac21d8cf619",
    "style": "clean",
    "stages": [
     [
@@ -705,7 +705,7 @@
     ]
    ],
    "updated": "2026-12-20T04:20:19+09:00",
-   "lod1_updated": "2026-12-20T04:23:16+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H203",
@@ -725,8 +725,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "7a80d38c2806",
-   "lod1_bytes": 521664,
-   "lod1_v": "124b9eff6689",
+   "lod1_bytes": 522352,
+   "lod1_v": "3acdf87d8a23",
    "style": "clean",
    "stages": [
     [
@@ -751,7 +751,7 @@
     ]
    ],
    "updated": "2026-12-20T04:20:19+09:00",
-   "lod1_updated": "2026-12-20T04:23:16+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H204",
@@ -771,8 +771,8 @@
    "bake_status": "n/a",
    "height_m": 37.2,
    "v": "541eac9289b4",
-   "lod1_bytes": 462496,
-   "lod1_v": "5134e9ae3f2c",
+   "lod1_bytes": 462768,
+   "lod1_v": "830b4e9f5cee",
    "style": "clean",
    "stages": [
     [
@@ -797,7 +797,7 @@
     ]
    ],
    "updated": "2026-12-20T04:20:19+09:00",
-   "lod1_updated": "2026-12-20T04:23:16+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H205",
@@ -863,8 +863,8 @@
    "bake_status": "n/a",
    "height_m": 31.3,
    "v": "6fae8ccf96ea",
-   "lod1_bytes": 708656,
-   "lod1_v": "1e07b4bfdefc",
+   "lod1_bytes": 708908,
+   "lod1_v": "e0a3fd636a48",
    "style": "clean",
    "stages": [
     [
@@ -889,7 +889,7 @@
     ]
    ],
    "updated": "2026-12-20T04:24:55+09:00",
-   "lod1_updated": "2026-12-20T04:24:55+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H207",
@@ -909,8 +909,8 @@
    "bake_status": "n/a",
    "height_m": 31.3,
    "v": "fa810471e148",
-   "lod1_bytes": 759232,
-   "lod1_v": "c9b4d70b1192",
+   "lod1_bytes": 759488,
+   "lod1_v": "af4d8dacbd21",
    "style": "clean",
    "stages": [
     [
@@ -935,7 +935,7 @@
     ]
    ],
    "updated": "2026-12-20T04:24:55+09:00",
-   "lod1_updated": "2026-12-20T04:24:55+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H301",
@@ -1001,8 +1001,8 @@
    "bake_status": "n/a",
    "height_m": 36.0,
    "v": "98c768c7b01c",
-   "lod1_bytes": 581708,
-   "lod1_v": "7cb455e4c1ba",
+   "lod1_bytes": 587492,
+   "lod1_v": "577e8eb6af29",
    "style": "clean",
    "stages": [
     [
@@ -1027,7 +1027,7 @@
     ]
    ],
    "updated": "2026-12-20T04:20:19+09:00",
-   "lod1_updated": "2026-12-20T04:23:16+09:00"
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "H401",
@@ -1310,8 +1310,8 @@
    "name": "상동지 동측 소형 부속동",
    "lod0": "modules/POND-SMALL/POND-SMALL.glb",
    "lod1": "modules/POND-SMALL/POND-SMALL.lod1.glb",
-   "bytes": 479644,
-   "triangles": 616,
+   "bytes": 479604,
+   "triangles": 615,
    "translation": [
     197.56,
     108.509,
@@ -1322,9 +1322,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 3.2,
-   "v": "295dc27db1dc",
-   "lod1_bytes": 15588,
-   "lod1_v": "8acec364eb97",
+   "v": "d19bbe21fd5f",
+   "lod1_bytes": 15568,
+   "lod1_v": "cd018b1ba120",
    "style": "clean",
    "stages": [
     [
@@ -1348,8 +1348,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:23:17+09:00",
-   "lod1_updated": "2026-12-20T03:23:17+09:00"
+   "updated": "2026-12-20T04:29:25+09:00",
+   "lod1_updated": "2026-12-20T04:29:25+09:00"
   },
   {
    "id": "R1",
