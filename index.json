@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "550bcbea1f47",
- "generated": "2026-12-20T07:27:21+09:00",
+ "build": "5a0cdcb12a90",
+ "generated": "2026-12-20T08:11:25+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -160,7 +160,7 @@
    "name": "비슬창의융합관",
    "lod0": "modules/E16/E16.glb",
    "lod1": "modules/E16/E16.lod1.glb",
-   "bytes": 1848932,
+   "bytes": 1850192,
    "triangles": 15863,
    "translation": [
     104.36,
@@ -172,7 +172,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 21.1,
-   "v": "69008f07b5ce",
+   "v": "f025082bdff5",
    "lod1_bytes": 373408,
    "lod1_v": "143408702f90",
    "style": "clean",
@@ -198,7 +198,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:57:38+09:00",
+   "updated": "2026-12-20T08:11:25+09:00",
    "lod1_updated": "2026-12-20T04:57:38+09:00"
   },
   {
@@ -817,8 +817,8 @@
    "bake_status": "n/a",
    "height_m": 31.3,
    "v": "37b12b405f45",
-   "lod1_bytes": 923496,
-   "lod1_v": "66c7b8414a18",
+   "lod1_bytes": 924864,
+   "lod1_v": "a054632a2ff3",
    "style": "clean",
    "stages": [
     [
@@ -843,7 +843,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:26:44+09:00"
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H206",
@@ -863,8 +863,8 @@
    "bake_status": "n/a",
    "height_m": 31.3,
    "v": "214f61abfe2d",
-   "lod1_bytes": 963308,
-   "lod1_v": "828bfc21eef4",
+   "lod1_bytes": 963688,
+   "lod1_v": "8b29415b4e94",
    "style": "clean",
    "stages": [
     [
@@ -889,7 +889,7 @@
     ]
    ],
    "updated": "2026-12-20T07:19:12+09:00",
-   "lod1_updated": "2026-12-20T05:26:44+09:00"
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H207",
@@ -909,8 +909,8 @@
    "bake_status": "n/a",
    "height_m": 31.3,
    "v": "4c37924dcd9e",
-   "lod1_bytes": 1003648,
-   "lod1_v": "109236bf6736",
+   "lod1_bytes": 1007904,
+   "lod1_v": "120b61594616",
    "style": "clean",
    "stages": [
     [
@@ -935,7 +935,7 @@
     ]
    ],
    "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T05:26:44+09:00"
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H301",

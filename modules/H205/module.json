@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H205.lod1.glb",
-   "sha256": "66c7b8414a188e260a2b27eb5cc3c4a92c686ba77a78adf19c90c9b1318029d1",
-   "bytes": 923496,
-   "triangles": 34137,
+   "sha256": "a054632a2ff3887b348885cfc3f41e19e63832a7d3e3c065cbb7fae3b58d6b93",
+   "bytes": 924864,
+   "triangles": 34173,
    "materials": 7,
    "textures": 5,
    "images": 5,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 4893 uniquely matching faces with a 256px procedural tile from the detail model. Matched 69 shaft frame triangles, restored 69 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 288 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 474 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored selected exterior frame surfaces from the detailed model after the vent and glass corrections. Restored visible rooftop condenser fan crossbars while preserving the reviewed exterior hull. Removed 28 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
+   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 4893 uniquely matching faces with a 256px procedural tile from the detail model. Matched 69 shaft frame triangles, restored 69 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 288 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 474 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored selected exterior frame surfaces from the detailed model after the vent and glass corrections. Restored visible rooftop condenser fan crossbars while preserving the reviewed exterior hull. Removed 28 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained. Restored 36 exact detail-model triangles on 18 exposed horizontal window transom side surfaces; existing LOD1 tint and geometry preserved.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "37b12b405f459ef352bebb35a50516d6031427daadc9e4d1e3620cd12de78f3a"
   },
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "e56be235fedb6bccc0cab716821b4d897a70bcfd7f5a6898ea855272a85d4410",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T07:22:53+09:00",
+ "exported": "2026-12-20T08:11:25+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
