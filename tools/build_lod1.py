@@ -1,0 +1,274 @@
+"""Rebuild stand-alone, low draw-call far models from the campus GLBs.
+
+Run from the repository root with Blender 4.3 (NumPy + Pillow available):
+    blender -b -P tools/build_lod1.py -- E16 H501
+The source models use a flat node graph, uncompressed triangles and one buffer.
+Do not run this on arbitrary glTF. Update the manifests after inspecting results.
+"""
+import io
+import json
+import struct
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+import bmesh
+import numpy as np
+from mathutils import Quaternion
+from mathutils.bvhtree import BVHTree
+from PIL import Image
+
+# Omit complete trim assemblies only. Keep window openings, glass, jambs,
+# doors, canopies, piloti, plinths, rooftop plant, and building ID signs.
+TRIM = {
+    'o15-panel-joint-white-panel-wall', 'o20-panel-joint', 'o35-roof-panel-joint-e7-metal-roof',
+    'R4L_o21-ne-tower-slit-frame-r4-n-4', 'R4_east_tile_joint', 'R4_west_tile_joint',
+    'R4_o76_balcony_rail', 'R4L_r7-rail', 'R4L_b30-pv-frame', 'R4L_r7-anodized',
+    'window-gasket', 'silver-sash', 'vent-shadow', 'a3-anodized-frame',
+    'o35-ground-mullion', 'o15-pv-frame',
+    'o20-glazed-roof-mullion', 'r7-rail', 'o21c-r3-balcony-rail',
+    'r7-panel-joint', 'o21c-r3-corner-mullion', 'h501-terracotta-joint', 'o16-lobby-mullion',
+}
+KEEP_GLAZING = {'E14', 'E16', 'E7', 'E8', 'R7'}
+
+
+def skip(code, name):
+    if name in TRIM or name.endswith(('-window-guard-rail', '-brick-band-groove')):
+        return True
+    if code.startswith('H') and name in {'frame', 'bronze'}:
+        return True
+    return code in {'E4', 'E5', 'E6'} and name in {'mullion', 'seal'}
+
+
+class Source:
+    def __init__(self, path):
+        raw = path.read_bytes()
+        magic, version, size, length, chunk = struct.unpack_from('<4s3I4s', raw)
+        assert (magic, version, size, chunk) == (b'glTF', 2, len(raw), b'JSON')
+        self.doc = json.loads(raw[20:20+length])
+        self.data = raw[28+length:]
+        assert len(self.doc['buffers']) == 1 and 'uri' not in self.doc['buffers'][0]
+        self.averages = {}
+
+    def accessor(self, index):
+        a = self.doc['accessors'][index]
+        view = self.doc['bufferViews'][a['bufferView']]
+        assert not a.get('sparse')
+        if a.get('normalized'):
+            assert a['componentType'] == 5121 and a['type'] == 'VEC4'
+        dtype = np.dtype({5126: '<f4', 5125: '<u4', 5123: '<u2', 5121: 'u1'}[a['componentType']])
+        n = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4}[a['type']]
+        return np.ndarray((a['count'], n), dtype=dtype, buffer=self.data,
+                          offset=view.get('byteOffset', 0) + a.get('byteOffset', 0),
+                          strides=(view.get('byteStride', n*dtype.itemsize), dtype.itemsize))
+
+    def image(self, texture):
+        image = self.doc['images'][self.doc['textures'][texture]['source']]
+        view = self.doc['bufferViews'][image['bufferView']]
+        start = view.get('byteOffset', 0)
+        return self.data[start:start + view['byteLength']], image['mimeType']
+
+    def mean(self, texture, srgb=False):
+        if (texture, srgb) not in self.averages:
+            pixels = np.asarray(Image.open(io.BytesIO(self.image(texture)[0])).convert('RGB'))
+            # Average radiance, converting sRGB before the reduction.
+            lut = np.arange(256) / 255
+            if srgb:
+                lut = np.where(lut <= .04045, lut/12.92, ((lut+.055)/1.055)**2.4)
+            self.averages[texture, srgb] = np.array([
+                np.bincount(channel.ravel(), minlength=256) @ lut / channel.size
+                for channel in pixels.transpose(2, 0, 1)
+            ])
+        return self.averages[texture, srgb]
+
+    def surfaces(self):
+        for index in self.doc['scenes'][self.doc.get('scene', 0)]['nodes']:
+            node = self.doc['nodes'][index]
+            assert not {'children', 'scale', 'matrix'} & node.keys()
+            x, y, z, w = node.get('rotation', [0, 0, 0, 1])
+            rotation = np.array(Quaternion((w, x, y, z)).to_matrix(), dtype='<f4')
+            for p in self.doc['meshes'][node['mesh']]['primitives']:
+                assert p.get('mode', 4) == 4
+                pos = self.accessor(p['attributes']['POSITION']) @ rotation.T
+                pos += node.get('translation', [0, 0, 0])
+                faces = self.accessor(p['indices']).reshape(-1, 3)
+                yield self.doc['materials'][p['material']], pos, faces, p['attributes']
+
+
+def area(tris):
+    return np.linalg.norm(np.cross(tris[:, 1]-tris[:, 0], tris[:, 2]-tris[:, 0]), axis=1).sum()
+
+
+def planar(tris):
+    """Remove coplanar subdivisions inside a material, never across a seam."""
+    points, indices = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
+    mesh = bmesh.new()
+    try:
+        verts = [mesh.verts.new(p) for p in points]
+        for a, b, c in indices.reshape(-1, 3):
+            if a == b or b == c or c == a:
+                continue
+            try:
+                mesh.faces.new((verts[a], verts[b], verts[c]))
+            except ValueError:  # coincident face; far materials are double-sided
+                continue
+        mesh.normal_update()
+        bmesh.ops.dissolve_limit(mesh, angle_limit=0.0001, verts=list(mesh.verts),
+                                 edges=list(mesh.edges), use_dissolve_boundaries=False)
+        bmesh.ops.triangulate(mesh, faces=[f for f in mesh.faces if len(f.verts) > 3])
+        result = np.array([[tuple(v.co) for v in f.verts] for f in mesh.faces], dtype='<f4')
+        # Discard simplifications that remove area (e.g. a panel behind a duplicate).
+        if len(result) and len(result) < len(tris) and np.isclose(area(result), area(tris), rtol=1e-5):
+            return result
+        return tris
+    finally:
+        mesh.free()
+
+
+class FarModel:
+    def __init__(self, code, src):
+        self.src = src
+        self.code = code
+        self.batches = defaultdict(list)
+        # Test visibility only on closed metal trim. Never cut wall panels
+        # or glazing based on samples. Both sides of flat trim are rendered.
+        self.shell = [s for s in src.surfaces() if not skip(code, s[0]['name'])]
+        triangles = np.vstack([points[faces] for _, points, faces, _ in self.shell])
+        self.tree = BVHTree.FromPolygons(triangles.reshape(-1, 3).tolist(),
+                                         np.arange(triangles.size // 3).reshape(-1, 3).tolist(),
+                                         all_triangles=True)
+        self.data = bytearray()
+        self.doc = dict(asset=dict(version='2.0', generator='DGIST Campus 3D / build_lod1'),
+                        scene=0, scenes=[dict(nodes=[0])], nodes=[dict(name=code, mesh=0)],
+                        meshes=[dict(primitives=[])], materials=[], bufferViews=[], accessors=[])
+
+    def visible_trim(self, tris):
+        # Retain exposed faces on each mullion. Cull returns embedded in glass.
+        cross = np.cross(tris[:, 1]-tris[:, 0], tris[:, 2]-tris[:, 0])
+        lengths = np.linalg.norm(cross, axis=1)
+        normals = cross / np.maximum(lengths[:, None], 1e-12)
+        centers = tris.mean(axis=1)
+        front = centers + normals * .002
+        keep = [i for i in np.flatnonzero(lengths > .003)
+                if self.tree.ray_cast(front[i], normals[i])[0] is None]
+        return tris[keep]
+
+    def add(self, material, pos, faces, attrs):
+        name = material['name']
+        pbr = material['pbrMetallicRoughness']
+        factor = np.array(pbr.get('baseColorFactor', [1]*4)[:3], dtype=float)
+        if 'COLOR_0' in attrs:
+            occlusion = self.src.accessor(attrs['COLOR_0'])
+            assert occlusion.dtype in (np.uint8, np.float32)
+            factor *= occlusion[:, :3].mean(0) / (255 if occlusion.dtype == np.uint8 else 1)
+        metal = pbr.get('metallicFactor', 1.)
+        if 'metallicRoughnessTexture' in pbr:
+            metal *= self.src.mean(pbr['metallicRoughnessTexture']['index'])[2]
+        tex = pbr.get('baseColorTexture', {}).get('index')
+        mask = material.get('alphaMode', 'OPAQUE') != 'OPAQUE'
+        glass = 'metallicRoughnessTexture' in pbr and 'letter' not in name
+        uv = None
+        if tex is not None:
+            if mask or (glass and self.code in KEEP_GLAZING) or 'lettering' in name:
+                uv = self.src.accessor(attrs['TEXCOORD_0'])[faces]
+            else:
+                # PBR base colours are linear, embedded colour tiles are sRGB.
+                factor *= self.src.mean(tex, srgb=True)
+                tex = None
+        tris = pos[faces]
+        if name in {'R4_mullion', 'R4L_b30-pv-module', 'R4L_b30-pv-pergola-beam',
+                    'r7-bay-mullion', 'r7-anodized', 'e8-pressure-cap',
+                    'e8-o363-mullion-cap-aluminium', 'o15-cw-transom-stair-tower',
+                    'o20-mullion-e7-corner-band', 'h501-curtain-wall-aluminium', 'o59-r5-north-mullion-light-grey'}:
+            assert uv is None
+            tris = self.visible_trim(tris)
+        if uv is None and len(tris) >= 40:
+            tris = planar(tris)
+        # Some input seams and tessellated corners collapse to a line.
+        # Remove these before indexing, keeping the UV corners in lockstep.
+        a, b, c = tris.astype(float).transpose(1, 0, 2)
+        keep = np.any(np.cross(b - a, c - a) != 0, axis=1)
+        tris = tris[keep]
+        if uv is not None:
+            uv = uv[keep]
+        if not len(tris):
+            return
+        # Group surfaces by finish and store their RGB values per vertex.
+        key = ('glass' if glass else 'metal' if metal > .4 else 'matte',
+               tex, material.get('alphaCutoff', .5) if mask else None)
+        color = np.clip(np.rint(factor*255), 0, 255)
+        values = [tris.reshape(-1, 3), np.tile(color, (len(tris)*3, 1))]
+        if uv is not None:
+            values.append(uv.reshape(-1, 2))
+        self.batches[key].append(np.hstack(values).astype('<f4'))
+
+    def buffer(self, raw, target=None):
+        views = self.doc['bufferViews']
+        view = dict(buffer=0, byteOffset=len(self.data), byteLength=len(raw))
+        if target:
+            view['target'] = target
+        views.append(view)
+        self.data.extend(raw)
+        self.data.extend(b'\0' * (-len(self.data) % 4))
+        return len(views) - 1
+
+    def attribute(self, a, kind, component=5126, **options):
+        acc = self.doc['accessors']
+        view = self.buffer(a.tobytes(), 34963 if kind == 'SCALAR' else 34962)
+        acc.append(dict(bufferView=view, componentType=component, count=len(a), type=kind, **options))
+        return len(acc)-1
+
+    def write_batch(self, key, arrays):
+        finish, tex, cutoff = key
+        metal, rough = {'glass': (.54, .28), 'metal': (.64, .45), 'matte': (0., .82)}[finish]
+        pbr = dict(metallicFactor=metal, roughnessFactor=rough)
+        base = 'far-' + finish
+        used = {m['name'] for m in self.doc['materials']}
+        name, suffix = base, 2
+        while name in used:
+            name = f'{base}-{suffix}'
+            suffix += 1
+        mat = dict(name=name, doubleSided=True, pbrMetallicRoughness=pbr)
+        if cutoff is not None:
+            mat.update(alphaMode='MASK', alphaCutoff=cutoff)
+        # glTF's flat normals allow welding positions on architectural corners.
+        vertices, faces = np.unique(np.vstack(arrays), axis=0, return_inverse=True)
+        xyz = vertices[:, :3]
+        rgb = np.column_stack((vertices[:, 3:6], np.full(len(xyz), 255))).astype('u1')
+        attrs = dict(POSITION=self.attribute(xyz, 'VEC3', min=xyz.min(0).tolist(), max=xyz.max(0).tolist()),
+                     COLOR_0=self.attribute(rgb, 'VEC4', 5121, normalized=True))
+        if tex is not None:
+            data, mime = self.src.image(tex)
+            images, textures = self.doc.setdefault('images', []), self.doc.setdefault('textures', [])
+            pbr['baseColorTexture'] = dict(index=len(textures))
+            textures.append(dict(source=len(images)))
+            images.append(dict(bufferView=self.buffer(data), mimeType=mime))
+            attrs['TEXCOORD_0'] = self.attribute(vertices[:, 6:8], 'VEC2')
+        wide = len(vertices) > 65535
+        index = self.attribute(faces.ravel().astype('<u4' if wide else '<u2'), 'SCALAR', 5125 if wide else 5123)
+        self.doc['meshes'][0]['primitives'].append(dict(attributes=attrs, indices=index,
+                                                       material=len(self.doc['materials'])))
+        self.doc['materials'].append(mat)
+
+    def save(self, path):
+        for key, arrays in self.batches.items():
+            self.write_batch(key, arrays)
+        self.doc['buffers'] = [dict(byteLength=len(self.data))]
+        header = json.dumps(self.doc, separators=(',', ':')).encode()
+        header += b' ' * (-len(header) % 4)
+        size = 28 + len(header) + len(self.data)
+        path.write_bytes(struct.pack('<4s3I4s', b'glTF', 2, size, len(header), b'JSON') + header
+                         + struct.pack('<I4s', len(self.data), b'BIN\0') + self.data)
+        print(self.code, size, 'bytes', len(self.batches), 'batches', flush=True)
+
+
+if __name__ == '__main__':
+    for code in sys.argv[sys.argv.index('--')+1:]:
+        path = Path('modules') / code / (code + '.glb')
+        dest = path.with_suffix('.lod1.glb')
+        if not dest.exists() or code in {'E1', 'E2', 'E3', 'R1', 'R6'}:
+            raise ValueError(f'No independent far model for {code}')
+        model = FarModel(code, Source(path))
+        for surface in model.shell:
+            model.add(*surface)
+        model.save(dest)

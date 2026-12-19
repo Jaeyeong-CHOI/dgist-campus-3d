@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "R7",
  "code": "R7",
  "name": {
@@ -22,7 +22,7 @@
    "materials": 43,
    "textures": 13,
    "images": 13,
-   "primitives": 38,
+   "primitives": 35,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "a77d4c237e7bc76afbe9ece436534e3e23b412347fee3a17e400ce8e3de3f01a",
-   "bytes": 19980,
-   "triangles": 338,
-   "roundtrip_max_error_m": 1.8310546892053026e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "58dcd6e7c1459d663d3f8fc3f6da67e3ae91cbdee1fe0965eceabf9dc5130fe9",
+   "bytes": 304108,
+   "triangles": 10655,
+   "materials": 4,
+   "textures": 2,
+   "images": 2,
+   "primitives": 4,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -299,7 +308,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T16:59:29+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -320,6 +329,6 @@
    "spandrel": 630.6,
    "stone": 3883.7
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

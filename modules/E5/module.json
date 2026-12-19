@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "E5",
  "code": "E5",
  "name": {
@@ -23,18 +23,27 @@
    "textures": 16,
    "images": 16,
    "primitives": 230,
-   "nodes": 1,
+   "nodes": 193,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": []
   },
   "lod1": {
    "file": "E5.lod1.glb",
-   "sha256": "da76d786b864ecb567a35dace5eaacfa53cfc764388a1b2bd782a3c517db24a7",
-   "bytes": 50428,
-   "triangles": 833,
-   "roundtrip_max_error_m": 1.1596679740932814e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "9952e90f86e35f4a36b210f49c63022054ae94f5e8520258bb0b6fdd916e6d54",
+   "bytes": 420324,
+   "triangles": 23365,
+   "materials": 4,
+   "textures": 1,
+   "images": 1,
+   "primitives": 4,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "12d5309df9f67547449eed3826d57892d37839e2d090b5f6d50ff34dde8426a3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -142,7 +151,7 @@
   "audit": "STATUS/b15-audit.md (strict, 2026-11-26) + b16 facecheck",
   "summary_ko": {
    "매스": "미통과/근거 부족",
-   "주요 입면(창)": "통과",
+   "주요 입면(창)": "미통과/근거 부족",
    "전 면 디테일": "미통과/근거 부족",
    "색 ΔE≤8": "미통과/근거 부족",
    "★ 종합": "미통과/근거 부족"
@@ -237,7 +246,7 @@
    "basis": "photo-informed candidate; independent review + parent adoption required before registration"
   }
  },
- "exported": "2026-11-27T17:59:50+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -258,6 +267,6 @@
    "spandrel": 157.3,
    "stone": 4089.7
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

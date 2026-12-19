@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "R1",
  "code": "R1",
  "name": {
@@ -22,7 +22,7 @@
    "materials": 67,
    "textures": 15,
    "images": 15,
-   "primitives": 78,
+   "primitives": 65,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -288,7 +288,7 @@
   "license_class": "A",
   "license_class_ko": "재배포 가능(출처 표시)"
  },
- "exported": "2026-11-27T19:12:51+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

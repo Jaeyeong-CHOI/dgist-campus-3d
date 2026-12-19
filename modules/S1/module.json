@@ -1,6 +1,6 @@
 {
  "spec": "dgist-campus-module/0",
- "module_version": "0.1.1",
+ "module_version": "0.1.5",
  "id": "S1",
  "code": "S1",
  "name": {
@@ -16,13 +16,13 @@
  "files": {
   "lod0": {
    "file": "S1.glb",
-   "sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
-   "bytes": 2114640,
-   "triangles": 24052,
+   "sha256": "ce32b056185676b0178b29554b0d9ea4d478091a22f27c906f46c7406782429f",
+   "bytes": 2112496,
+   "triangles": 23998,
    "materials": 44,
    "textures": 18,
    "images": 18,
-   "primitives": 70,
+   "primitives": 46,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
@@ -30,11 +30,20 @@
   },
   "lod1": {
    "file": "S1.lod1.glb",
-   "sha256": "febce67c8e7d76670b68ee24bfb399aedc52d4eef6c4a7ee4cf081ed00071489",
-   "bytes": 255448,
-   "triangles": 6015,
-   "roundtrip_max_error_m": 1.8310546465727384e-06,
-   "source_note": "far-field LOD from city/terrain layer"
+   "sha256": "48e80f67bfe0a744dfbcf78b2285e9a38c36ec81fa530e35dd69e72ab01d2f45",
+   "bytes": 457140,
+   "triangles": 20649,
+   "materials": 4,
+   "textures": 1,
+   "images": 1,
+   "primitives": 4,
+   "nodes": 1,
+   "external_uris": [],
+   "extensionsUsed": [],
+   "extensionsRequired": [],
+   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "generator": "tools/build_lod1.py",
+   "source_sha256": "ce32b056185676b0178b29554b0d9ea4d478091a22f27c906f46c7406782429f"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -293,9 +302,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-11-27T17:18:37+09:00",
+ "exported": "2026-12-19T20:29:11+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -318,6 +329,6 @@
    "terracotta": 130.8,
    "wood": 166.9
   },
-  "lod1_note": "LOD1 (far) = same geometry as the baked far model, clean palette colours (campus/clean/lod1)"
+  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
  }
 }

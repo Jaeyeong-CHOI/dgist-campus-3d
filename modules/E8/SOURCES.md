@@ -14,3 +14,7 @@
 | DGIST 공식 사이버투어(사진·VR) | DGIST 저작물 — 이용 허락 미확인 | 참조만(산출물에 원화소 미포함) | https://www.dgist.ac.kr/cyber/tour/json/data.json |
 
 형상: 건축물대장 높이·OSM 윤곽(ODbL)·드론 3DGS DSM 정합. 세부(창·옥탑)는 공개 사진 육안 추정.
+
+## v0.1.5
+
+[캠퍼스 전경 사진](https://www.asiaresearchnews.com/sites/default/files/articles_images/2%20DGIST%20Campus_0.JPG)은 유리벽 외관 대조에만 썼습니다. 사진 화소는 포함하지 않았습니다. 북측 가로 창틀을 이은 위치와 유리의 층별 띠 높이는 기존 모델의 부재 끝점과 층 간격을 기준으로 정했습니다. 실제 치수와의 대조는 남아 있습니다.

@@ -11,23 +11,24 @@
 
 ## 2. 폴더 구조
 ```
-modules-v0/
+modules/
   index.json            전체 목록(동 id, 경로, SHA256, 배치 변환, 경위도, 라이선스 분류, 품질 단계 수)
   README.md  SPEC.md  LICENSE.md
   checks.json           내보내기 검사(왕복 위치 오차, 뷰어 경계 일치, 개인 문자열 검사, 정리된 extras)
   <ID>/
     <ID>.glb            LOD0 (상세, 굽기 텍스처 내장)
-    <ID>.lod1.glb       LOD1 (원거리 단순 매스, 있을 때)
+    <ID>.lod1.glb       LOD1 (원거리 모델, 있을 때)
     module.json         메타데이터(아래 4절)
     SOURCES.md          출처·라이선스 표
     preview.jpg         단독 렌더(800×600, 다른 동·지형 없이 이 GLB만 로드, 경계 상자 전체가 화면 안)
-  layers/grounds/<ID>.grounds.glb   건물 밖 발치 요소(연석·입구 포장 등). 같은 로컬 원점·배치 행렬. 선택 사항
+grounds/building-aprons/<ID>.glb   건물 밖 발치 요소(연석·입구 포장 등). 캠퍼스 좌표. 선택 사항
 ```
 ID는 캠퍼스 동 코드(`E1`…`E16`, `R1`…`R7`, `H101`…`H501`, `S1`, `GUEST`, `POND-SMALL`). 대문자·숫자·하이픈.
 
 ## 3. 좌표 규약
 - 단위 m, 오른손 좌표, glTF 기본 축: **+X 동, +Y 위, +Z 남**(북 = −Z).
 - **로컬 원점**: 동 윤곽 중심(캠퍼스 metadata `center_enu`, mm 반올림)의 수평 위치 + 기준 표고.
+  E1 등 `placement_translation`이 0인 모듈은 캠퍼스 좌표를 그대로 사용한다.
   기준 표고 = metadata `base_height_m`(EGM2008 정표고) + 해당 동에 적용된 지형 재정합 이동량(`b9_z_shift_m`, H동 16동만).
   기단·지하 스커트는 원점 아래로 내려갈 수 있다(module.json `frame.bbox_local`의 최소 Y).
 - **캠퍼스 배치**: 회전·축척 없는 평행이동 1개. `module.json.frame.placement_matrix_colmajor`(glTF 노드 `matrix`와 같은 열 우선 4×4)를 노드에 넣으면 캠퍼스 공용 좌표(원점 128.4570E 35.7062N, Y = EGM2008 표고)에 정확히 놓인다.
@@ -55,7 +56,7 @@ v0의 판정 출처는 STATUS/b15-audit.md(엄격 판정)와 b16 면 체크. 모
 
 ## 5. LOD
 - LOD0: 상세 모델(창·멀리언·옥탑·사인 형상, 굽기 텍스처 TEXCOORD_1). 권장 표시 거리 ≤ 850 m.
-- LOD1: 원거리 단순 매스(수백 삼각형). 850 m~6.5 km.
+- LOD1은 원거리·가벼운 모드용입니다. v0.1.5부터 상세 모델의 창과 지붕 등을 유지하고 재질을 묶은 파일을 사용합니다. 별도 파일이 없으면 상세 모델을 씁니다.
 - 두 LOD는 같은 로컬 원점을 쓴다.
 
 ## 6. 재질 이름 규칙
@@ -64,7 +65,7 @@ v0의 판정 출처는 STATUS/b15-audit.md(엄격 판정)와 b16 면 체크. 모
 - 한 GLB 안에서 이름은 유일(중복 시 `-2`). 내보내기 도구가 원래 이름(`stonePanel · R7` 등)을 자동 변환한다.
 
 ## 6-1. 뷰어 전용 효과
-모듈은 glTF 표준 재질만으로 완결된다. E8 유리는 거칠기 ≤0.31을 재질에 넣었고, 참고 뷰어의 환경 반사 세기 1.35·프레넬 셰이더는 `module_parts.optional_viewer_effects`에 설명만 둔다(없어도 표시에 문제 없음).
+모듈은 glTF 표준 재질만으로 완결된다. E8 상세 모델의 유리 거칠기와 금속성은 `metallicRoughnessTexture`에서 읽는다. 이전 뷰어의 전용 셰이더 없이도 표시할 수 있다.
 
 ## 7. 허용 glTF 기능
 glTF 2.0 + `KHR_materials_clearcoat`, `KHR_materials_specular`, `KHR_materials_ior`(모두 선택 확장 — 미지원 렌더러에서도 열림). 텍스처 JPEG/PNG 내장. Draco·Meshopt 압축은 v0에서 사용하지 않음.
