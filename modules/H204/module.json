@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H204.lod1.glb",
-   "sha256": "40ae4513e29e4a8086a75640bd75829c33bfc001babd424a1bf39976165ad5ec",
-   "bytes": 302876,
-   "triangles": 15458,
+   "sha256": "1d7d7afc12d5d60e2a7ba14e88abc0339da6fe40849298f199d1130a8ddb3b05",
+   "bytes": 360576,
+   "triangles": 17618,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Unchanged far model. The corrected detailed frame or glazing attributes are not present in this representation.",
+   "source_note": "Restored selected window divider seals, rooftop vents and selected frame faces. Preserve manually reviewed trim and existing colours when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "fb1013daddad1b17e777662acec4db0b0f3c0d4a9b54797d072aebd1dd5732de"
   },
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "dac4a2b1de204a0a51a9fe031dfac1ee8c18f94965c2dc9ecee60104fa078cb9",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T01:23:05+09:00",
+ "exported": "2026-12-20T03:19:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H205.lod1.glb",
-   "sha256": "ef89a08117b9896a868e607a03d68ee20aaab45d5a2c73688c22ba511fd8e7a3",
-   "bytes": 515784,
-   "triangles": 25129,
+   "sha256": "1ff288e7d6a0e0796455ecd036bccd396e97d4b5bf1a6bf75dce52813e8d49a9",
+   "bytes": 564444,
+   "triangles": 26983,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
+   "source_note": "Restored selected window divider seals. Preserve manually reviewed trim and existing colours when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "628b62362ab828e997426f749f5ece6b790595fd003261bcbffa4c6fc7a26f48"
   },
@@ -288,7 +288,7 @@
   "v015_base_lod0_sha256": "e56be235fedb6bccc0cab716821b4d897a70bcfd7f5a6898ea855272a85d4410",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:19:53+09:00",
+ "exported": "2026-12-20T03:19:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

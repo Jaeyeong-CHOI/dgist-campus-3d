@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H401.lod1.glb",
-   "sha256": "e5fc9af9432c8b4304d9c950c4a47ee816f314b477953a59844ee22147714bec",
-   "bytes": 304252,
-   "triangles": 14824,
+   "sha256": "fb8531c2269b1f6f61d8f14be5864dfe2a1e8e8bda3aa5d359c10685e7366fc4",
+   "bytes": 425540,
+   "triangles": 18708,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "7de688c00807fec69ad98dffad8c359b9b083ac7a8db500a7133282a5ebd7ad5"
   },
@@ -308,7 +308,7 @@
   "v015_base_lod0_sha256": "9f3920cf8812049df3eaeaa5e00a971752662b47741602a1ca98d4e06b9df904",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:19:53+09:00",
+ "exported": "2026-12-20T03:19:34+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
