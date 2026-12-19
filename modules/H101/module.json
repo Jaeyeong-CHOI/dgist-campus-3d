@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "H101.glb",
-   "sha256": "f169f11239e2012bc6301e726c092a3400b92ae53a1b8c6fa5bb7ab72312840e",
+   "sha256": "fa910c31eae35378dc270373164a1847488e13cde8d53d5829c62471d12ad415",
    "bytes": 1768048,
    "triangles": 18455,
    "materials": 29,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H101.lod1.glb",
-   "sha256": "94054495027586e7474b3c2acc1bf99b09371ef1db98fda85fd1742d4f61af30",
+   "sha256": "f1faff3b3d9c4bc9e8ddd094d070ff8e76d658126fc5c7bb8e72aec7b984609d",
    "bytes": 292004,
    "triangles": 13992,
    "materials": 4,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Retained the previous planar triangulation and removed repeated, same-winding index triples after welding. The detailed source lost exact duplicates only.",
+   "source_note": "Reoriented inward triangles on closed parts. The existing geometry and vertex colours are unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "f169f11239e2012bc6301e726c092a3400b92ae53a1b8c6fa5bb7ab72312840e"
+   "source_sha256": "fa910c31eae35378dc270373164a1847488e13cde8d53d5829c62471d12ad415"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -304,7 +304,7 @@
   "v015_base_lod0_sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T23:17:18+09:00",
+ "exported": "2026-12-20T01:23:05+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -326,6 +326,6 @@
    "roof": 835.8,
    "roofmetal": 84.7
   },
-  "lod1_note": "Existing tools/build_lod1.py output with identical oriented triangles deduplicated. Material statistics refer to the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "454920073f50",
- "generated": "2026-12-20T01:21:18+09:00",
+ "build": "db0434c2363d",
+ "generated": "2026-12-20T01:23:05+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -586,9 +586,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 10.1,
-   "v": "f169f11239e2",
+   "v": "fa910c31eae3",
    "lod1_bytes": 292004,
-   "lod1_v": "940544950275",
+   "lod1_v": "f1faff3b3d9c",
    "style": "clean",
    "stages": [
     [
@@ -612,8 +612,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T01:23:05+09:00",
+   "lod1_updated": "2026-12-20T01:23:05+09:00"
   },
   {
    "id": "H201",
@@ -666,7 +666,7 @@
    "name": "학생생활관 H202",
    "lod0": "modules/H202/H202.glb",
    "lod1": "modules/H202/H202.lod1.glb",
-   "bytes": 2648348,
+   "bytes": 2779600,
    "triangles": 35079,
    "translation": [
     467.54,
@@ -678,7 +678,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "d8982fb70483",
+   "v": "ec8baa3b22fe",
    "lod1_bytes": 315628,
    "lod1_v": "6a35bf72b37a",
    "style": "clean",
@@ -704,7 +704,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
+   "updated": "2026-12-20T01:23:05+09:00",
    "lod1_updated": "2026-12-19T23:17:18+09:00"
   },
   {
@@ -712,7 +712,7 @@
    "name": "학생생활관 H203",
    "lod0": "modules/H203/H203.glb",
    "lod1": "modules/H203/H203.lod1.glb",
-   "bytes": 2686504,
+   "bytes": 2806648,
    "triangles": 35222,
    "translation": [
     470.0,
@@ -724,7 +724,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "e50e78c03dcd",
+   "v": "249f98a94afb",
    "lod1_bytes": 333552,
    "lod1_v": "f7bffefb2151",
    "style": "clean",
@@ -750,7 +750,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
+   "updated": "2026-12-20T01:23:05+09:00",
    "lod1_updated": "2026-12-19T23:17:18+09:00"
   },
   {
@@ -758,7 +758,7 @@
    "name": "학생생활관 H204",
    "lod0": "modules/H204/H204.glb",
    "lod1": "modules/H204/H204.lod1.glb",
-   "bytes": 2588384,
+   "bytes": 2678980,
    "triangles": 33726,
    "translation": [
     419.23,
@@ -770,7 +770,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "01124c506904",
+   "v": "fb1013daddad",
    "lod1_bytes": 302876,
    "lod1_v": "40ae4513e29e",
    "style": "clean",
@@ -796,7 +796,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
+   "updated": "2026-12-20T01:23:05+09:00",
    "lod1_updated": "2026-12-19T23:17:18+09:00"
   },
   {
@@ -1276,9 +1276,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.08,
-   "v": "b48f279326de",
+   "v": "17e672382b99",
    "lod1_bytes": 382948,
-   "lod1_v": "9cc1a3a7d139",
+   "lod1_v": "cc5fbb79a5f3",
    "style": "clean",
    "stages": [
     [
@@ -1302,8 +1302,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
-   "lod1_updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T01:23:05+09:00",
+   "lod1_updated": "2026-12-20T01:23:05+09:00"
   },
   {
    "id": "POND-SMALL",
@@ -1356,8 +1356,8 @@
    "name": "연구행정동",
    "lod0": "modules/R1/R1.glb",
    "lod1": null,
-   "bytes": 2261784,
-   "triangles": 28519,
+   "bytes": 2259492,
+   "triangles": 28461,
    "translation": [
     28.65,
     73.104,
@@ -1368,7 +1368,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.2,
-   "v": "44f12a65396f",
+   "v": "67f293306ccd",
    "style": "clean",
    "stages": [
     [
@@ -1392,7 +1392,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00"
+   "updated": "2026-12-20T01:23:05+09:00"
   },
   {
    "id": "R2",
@@ -1675,7 +1675,7 @@
    "name": "종합체육관",
    "lod0": "modules/S1/S1.glb",
    "lod1": "modules/S1/S1.lod1.glb",
-   "bytes": 2112276,
+   "bytes": 2112996,
    "triangles": 23961,
    "translation": [
     229.22,
@@ -1687,7 +1687,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 17.4,
-   "v": "c597602d6988",
+   "v": "92bbad080c5c",
    "lod1_bytes": 456892,
    "lod1_v": "9a1dab6c72ed",
    "style": "clean",
@@ -1713,7 +1713,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T23:17:18+09:00",
+   "updated": "2026-12-20T01:23:05+09:00",
    "lod1_updated": "2026-12-19T23:17:18+09:00"
   }
  ],

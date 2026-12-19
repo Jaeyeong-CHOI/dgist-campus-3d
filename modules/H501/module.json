@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "b48f279326deeee357b306981f45fa447108ec339e41cab965a699d0d3c48489",
+   "sha256": "17e672382b99db4a1f8f2a63dc4f67d4aca816f883eb627a0be554e9a289cd30",
    "bytes": 2255916,
    "triangles": 29143,
    "materials": 50,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "9cc1a3a7d139fe04171ca640c13d45ae15b2eae02a000cb24fd1dbc087a2689e",
+   "sha256": "cc5fbb79a5f3afdbb278993c006e8fd4140b561f53f0ba2a5de3998ace6eb060",
    "bytes": 382948,
    "triangles": 18265,
    "materials": 6,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Retained the previous planar triangulation and removed repeated, same-winding index triples after welding. The detailed source lost exact duplicates only.",
+   "source_note": "Reoriented inward triangles on closed parts. The existing geometry and vertex colours are unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "b48f279326deeee357b306981f45fa447108ec339e41cab965a699d0d3c48489"
+   "source_sha256": "17e672382b99db4a1f8f2a63dc4f67d4aca816f883eb627a0be554e9a289cd30"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T23:17:18+09:00",
+ "exported": "2026-12-20T01:23:05+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -240,6 +240,6 @@
    "spandrel": 29.8,
    "terracotta": 3666.6
   },
-  "lod1_note": "Existing tools/build_lod1.py output with identical oriented triangles deduplicated. Material statistics refer to the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }
