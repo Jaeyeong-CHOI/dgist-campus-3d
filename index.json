@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "5e70bcc663a6",
- "generated": "2026-12-20T07:21:13+09:00",
+ "build": "2c87a00f8329",
+ "generated": "2026-12-20T07:22:13+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -1277,8 +1277,8 @@
    "bake_status": "n/a",
    "height_m": 37.08,
    "v": "e80675ff2655",
-   "lod1_bytes": 484200,
-   "lod1_v": "422d69d2a647",
+   "lod1_bytes": 535564,
+   "lod1_v": "f39e316a5b29",
    "style": "clean",
    "stages": [
     [
@@ -1303,7 +1303,7 @@
     ]
    ],
    "updated": "2026-12-20T05:01:30+09:00",
-   "lod1_updated": "2026-12-20T05:19:50+09:00"
+   "lod1_updated": "2026-12-20T07:22:13+09:00"
   },
   {
    "id": "POND-SMALL",

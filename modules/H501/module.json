@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "422d69d2a647d9e01c67bb424f8c48dbe89830432e7b270e664dc6f85e919039",
-   "bytes": 484200,
-   "triangles": 21000,
+   "sha256": "f39e316a5b2963e95bf68f268a4425af1094c8a15b4a6f906f4f9a3963d53c0d",
+   "bytes": 535564,
+   "triangles": 22681,
    "materials": 7,
    "textures": 6,
    "images": 6,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model. Restored 58 exposed lower-storey metal-frame faces and nine aluminium floor-band faces from LOD0. Buried lobby geometry remains unchanged.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model. Restored 58 exposed lower-storey metal-frame faces and nine aluminium floor-band faces from LOD0. Buried lobby geometry remains unchanged. Restored horizontal terracotta joint fragments clipped from the current detail model on five front wall strips. Official exterior photograph supports horizontal divisions; individual dimensions derive from detail model only. Placement, heights, materials, and audit verdict unchanged.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07"
   },
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:19:50+09:00",
+ "exported": "2026-12-20T07:22:13+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
