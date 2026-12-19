@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "a24fca649d726b28c4bf5a9ae68b2cdc1cda79d68d58ce47a07f1d60b5de1ee1",
-   "bytes": 349600,
-   "triangles": 20748,
+   "sha256": "ff1c056e802edc293cf135dd9a443289ca060c214a1b49a467e061a7a3c5f4c6",
+   "bytes": 347568,
+   "triangles": 20410,
    "materials": 2,
    "textures": 0,
    "images": 0,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Removed only same-winding triangles repeating the same three vertex indices within one primitive.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
   },
@@ -328,7 +328,7 @@
   "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T03:14:21+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -350,6 +350,6 @@
    "roof": 1450.2,
    "spandrel": 291.3
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

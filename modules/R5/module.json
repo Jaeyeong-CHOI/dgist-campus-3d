@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R5.lod1.glb",
-   "sha256": "0e78f0ede792f4b10bb539fbd53da5d1c912ceecb93a4f903cf1ec1b8020374a",
-   "bytes": 364152,
-   "triangles": 17730,
+   "sha256": "1c839806f34638ba3e9d64969c50c5a6fdda2326bae9a4f71cf4d0d17a53c84f",
+   "bytes": 389552,
+   "triangles": 19406,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Added 129 externally visible front faces of window frames from the detailed model after visibility filtering. Preserve this manual adjustment when rebuilding.",
+   "source_note": "Restored perimeter rails. Keep the 129 manually reviewed window faces when rebuilding.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "4ba2d682c82247625dc72bab98f9d2814c8f4c4fe507d2d56b7f2525c9d7cb1f"
   },
@@ -470,7 +470,7 @@
   "v015_base_lod0_sha256": "b26f25e5114ff59ecd5f0d9cf0eca3c590adde8decd4f9da11277532dc841846",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:26:48+09:00",
+ "exported": "2026-12-20T03:14:21+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

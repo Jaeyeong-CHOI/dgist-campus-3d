@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R3.lod1.glb",
-   "sha256": "5f120d5c9ae03415f4d4fd7ad8ed5cd8b4c0e3262185fa1e915000fb5147dcaa",
-   "bytes": 481940,
-   "triangles": 22123,
+   "sha256": "438e01c4082205042eb3c3a269514a6de056c745f890d8b226b519c6def74b7b",
+   "bytes": 598232,
+   "triangles": 28758,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
+   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "dcc45815be16b123c39620cc26f24f50cb7111edf2df97d7eab5fa8840e332ff"
   },
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:19:53+09:00",
+ "exported": "2026-12-20T03:14:21+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

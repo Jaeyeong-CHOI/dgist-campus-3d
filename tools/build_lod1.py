@@ -196,6 +196,15 @@ class FarModel(GlbWriter):
         self.tree = BVHTree.FromPolygons(triangles.reshape(-1, 3).tolist(),
                                          np.arange(triangles.size // 3).reshape(-1, 3).tolist(),
                                          all_triangles=True)
+        # Restore secondary trim after the visibility tree is complete.
+        # Including it in the tree would hide previously exposed window frames.
+        extra = set()
+        if code in {'R2', 'R3', 'R5', 'R7', 'S1'}:
+            extra.add('r7-rail')
+        if code == 'R3':
+            extra.update({'o21c-r3-corner-mullion', 'o21c-r3-balcony-rail'})
+        if extra:
+            self.shell.extend(s for s in src.surfaces() if s[0]['name'] in extra)
         super().__init__(code, dict(
             asset=dict(version='2.0', generator='DGIST Campus 3D / build_lod1'),
             scene=0, scenes=[dict(nodes=[0])], nodes=[dict(name=code, mesh=0)],
@@ -252,7 +261,18 @@ class FarModel(GlbWriter):
                 tris = self.visible_trim(tris, distance=2.0)
             elif (self.code, name) != ('R7', 'r7-anodized'):
                 tris = self.visible_trim(tris)
-        if uv is None and len(tris) >= 40:
+        if name == 'r7-rail' and self.code == 'R7':
+            # This roof post ends on a coincident cap in the roof metal.
+            center = tris.mean(axis=1)
+            on_cap = np.all(np.abs(tris[:, :, 1] - 26.) < .0001, axis=1)
+            near_post = np.linalg.norm(center[:, [0, 2]] - [-21.202, -8.975], axis=1) < .05
+            tris = tris[~(on_cap & near_post)]
+        if name == 'r7-rail' and self.code == 'S1':
+            # Two opposite-winding copies share the same double-sided finish.
+            _, ids = np.unique(tris.reshape(-1, 3), axis=0, return_inverse=True)
+            _, keep = np.unique(np.sort(ids.reshape(-1, 3), axis=1), axis=0, return_index=True)
+            tris = tris[np.sort(keep)]
+        if uv is None and len(tris) >= 40 and name != 'r7-rail':
             tris = planar(tris)
         # Some input seams and tessellated corners collapse to a line.
         # Remove these before indexing, keeping the UV corners in lockstep.

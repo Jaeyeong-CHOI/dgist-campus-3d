@@ -102,7 +102,7 @@ def inspect_glb(path):
             if generated or path.name in CHECK_NONZERO_AREA:
                 a, b, c = pos[index.reshape(-1, 3)].astype(float).transpose(1, 0, 2)
                 assert np.any(np.cross(b - a, c - a) != 0, axis=1).all(), path
-            if path.name.split('.')[0] in CHECK_ORIENTED_COPIES:
+            if path.name.split('.')[0] in CHECK_ORIENTED_COPIES or path.name == 'R4.lod1.glb':
                 faces = index.reshape(-1, 3)
                 a, b, c = pos[faces].astype(float).transpose(1, 0, 2)
                 faces = faces[np.any(np.cross(b - a, c - a) != 0, axis=1)]

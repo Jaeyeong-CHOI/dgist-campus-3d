@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "S1.lod1.glb",
-   "sha256": "9a1dab6c72ed02b8a3484de4a6a883ea3067577daffb93fb67bd916d2427c587",
-   "bytes": 456892,
-   "triangles": 20608,
+   "sha256": "61b2e66cc79a7cd3533475354b0ba52aa1f70723d87bdaa8d3b8915f72907808",
+   "bytes": 491624,
+   "triangles": 22609,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,7 +41,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
+   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face.",
    "generator": "tools/build_lod1.py",
    "source_sha256": "c804464a8c24fffab54902bf770a926f65ddf7ff0b2a67b68cc743d07f6a8b4a"
   },
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:20:56+09:00",
+ "exported": "2026-12-20T03:14:21+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
