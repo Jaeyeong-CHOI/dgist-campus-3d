@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E7.glb",
-   "sha256": "e6e946a9d51f4ca7502851545c8f9a5549de77260d95dd9ab621c80b50575426",
-   "bytes": 3758092,
-   "triangles": 63149,
+   "sha256": "9434cdc117529f157ba75ef74118736b3719aa53618f87b84e43b224b3eb5d45",
+   "bytes": 3748996,
+   "triangles": 62755,
    "materials": 44,
    "textures": 14,
    "images": 14,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E7.lod1.glb",
-   "sha256": "78d3ed64281c7c79a61e922d3a8e38cb5af1c75b38e2d468514d035bfcda9b3b",
-   "bytes": 920132,
-   "triangles": 42841,
+   "sha256": "1f15e875eb59e4d1ef622bfcbbd1ed12fe124f2e613977422c6441ca51648e13",
+   "bytes": 918000,
+   "triangles": 42531,
    "materials": 4,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Skylight UVs corrected in both levels. Original far triangulation retained.",
+   "source_note": "Existing far triangulation retained except for fully covered horizontal soffit faces, verified within each vertex colour.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "e6e946a9d51f4ca7502851545c8f9a5549de77260d95dd9ab621c80b50575426"
+   "source_sha256": "9434cdc117529f157ba75ef74118736b3719aa53618f87b84e43b224b3eb5d45"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -290,7 +290,7 @@
   "v015_base_lod0_sha256": "b1fe732f4539fd8a91c6031e7eebb639fa69bedb8904272da4b78a1419262d5c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T00:22:04+09:00",
+ "exported": "2026-12-20T01:21:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
