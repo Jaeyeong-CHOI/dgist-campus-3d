@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "d4014a20688a39f0920791e27552276cec8a3551bfd5025e74de47301e42f2e5",
-   "bytes": 2045164,
-   "triangles": 15271,
+   "sha256": "101afc67a74bdf3485f212384112e004ea9e86727c0912d05db013213ba3016a",
+   "bytes": 1976128,
+   "triangles": 13639,
    "materials": 43,
    "textures": 13,
    "images": 13,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Canopy edge UVs updated in both levels.",
+   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d4014a20688a39f0920791e27552276cec8a3551bfd5025e74de47301e42f2e5"
+   "source_sha256": "101afc67a74bdf3485f212384112e004ea9e86727c0912d05db013213ba3016a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -310,7 +310,7 @@
   "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T00:22:04+09:00",
+ "exported": "2026-12-20T02:20:56+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

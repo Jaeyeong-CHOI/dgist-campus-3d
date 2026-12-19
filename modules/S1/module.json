@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "S1.glb",
-   "sha256": "8e3bff8653a40715a5aab3d39ed71d0447f004b60b71a40baaf0c8eea40caed7",
-   "bytes": 2114184,
-   "triangles": 23961,
+   "sha256": "c804464a8c24fffab54902bf770a926f65ddf7ff0b2a67b68cc743d07f6a8b4a",
+   "bytes": 2102020,
+   "triangles": 23073,
    "materials": 44,
    "textures": 18,
    "images": 18,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far model unchanged. Corrections affect only detailed shading attributes.",
+   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "8e3bff8653a40715a5aab3d39ed71d0447f004b60b71a40baaf0c8eea40caed7"
+   "source_sha256": "c804464a8c24fffab54902bf770a926f65ddf7ff0b2a67b68cc743d07f6a8b4a"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T02:19:53+09:00",
+ "exported": "2026-12-20T02:20:56+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

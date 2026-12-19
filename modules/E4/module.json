@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E4.glb",
-   "sha256": "2d8d5d6e58e472bcfbb2815c7665c8cbad169209f2e4371ef97041157f45bdbe",
-   "bytes": 4143284,
-   "triangles": 42564,
+   "sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d",
+   "bytes": 4129368,
+   "triangles": 42428,
    "materials": 43,
    "textures": 16,
    "images": 16,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Existing far triangulation retained except for fully covered horizontal soffit faces, verified within each vertex colour. The rear of the window frames now meets the existing glass.",
+   "source_note": "Far model unchanged. Only zero-area triangles and unused vertices were discarded in the detailed model.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "2d8d5d6e58e472bcfbb2815c7665c8cbad169209f2e4371ef97041157f45bdbe"
+   "source_sha256": "1d927a18558c4ced4f34d4abd5160a2ab0a1c9ca65918602a5538db9ff17463d"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -266,7 +266,7 @@
   "v015_base_lod0_sha256": "1f58c3930f67b238fde8a51ef7c82e1af3a0992c9418257e3e7e7118487c16ea",
   "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-20T01:21:18+09:00",
+ "exported": "2026-12-20T02:20:56+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

@@ -34,7 +34,15 @@ RESOLVED_REPEATED_FACES = {
 # fascia, and the repeated-index cleanup in E5, from silently regressing.
 EXPECTED_MATERIAL_FACE_COUNTS = {
     'E5.glb': {'steel': 35},
-    'E6.glb': {'white': 272},
+    'E6.glb': {'white': 216},
+}
+
+
+# The cleaned detail files and generated LODs must contain only triangles
+# with nonzero area. Other legacy detail files are still being reviewed.
+CHECK_NONZERO_AREA = {
+    'E3.glb', 'E4.glb', 'E5.glb', 'E6.glb', 'E7.glb', 'E8.glb',
+    'E16.glb', 'R7.glb', 'S1.glb', 'POND-SMALL.glb',
 }
 
 
@@ -91,7 +99,7 @@ def inspect_glb(path):
             assert all(len(arrays[a]) == len(pos) for a in p['attributes'].values()), path
             index = arrays[p['indices']]
             assert index.dtype.kind == 'u' and index.max() < len(pos) and len(index) % 3 == 0, path
-            if generated:
+            if generated or path.name in CHECK_NONZERO_AREA:
                 a, b, c = pos[index.reshape(-1, 3)].astype(float).transpose(1, 0, 2)
                 assert np.any(np.cross(b - a, c - a) != 0, axis=1).all(), path
             if path.name.split('.')[0] in CHECK_ORIENTED_COPIES:
