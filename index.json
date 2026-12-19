@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "5a330c8b45d2",
- "generated": "2026-12-20T04:23:16+09:00",
+ "build": "6f09040c98b8",
+ "generated": "2026-12-20T04:24:04+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -172,7 +172,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 21.1,
-   "v": "7fe5304ad6fe",
+   "v": "44cb6ead13fb",
    "lod1_bytes": 373408,
    "lod1_v": "c7c60f24e6e3",
    "style": "clean",
@@ -198,7 +198,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:26:48+09:00",
+   "updated": "2026-12-20T04:24:04+09:00",
    "lod1_updated": "2026-12-20T03:17:59+09:00"
   },
   {
@@ -495,8 +495,8 @@
    "bake_status": "n/a",
    "height_m": 25.39,
    "v": "241872c7fa9d",
-   "lod1_bytes": 743180,
-   "lod1_v": "feae8450f15f",
+   "lod1_bytes": 751888,
+   "lod1_v": "b05aecd7e25c",
    "style": "clean",
    "stages": [
     [
@@ -521,15 +521,15 @@
     ]
    ],
    "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T03:17:59+09:00"
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "GUEST",
    "name": "영빈관",
    "lod0": "modules/GUEST/GUEST.glb",
    "lod1": "modules/GUEST/GUEST.lod1.glb",
-   "bytes": 1483528,
-   "triangles": 6015,
+   "bytes": 1477612,
+   "triangles": 5917,
    "translation": [
     -145.26,
     95.14,
@@ -540,9 +540,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 8.12,
-   "v": "6545bf540df5",
-   "lod1_bytes": 115488,
-   "lod1_v": "437bc1a6a252",
+   "v": "37deb1d96d08",
+   "lod1_bytes": 114004,
+   "lod1_v": "7aeb55861890",
    "style": "clean",
    "stages": [
     [
@@ -566,8 +566,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T03:23:17+09:00",
-   "lod1_updated": "2026-12-20T02:24:09+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "H101",
@@ -1402,8 +1402,8 @@
    "name": "나노바이오연구동",
    "lod0": "modules/R2/R2.glb",
    "lod1": "modules/R2/R2.lod1.glb",
-   "bytes": 3395284,
-   "triangles": 36860,
+   "bytes": 3406212,
+   "triangles": 37000,
    "translation": [
     -66.21,
     74.104,
@@ -1414,9 +1414,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.1,
-   "v": "f8b4bfb2d213",
-   "lod1_bytes": 550324,
-   "lod1_v": "262d70990e86",
+   "v": "d5e102e55760",
+   "lod1_bytes": 555644,
+   "lod1_v": "368d2473c118",
    "style": "clean",
    "stages": [
     [
@@ -1440,16 +1440,16 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:24:09+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "R3",
    "name": "에너지연구동",
    "lod0": "modules/R3/R3.glb",
    "lod1": "modules/R3/R3.lod1.glb",
-   "bytes": 3307164,
-   "triangles": 41160,
+   "bytes": 3322148,
+   "triangles": 41352,
    "translation": [
     -52.57,
     76.164,
@@ -1460,9 +1460,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.44,
-   "v": "dcc45815be16",
-   "lod1_bytes": 598232,
-   "lod1_v": "438e01c40822",
+   "v": "84e04158a9be",
+   "lod1_bytes": 605528,
+   "lod1_v": "96ba7c12e351",
    "style": "clean",
    "stages": [
     [
@@ -1486,8 +1486,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:19:53+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "R4",
@@ -1540,8 +1540,8 @@
    "name": "차세대융복합연구센터",
    "lod0": "modules/R5/R5.glb",
    "lod1": "modules/R5/R5.lod1.glb",
-   "bytes": 2302468,
-   "triangles": 20953,
+   "bytes": 2309332,
+   "triangles": 21041,
    "translation": [
     90.44,
     77.957,
@@ -1552,9 +1552,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 25.0,
-   "v": "4ba2d682c822",
-   "lod1_bytes": 389552,
-   "lod1_v": "1c839806f346",
+   "v": "31522cad3e99",
+   "lod1_bytes": 392896,
+   "lod1_v": "a1f80553d53e",
    "style": "clean",
    "stages": [
     [
@@ -1578,8 +1578,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T01:21:18+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "R6",
@@ -1632,8 +1632,8 @@
    "name": "산학협력관",
    "lod0": "modules/R7/R7.glb",
    "lod1": "modules/R7/R7.lod1.glb",
-   "bytes": 1976128,
-   "triangles": 13639,
+   "bytes": 1986740,
+   "triangles": 13775,
    "translation": [
     -45.17,
     66.167,
@@ -1644,9 +1644,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 26.2,
-   "v": "101afc67a74b",
-   "lod1_bytes": 329620,
-   "lod1_v": "27bca2cd4688",
+   "v": "c468a39500f1",
+   "lod1_bytes": 334788,
+   "lod1_v": "bf47af4aae74",
    "style": "clean",
    "stages": [
     [
@@ -1670,16 +1670,16 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   },
   {
    "id": "S1",
    "name": "종합체육관",
    "lod0": "modules/S1/S1.glb",
    "lod1": "modules/S1/S1.lod1.glb",
-   "bytes": 2102020,
-   "triangles": 23073,
+   "bytes": 2108860,
+   "triangles": 23133,
    "translation": [
     229.22,
     50.377,
@@ -1690,9 +1690,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 17.4,
-   "v": "c804464a8c24",
-   "lod1_bytes": 491624,
-   "lod1_v": "61b2e66cc79a",
+   "v": "f0c8404dd69c",
+   "lod1_bytes": 494864,
+   "lod1_v": "6a6a064d82a8",
    "style": "clean",
    "stages": [
     [
@@ -1716,8 +1716,8 @@
      false
     ]
    ],
-   "updated": "2026-12-20T02:20:56+09:00",
-   "lod1_updated": "2026-12-20T03:14:21+09:00"
+   "updated": "2026-12-20T04:24:04+09:00",
+   "lod1_updated": "2026-12-20T04:24:04+09:00"
   }
  ],
  "layers": {

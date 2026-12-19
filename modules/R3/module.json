@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R3.glb",
-   "sha256": "dcc45815be16b123c39620cc26f24f50cb7111edf2df97d7eab5fa8840e332ff",
-   "bytes": 3307164,
-   "triangles": 41160,
+   "sha256": "84e04158a9be88e380314e27190fd2b0bae8c0b279424e6601da34920b9ec14b",
+   "bytes": 3322148,
+   "triangles": 41352,
    "materials": 71,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R3.lod1.glb",
-   "sha256": "438e01c4082205042eb3c3a269514a6de056c745f890d8b226b519c6def74b7b",
-   "bytes": 598232,
-   "triangles": 28758,
+   "sha256": "96ba7c12e351696de0c11ff8deb3468c89301b4d4ac7b780283b0c117155ee41",
+   "bytes": 605528,
+   "triangles": 28950,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry.",
+   "source_note": "Restored balcony and perimeter rails and west corner mullions without changing existing window geometry. Returned frames to recessed glazing in 40 east-facing window bays.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "dcc45815be16b123c39620cc26f24f50cb7111edf2df97d7eab5fa8840e332ff"
+   "source_sha256": "84e04158a9be88e380314e27190fd2b0bae8c0b279424e6601da34920b9ec14b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -323,7 +323,7 @@
   "v015_base_lod0_sha256": "43e3b9b08d2f3316b3434985c27e3b18e8689ece826ea8977d4e528ea9ce5053",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:14:21+09:00",
+ "exported": "2026-12-20T04:24:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

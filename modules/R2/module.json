@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R2.glb",
-   "sha256": "f8b4bfb2d213819c6dc45329646a61a9b53f50898e47c0ec68cd670b2a460c9a",
-   "bytes": 3395284,
-   "triangles": 36860,
+   "sha256": "d5e102e557604f889a7cf5abe5446c1ddec416d3732b44615f866b57cc51da08",
+   "bytes": 3406212,
+   "triangles": 37000,
    "materials": 68,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R2.lod1.glb",
-   "sha256": "262d70990e86278f08159fb59877948ab113ae1e4b5b2876e7bfcad7e61fdd9e",
-   "bytes": 550324,
-   "triangles": 26915,
+   "sha256": "368d2473c118a6a0e1a4f9203b243df95b0e48f0dd769d06550614ddb3cb8e0a",
+   "bytes": 555644,
+   "triangles": 27055,
    "materials": 5,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted metal rails after frame visibility filtering.",
+   "source_note": "Restored the omitted metal rails after frame visibility filtering. Returned frames to recessed glazing in 30 south-facing window bays.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "f8b4bfb2d213819c6dc45329646a61a9b53f50898e47c0ec68cd670b2a460c9a"
+   "source_sha256": "d5e102e557604f889a7cf5abe5446c1ddec416d3732b44615f866b57cc51da08"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -326,7 +326,7 @@
   "v015_base_lod0_sha256": "e91d908e306eac70a99912558c40bb3b2d98fa30a3867161979c4ac975b2831b",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:14:21+09:00",
+ "exported": "2026-12-20T04:24:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

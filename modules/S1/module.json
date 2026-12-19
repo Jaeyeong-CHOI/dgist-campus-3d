@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "S1.glb",
-   "sha256": "c804464a8c24fffab54902bf770a926f65ddf7ff0b2a67b68cc743d07f6a8b4a",
-   "bytes": 2102020,
-   "triangles": 23073,
+   "sha256": "f0c8404dd69c59133f88d845256cfed1745ccee827bf5872b0df39ea02d4d85b",
+   "bytes": 2108860,
+   "triangles": 23133,
    "materials": 44,
    "textures": 18,
    "images": 18,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "S1.lod1.glb",
-   "sha256": "61b2e66cc79a7cd3533475354b0ba52aa1f70723d87bdaa8d3b8915f72907808",
-   "bytes": 491624,
-   "triangles": 22609,
+   "sha256": "6a6a064d82a84efb3b3a5bf03659845d99e5460885ca34d07bb49d69706e5eea",
+   "bytes": 494864,
+   "triangles": 22669,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face.",
+   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face. Closed 60 gaps along the edge of the southeast stairs in both models.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "c804464a8c24fffab54902bf770a926f65ddf7ff0b2a67b68cc743d07f6a8b4a"
+   "source_sha256": "f0c8404dd69c59133f88d845256cfed1745ccee827bf5872b0df39ea02d4d85b"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:14:21+09:00",
+ "exported": "2026-12-20T04:24:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

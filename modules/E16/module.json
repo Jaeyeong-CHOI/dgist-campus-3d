@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "E16.glb",
-   "sha256": "7fe5304ad6feb0f0b3cd090b919fa19b7c2fe994a0db0f0dd1604953be94c8b3",
+   "sha256": "44cb6ead13fbdf5125e4b010026f854caa640d0bd7dce2853c3fdc38231f3747",
    "bytes": 1848932,
    "triangles": 15863,
    "materials": 42,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Restored per-vertex glass tint from detailed baseColorFactor and COLOR_0. Position and UV unchanged.",
+   "source_note": "Restored per-vertex glass tint from detailed baseColorFactor and COLOR_0. Position and UV unchanged. Detailed south fin normals and UVs corrected. Existing far file retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "7fe5304ad6feb0f0b3cd090b919fa19b7c2fe994a0db0f0dd1604953be94c8b3"
+   "source_sha256": "44cb6ead13fbdf5125e4b010026f854caa640d0bd7dce2853c3fdc38231f3747"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -270,7 +270,7 @@
   "v015_base_lod0_sha256": "669bbf7ef6744a8f20670f1631deaeda4a345ca11ea75ee9fbf9177766dbf8d6",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:17:59+09:00",
+ "exported": "2026-12-20T04:24:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

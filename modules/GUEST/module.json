@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "GUEST.glb",
-   "sha256": "6545bf540df53100a88e972d7cd42f77d28a0fbbc85c836dd5cacc90edcc4b05",
-   "bytes": 1483528,
-   "triangles": 6015,
+   "sha256": "37deb1d96d08af2fb9d28db09fe37fb8c319be3000984de44e67f40cc6b50a89",
+   "bytes": 1477612,
+   "triangles": 5917,
    "materials": 33,
    "textures": 16,
    "images": 16,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "GUEST.lod1.glb",
-   "sha256": "437bc1a6a252f0157ebf6805d4e05c3e3c7aedc956016c033965c44f14980598",
-   "bytes": 115488,
-   "triangles": 5989,
+   "sha256": "7aeb55861890f2d05b8e7145ed7165bdee8a2a85273977469abbe1da2315fcc5",
+   "bytes": 114004,
+   "triangles": 5891,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Far file unchanged. Detailed slab shading corrected and nine zero-area triangles removed. The western piloti remain connected.",
+   "source_note": "Remove coincident west glazing and frame faces and extend the frame backs to the pane as in LOD0.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "6545bf540df53100a88e972d7cd42f77d28a0fbbc85c836dd5cacc90edcc4b05"
+   "source_sha256": "37deb1d96d08af2fb9d28db09fe37fb8c319be3000984de44e67f40cc6b50a89"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -314,7 +314,7 @@
   "v015_base_lod0_sha256": "b9c06404977cece410c275b75b83b54380bfd3c62830880aa67689ab613519d5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T03:23:17+09:00",
+ "exported": "2026-12-20T04:24:04+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
