@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "3ff7765e5ee0",
- "generated": "2026-12-20T06:18:01+09:00",
+ "build": "41d4046da818",
+ "generated": "2026-12-20T07:19:12+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -620,8 +620,8 @@
    "name": "학생생활관 H201",
    "lod0": "modules/H201/H201.glb",
    "lod1": "modules/H201/H201.lod1.glb",
-   "bytes": 2760992,
-   "triangles": 33087,
+   "bytes": 2759440,
+   "triangles": 32871,
    "translation": [
     414.79,
     78.836,
@@ -632,7 +632,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "e5b3fa284634",
+   "v": "c4a81a7d9d1b",
    "lod1_bytes": 924148,
    "lod1_v": "645c4640bc0f",
    "style": "clean",
@@ -658,7 +658,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:25:16+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T05:17:47+09:00"
   },
   {
@@ -850,8 +850,8 @@
    "name": "학생생활관 H206",
    "lod0": "modules/H206/H206.glb",
    "lod1": "modules/H206/H206.lod1.glb",
-   "bytes": 3163652,
-   "triangles": 39345,
+   "bytes": 3161984,
+   "triangles": 39139,
    "translation": [
     569.31,
     86.83,
@@ -862,7 +862,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "5d6b00b9b2ee",
+   "v": "214f61abfe2d",
    "lod1_bytes": 963308,
    "lod1_v": "828bfc21eef4",
    "style": "clean",
@@ -888,7 +888,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:33:16+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T05:26:44+09:00"
   },
   {
@@ -1126,8 +1126,8 @@
    "name": "비슬빌리지 H403",
    "lod0": "modules/H403/H403.glb",
    "lod1": "modules/H403/H403.lod1.glb",
-   "bytes": 3145740,
-   "triangles": 42408,
+   "bytes": 3144796,
+   "triangles": 42250,
    "translation": [
     359.93,
     77.306,
@@ -1138,7 +1138,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.14,
-   "v": "36b21aaf1d73",
+   "v": "54920f472aae",
    "lod1_bytes": 975256,
    "lod1_v": "a7e6e4d45327",
    "style": "clean",
@@ -1164,7 +1164,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:20:19+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T06:18:01+09:00"
   },
   {
@@ -1172,8 +1172,8 @@
    "name": "비슬빌리지 H404",
    "lod0": "modules/H404/H404.glb",
    "lod1": "modules/H404/H404.lod1.glb",
-   "bytes": 2742700,
-   "triangles": 33886,
+   "bytes": 2741788,
+   "triangles": 33734,
    "translation": [
     356.86,
     74.311,
@@ -1184,7 +1184,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.14,
-   "v": "28169028d110",
+   "v": "0f54bd4f834e",
    "lod1_bytes": 786600,
    "lod1_v": "06ae9ab7b0c3",
    "style": "clean",
@@ -1210,7 +1210,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T04:20:19+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T06:18:01+09:00"
   },
   {
@@ -1356,8 +1356,8 @@
    "name": "연구행정동",
    "lod0": "modules/R1/R1.glb",
    "lod1": "modules/R1/R1.lod1.glb",
-   "bytes": 2226012,
-   "triangles": 28453,
+   "bytes": 2222440,
+   "triangles": 27857,
    "translation": [
     28.65,
     73.104,
@@ -1368,7 +1368,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.2,
-   "v": "817018b0a423",
+   "v": "4ec4c1e5b896",
    "style": "clean",
    "stages": [
     [
@@ -1392,7 +1392,7 @@
      false
     ]
    ],
-   "updated": "2026-12-20T05:28:26+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T05:28:26+09:00",
    "lod1_v": "0589068a93ba",
    "lod1_bytes": 1655672
@@ -1494,8 +1494,8 @@
    "name": "로봇시스템·IT융합연구동",
    "lod0": "modules/R4/R4.glb",
    "lod1": "modules/R4/R4.lod1.glb",
-   "bytes": 7431164,
-   "triangles": 103042,
+   "bytes": 7431092,
+   "triangles": 103030,
    "translation": [
     27.65,
     76.427,
@@ -1506,7 +1506,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.77,
-   "v": "4cbf60b40ea9",
+   "v": "a43a5e07801c",
    "lod1_bytes": 399616,
    "lod1_v": "9ffe4068fc11",
    "style": "clean",
@@ -1532,7 +1532,7 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
+   "updated": "2026-12-20T07:19:12+09:00",
    "lod1_updated": "2026-12-20T06:16:02+09:00"
   },
   {

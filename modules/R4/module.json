@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R4.glb",
-   "sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6",
-   "bytes": 7431164,
-   "triangles": 103042,
+   "sha256": "a43a5e07801c51ba6c682a915247f1fb5c5bec281e78b64e57a4457f668320a3",
+   "bytes": 7431092,
+   "triangles": 103030,
    "materials": 43,
    "textures": 0,
    "images": 0,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction. Restored missing front halves on 108 vertical frames and closed exposed returns on the south wing in LOD1 only. Removed one triangle from each of 290 exact reverse duplicates in double-sided distance materials. LOD0 was unavailable for direct comparison. Restored 586 visible mullion return, cap, railing and beam faces from the recovered LOD0. Existing unresolved open edges and other omitted detail remain documented.",
+   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction. Restored missing front halves on 108 vertical frames and closed exposed returns on the south wing in LOD1 only. Removed one triangle from each of 290 exact reverse duplicates in double-sided distance materials. LOD0 was unavailable for direct comparison. Restored 586 visible mullion return, cap, railing and beam faces from the recovered LOD0. Existing unresolved open edges and other omitted detail remain documented. Removed 12 exact collinear zero-area triangles from the recovered LOD0. Distance geometry remains unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
+   "source_sha256": "a43a5e07801c51ba6c682a915247f1fb5c5bec281e78b64e57a4457f668320a3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -328,7 +328,7 @@
   "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T06:16:02+09:00",
+ "exported": "2026-12-20T07:19:12+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

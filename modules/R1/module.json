@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R1.glb",
-   "sha256": "817018b0a4232d3e4a755124f24f1d9e850da255f2bd41ee1c3b9ed4ed7e4905",
-   "bytes": 2226012,
-   "triangles": 28453,
+   "sha256": "4ec4c1e5b89635cd46de063edfb7c50a0b255baef00c9fc47c4ff2a762b2aa53",
+   "bytes": 2222440,
+   "triangles": 27857,
    "materials": 67,
    "textures": 15,
    "images": 15,
@@ -42,8 +42,8 @@
    "extensionsUsed": [],
    "extensionsRequired": [],
    "generator": "tools/build_lod1.py",
-   "source_sha256": "817018b0a4232d3e4a755124f24f1d9e850da255f2bd41ee1c3b9ed4ed7e4905",
-   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces. Corrected 159 inward-facing triangles on nine closed railing and column parts in both LODs."
+   "source_sha256": "4ec4c1e5b89635cd46de063edfb7c50a0b255baef00c9fc47c4ff2a762b2aa53",
+   "source_note": "Preserve colour, roughness, ID masks and geometric normals. Fine normal maps omitted for distant views. Joined lobby stair solids and seated door frame and gasket ends on the landing. Reoriented 135 inward faces on closed solids, preserving their outer surfaces. Corrected 159 inward-facing triangles on nine closed railing and column parts in both LODs. Removed 596 exact zero-area triangles from LOD0. All non-degenerate corner attributes and distance geometry remain unchanged."
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "3f8790fc450f37682bb67ee0817c24005de2291b9c803886b3c50de35cb8b330",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T05:28:26+09:00",
+ "exported": "2026-12-20T07:19:12+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
