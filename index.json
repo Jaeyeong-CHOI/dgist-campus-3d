@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "f3d26f5c76d8",
- "generated": "2026-12-20T08:22:16+09:00",
+ "build": "4d76032b9671",
+ "generated": "2026-12-20T10:06:59+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -942,7 +942,7 @@
    "name": "비슬빌리지 H301",
    "lod0": "modules/H301/H301.glb",
    "lod1": "modules/H301/H301.lod1.glb",
-   "bytes": 4299404,
+   "bytes": 4299400,
    "triangles": 54550,
    "translation": [
     407.17,
@@ -954,9 +954,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "07b3fe66601b",
-   "lod1_bytes": 822732,
-   "lod1_v": "033dbcfd44b0",
+   "v": "ab7c8802525e",
+   "lod1_bytes": 822728,
+   "lod1_v": "0efb8202bacd",
    "style": "clean",
    "stages": [
     [
@@ -980,15 +980,16 @@
      false
     ]
    ],
-   "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T07:26:15+09:00"
+   "updated": "2026-12-20T09:50:14+09:00",
+   "lod1_updated": "2026-12-20T09:50:14+09:00",
+   "lod1_triangles": 26529
   },
   {
    "id": "H302",
    "name": "비슬빌리지 H302",
    "lod0": "modules/H302/H302.glb",
    "lod1": "modules/H302/H302.lod1.glb",
-   "bytes": 4103444,
+   "bytes": 4103448,
    "triangles": 51130,
    "translation": [
     502.68,
@@ -1000,9 +1001,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "5c77adedcba1",
-   "lod1_bytes": 788908,
-   "lod1_v": "52c5d73c42ab",
+   "v": "2a6858fcfd79",
+   "lod1_bytes": 788912,
+   "lod1_v": "153fd11f43eb",
    "style": "clean",
    "stages": [
     [
@@ -1026,15 +1027,16 @@
      false
     ]
    ],
-   "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T07:26:15+09:00"
+   "updated": "2026-12-20T09:50:14+09:00",
+   "lod1_updated": "2026-12-20T09:50:14+09:00",
+   "lod1_triangles": 25743
   },
   {
    "id": "H401",
    "name": "비슬빌리지 H401",
    "lod0": "modules/H401/H401.glb",
    "lod1": "modules/H401/H401.lod1.glb",
-   "bytes": 3906736,
+   "bytes": 3906728,
    "triangles": 49051,
    "translation": [
     393.86,
@@ -1046,9 +1048,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "6291d5d2774f",
-   "lod1_bytes": 843944,
-   "lod1_v": "0255b57b592b",
+   "v": "d3d0ed98c156",
+   "lod1_bytes": 843940,
+   "lod1_v": "477c85b0779d",
    "style": "clean",
    "stages": [
     [
@@ -1072,8 +1074,9 @@
      false
     ]
    ],
-   "updated": "2026-12-20T07:22:53+09:00",
-   "lod1_updated": "2026-12-20T08:17:18+09:00"
+   "updated": "2026-12-20T09:50:14+09:00",
+   "lod1_updated": "2026-12-20T09:50:14+09:00",
+   "lod1_triangles": 27574
   },
   {
    "id": "H402",
@@ -1276,9 +1279,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.08,
-   "v": "e80675ff2655",
+   "v": "2fe0676f3d79",
    "lod1_bytes": 542068,
-   "lod1_v": "c020cb9d1277",
+   "lod1_v": "787b5e2a4c83",
    "style": "clean",
    "stages": [
     [
@@ -1302,8 +1305,9 @@
      false
     ]
    ],
-   "updated": "2026-12-20T05:01:30+09:00",
-   "lod1_updated": "2026-12-20T08:19:12+09:00"
+   "updated": "2026-12-20T09:50:14+09:00",
+   "lod1_updated": "2026-12-20T09:50:14+09:00",
+   "lod1_triangles": 22681
   },
   {
    "id": "POND-SMALL",
@@ -1750,8 +1754,9 @@
    {
     "id": "campus-roads",
     "glb": "roads/campus-roads.glb",
-    "bytes": 5844640,
-    "v": "ff8bf460e5ff"
+    "bytes": 6411356,
+    "v": "537760fadcc0",
+    "triangles": 155510
    }
   ],
   "grounds": [
@@ -1764,8 +1769,9 @@
    {
     "id": "grounds-academic-gardens",
     "glb": "grounds/grounds-academic-gardens.glb",
-    "bytes": 617152,
-    "v": "fd2bdcf2c15b"
+    "bytes": 654288,
+    "v": "67f6c837bf3f",
+    "triangles": 11021
    },
    {
     "id": "grounds-bisul-garden",
@@ -1788,14 +1794,16 @@
    {
     "id": "grounds-parking-marks",
     "glb": "grounds/grounds-parking-marks.glb",
-    "bytes": 273040,
-    "v": "a63781fb6508"
+    "bytes": 1007204,
+    "v": "24ce7fb66e06",
+    "triangles": 19071
    },
    {
     "id": "grounds-research-courts",
     "glb": "grounds/grounds-research-courts.glb",
-    "bytes": 167384,
-    "v": "12eee5ab48a3"
+    "bytes": 227504,
+    "v": "419cae9f6a91",
+    "triangles": 5294
    },
    {
     "id": "grounds-track-tennis",
@@ -1821,14 +1829,16 @@
    {
     "id": "o165-convention3",
     "glb": "grounds/o165-convention3.glb",
-    "bytes": 14028,
-    "v": "93393bc8d0b9"
+    "bytes": 14100,
+    "v": "cf2575f2973c",
+    "triangles": 295
    },
    {
     "id": "o181-bisul-gate5",
     "glb": "grounds/o181-bisul-gate5.glb",
     "bytes": 100944,
-    "v": "d2e50c2c187e"
+    "v": "5562ea66b73f",
+    "triangles": 1755
    },
    {
     "id": "o189-tunnel-portal",
@@ -1851,8 +1861,9 @@
    {
     "id": "o42-bisul-gate",
     "glb": "grounds/o42-bisul-gate.glb",
-    "bytes": 3063880,
-    "v": "f0feb7b2d732"
+    "bytes": 3083780,
+    "v": "d5d41c59a3bb",
+    "triangles": 47892
    },
    {
     "id": "o44-e1-entrance",
@@ -1863,8 +1874,9 @@
    {
     "id": "o67-ground2",
     "glb": "grounds/o67-ground2.glb",
-    "bytes": 178072,
-    "v": "c5147a5c431a"
+    "bytes": 234016,
+    "v": "26a44434bb21",
+    "triangles": 2886
    },
    {
     "id": "o76-e15-seats",
@@ -1893,14 +1905,16 @@
    {
     "id": "s3-street-furniture",
     "glb": "grounds/s3-street-furniture.glb",
-    "bytes": 67792,
-    "v": "f95aa00db46a"
+    "bytes": 67912,
+    "v": "8b4dab063d4d",
+    "triangles": 566
    },
    {
     "id": "s3-street",
     "glb": "grounds/s3-street.glb",
-    "bytes": 2732912,
-    "v": "735cbc69aa86"
+    "bytes": 3221752,
+    "v": "4acf3942d43d",
+    "triangles": 47476
    },
    {
     "id": "s4-rground",
@@ -1917,8 +1931,9 @@
    {
     "id": "walkways",
     "glb": "grounds/walkways.glb",
-    "bytes": 136112,
-    "v": "65181d355fb5"
+    "bytes": 136232,
+    "v": "20fbfd37f342",
+    "triangles": 3709
    },
    {
     "id": "paving-dorm",
@@ -1935,8 +1950,9 @@
    {
     "id": "paving-e8",
     "glb": "grounds/paving/paving-e8.glb",
-    "bytes": 1331576,
-    "v": "a78abf069ed2"
+    "bytes": 1331588,
+    "v": "9adf22328434",
+    "triangles": 757
    },
    {
     "id": "paving-r1",
@@ -1953,8 +1969,9 @@
    {
     "id": "walks-campus",
     "glb": "grounds/paving/walks-campus.glb",
-    "bytes": 624992,
-    "v": "e32243274391"
+    "bytes": 622884,
+    "v": "be139fda8008",
+    "triangles": 7203
    },
    {
     "id": "E2",
@@ -2063,10 +2080,11 @@
     "id": "trees-campus",
     "glb": "vegetation/trees-campus.glb",
     "bytes": 92088,
-    "v": "f793e97d5776",
+    "v": "2f9af9fa3e79",
     "name": "교내 나무",
     "kind": "trees",
-    "lite": true
+    "lite": true,
+    "triangles": 606
    },
    {
     "id": "trees-o33-e1garden",
@@ -2080,11 +2098,12 @@
    {
     "id": "trees-s3-street",
     "glb": "vegetation/trees-s3-street.glb",
-    "bytes": 78940,
-    "v": "fe611503a0cb",
+    "bytes": 79052,
+    "v": "9f87c4ddb5e7",
     "name": "trees-s3-street",
     "kind": "trees",
-    "lite": true
+    "lite": true,
+    "triangles": 752
    }
   ],
   "landmarks": [
@@ -2106,8 +2125,9 @@
     "id": "research-roundabout-stone",
     "name": "연구동 회전교차로 교명석",
     "glb": "landmarks/research-roundabout-stone.glb",
-    "bytes": 485764,
-    "v": "f97a88fbf0ad"
+    "bytes": 485892,
+    "v": "33dc2771ee38",
+    "triangles": 17766
    },
    {
     "id": "garden-great-convergence",
@@ -2183,15 +2203,17 @@
     "id": "r1-east-parking",
     "name": "R1 동측 주차장 구획선·휠스토퍼",
     "glb": "landmarks/r1-east-parking.glb",
-    "bytes": 618552,
-    "v": "5f7355b36ca1"
+    "bytes": 895288,
+    "v": "edbcdb8540d5",
+    "triangles": 2472
    },
    {
     "id": "r7-kerbs",
     "name": "산학협력관 일대 주차장 경계석",
     "glb": "landmarks/r7-kerbs.glb",
-    "bytes": 406448,
-    "v": "2aa45b34052e"
+    "bytes": 418316,
+    "v": "74a6f277b97b",
+    "triangles": 1508
    },
    {
     "id": "bisul-tilegate",
@@ -2494,6 +2516,308 @@
     80
    ],
    "fov": 40
+  }
+ ],
+ "reviewViews": [
+  {
+   "id": "p2",
+   "name": "E8 동쪽 주차장",
+   "eye": [
+    -90,
+    154,
+    -207
+   ],
+   "target": [
+    -68,
+    84,
+    -90
+   ],
+   "fov": 39
+  },
+  {
+   "id": "p2in",
+   "name": "E8 주차장 진입로",
+   "eye": [
+    -116,
+    112,
+    -86
+   ],
+   "target": [
+    -88,
+    84,
+    -98
+   ],
+   "fov": 45
+  },
+  {
+   "id": "p2street",
+   "name": "E8 주차장 도로 시점",
+   "eye": [
+    -98.2,
+    86.05,
+    -105.5
+   ],
+   "target": [
+    -77,
+    83.7,
+    -99
+   ],
+   "fov": 64
+  },
+  {
+   "id": "p34",
+   "name": "3·4주차장 전경 (R2·R3)",
+   "eye": [
+    -84,
+    159,
+    91
+   ],
+   "target": [
+    -116,
+    74,
+    93
+   ],
+   "fov": 55
+  },
+  {
+   "id": "p3access",
+   "name": "3주차장 장애인 전용 구역",
+   "eye": [
+    -123,
+    82,
+    126
+   ],
+   "target": [
+    -123,
+    72.4,
+    138
+   ],
+   "fov": 44
+  },
+  {
+   "id": "p4lot",
+   "name": "4주차장 중앙 화단",
+   "eye": [
+    -99,
+    111,
+    99
+   ],
+   "target": [
+    -112,
+    74,
+    73
+   ],
+   "fov": 45
+  },
+  {
+   "id": "p1east",
+   "name": "R1 동쪽 주차장",
+   "eye": [
+    196,
+    134,
+    207
+   ],
+   "target": [
+    133,
+    72,
+    188
+   ],
+   "fov": 50
+  },
+  {
+   "id": "p7",
+   "name": "R7 주차장",
+   "eye": [
+    -186,
+    147,
+    414
+   ],
+   "target": [
+    -146,
+    61,
+    369
+   ],
+   "fov": 58
+  },
+  {
+   "id": "r6",
+   "name": "R6 광장과 횡단보도",
+   "eye": [
+    27,
+    99,
+    13.4
+   ],
+   "target": [
+    10.9,
+    80.3,
+    8.3
+   ],
+   "fov": 45
+  },
+  {
+   "id": "r6street",
+   "name": "R6 횡단보도 도로 시점",
+   "eye": [
+    2.4,
+    82.6,
+    1.8
+   ],
+   "target": [
+    15,
+    80.75,
+    7.2
+   ],
+   "fov": 64
+  },
+  {
+   "id": "rotary",
+   "name": "연구동 회전교차로",
+   "eye": [
+    53,
+    117,
+    296
+   ],
+   "target": [
+    73.5,
+    61.6,
+    338
+   ],
+   "fov": 49
+  },
+  {
+   "id": "sports",
+   "name": "농구장과 풋살장",
+   "eye": [
+    70,
+    141,
+    26
+   ],
+   "target": [
+    49,
+    82,
+    -30
+   ],
+   "fov": 53
+  },
+  {
+   "id": "e7walk",
+   "name": "E7–E8 보행로",
+   "eye": [
+    -180,
+    155,
+    5
+   ],
+   "target": [
+    -240,
+    75,
+    -11
+   ],
+   "fov": 48
+  },
+  {
+   "id": "tunnel",
+   "name": "비슬빌리지 교차로",
+   "eye": [
+    334,
+    122,
+    256
+   ],
+   "target": [
+    356,
+    78,
+    213
+   ],
+   "fov": 49
+  },
+  {
+   "id": "closegate",
+   "name": "비슬빌리지 터널 입구",
+   "eye": [
+    340,
+    104,
+    237
+   ],
+   "target": [
+    349,
+    77.8,
+    204
+   ],
+   "fov": 52
+  },
+  {
+   "id": "h301sign",
+   "name": "생활관 H301 외벽",
+   "eye": [
+    390,
+    108.5,
+    413.5
+   ],
+   "target": [
+    405.4,
+    104.6,
+    400.75
+   ],
+   "fov": 38
+  },
+  {
+   "id": "h302sign",
+   "name": "생활관 H302 외벽",
+   "eye": [
+    483.5,
+    107.3,
+    415
+   ],
+   "target": [
+    497.82,
+    103.8,
+    401.87
+   ],
+   "fov": 38
+  },
+  {
+   "id": "h401sign",
+   "name": "생활관 H401 외벽",
+   "eye": [
+    373,
+    105,
+    463
+   ],
+   "target": [
+    387.9,
+    101.45,
+    451.67
+   ],
+   "fov": 38
+  },
+  {
+   "id": "h501ne",
+   "name": "생활관 H501 북동쪽",
+   "eye": [
+    380,
+    101.4,
+    488.2
+   ],
+   "target": [
+    365.29,
+    97.9,
+    502.12
+   ],
+   "fov": 38
+  },
+  {
+   "id": "h501nw",
+   "name": "생활관 H501 북서쪽",
+   "eye": [
+    329.7,
+    101.1,
+    485.8
+   ],
+   "target": [
+    344.15,
+    97.52,
+    501.04
+   ],
+   "fov": 38
   }
  ]
 }

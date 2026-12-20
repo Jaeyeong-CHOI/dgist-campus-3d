@@ -1,6 +1,6 @@
 // Run `node tools/test_viewer.mjs` with Node.js 24.
 // The unmodified viewer imports the bundled three.js, controls and GLTFLoader.
-// Mock the DOM, bitmap decoding and GPU output. Read real building GLBs,
+// Mock the DOM, bitmap decoding and GPU output. Read real building and road GLBs,
 // substituting empty scenes for unrelated terrain, vegetation and other layers.
 // Geometry and navigation are covered. Check pixels and CSS layout separately.
 import assert from 'node:assert/strict';
@@ -107,9 +107,12 @@ async function start(query, { failOnce, duringPreview } = {}) {
     if (url.protocol === 'blob:') return nativeFetch(url);
     assert.equal(url.protocol, 'file:');
     if (url.pathname.endsWith('.glb')) {
-      if (!url.pathname.includes('/modules/')) return Response.json({ asset: { version: '2.0' }, scenes: [{}] });
-      const name = url.pathname.split('/').at(-1);
+      const path = url.pathname.slice(root.pathname.length);
+      const name = path.startsWith('modules/') ? path.split('/').at(-1) : path;
       requests.set(name, (requests.get(name) || 0) + 1);
+      if (!path.startsWith('modules/') && !path.startsWith('roads/')) {
+        return Response.json({ asset: { version: '2.0' }, scenes: [{}] });
+      }
       if (duringPreview && name.endsWith('.lod1.glb')) {
         const click = duringPreview;
         duringPreview = null;
@@ -248,5 +251,41 @@ await test('Sharing while a building loads omits the previous camera', async () 
     assert.ok(!url.searchParams.has('view'));
   }
   assertFocused('H501');
+  assert.deepEqual(stat.errors, []);
+});
+
+await test('Review links and dropdown share the preset camera and clear building focus', async () => {
+  const { stat, requests } = await start('lite=1&view=p2street&b=E8');
+  const places = byId('places');
+  assert.equal(places.value, 'p2street');
+  assert.equal(stat.selected, 'E8');
+  assert.ok(camera.position.distanceTo(new Vector3(-98.2, 86.05, -105.5)) < 0.01);
+  assert.equal(camera.fov, 64);
+  assert.equal(new Set(places.children.map(o => o.value)).size, 20);
+  for (const option of places.children) {
+    places.value = option.value;
+    places.onchange();
+    tick();
+    assert.equal(location.searchParams.get('view'), option.value);
+    assert.ok(!location.searchParams.has('b') && !location.searchParams.has('cam'));
+    assert.equal(stat.selected, null);
+    assert.equal(places.value, option.value);
+    assert.ok(camera.position.toArray().every(Number.isFinite));
+  }
+  byId('views').children.find(b => b.dataset.view === 'overview').onclick();
+  assert.equal(places.value, '');
+  for (const name of ['r1-east-parking.glb', 'r7-kerbs.glb', 'research-roundabout-stone.glb']) {
+    assert.equal(requests.get('landmarks/' + name), 1, name);
+  }
+  assert.deepEqual(stat.errors, []);
+});
+
+await test('Roads use a constant depth offset and lite mode respects hidden landmarks', async () => {
+  const { stat, requests } = await start('lite=1&landmarks=0');
+  assert.equal(requests.has('landmarks/research-roundabout-stone.glb'), false);
+  const road = scene.getObjectByName('roads').getObjectByProperty('isMesh', true);
+  assert.ok(road.material.polygonOffset);
+  assert.equal(road.material.polygonOffsetFactor, 0);
+  assert.equal(road.material.polygonOffsetUnits, -2);
   assert.deepEqual(stat.errors, []);
 });

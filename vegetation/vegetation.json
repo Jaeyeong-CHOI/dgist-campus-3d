@@ -34,7 +34,7 @@
   },
   "trees-s3-street": {
    "file": "vegetation/trees-s3-street.glb",
-   "bytes": 78940,
+   "bytes": 79052,
    "instances": 417,
    "triangles": 54264
   }
@@ -57,6 +57,7 @@
   "forest: jittered 5 m lattice inside land-cover forest classes; species mix by class (broadleaf / conifer / mixed)",
   "season: early autumn palette (mostly green with some yellow and russet crowns)",
   "Layer counts use distinct plant locations, combining trunks and crowns. campus_tree_position_sources describes the original placement before the campus trees were split into separate files.",
-  "H401 entrance (v0.1.5) — four shrubs adjusted for the revised grade, including two repositioned off the landing. Estimated placement."
+  "H401 entrance (v0.1.5) — four shrubs adjusted for the revised grade, including two repositioned off the landing. Estimated placement.",
+  "Campus and S3 street trees (v0.1.5 Fix1) — adjusted placement. Estimates around the R6 east plaza and crossing use Kakao Roadview (September 2025) and Skyview for visual reference only. No map or street-view pixels were used as textures."
  ]
 }

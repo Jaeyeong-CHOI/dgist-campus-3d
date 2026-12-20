@@ -11,7 +11,9 @@ html,body{margin:0;height:100%;overflow:hidden;background:#d3e3f0;font:13px/1.45
 button{font:12px system-ui,"Noto Sans KR",sans-serif;padding:4px 9px;margin:2px 2px 0 0;border:1px solid #c5ccd6;border-radius:6px;background:#fff;color:#1c2530;cursor:pointer}
 button:hover{background:#eef3f9}button.on{background:#2f7de1;color:#fff;border-color:#2f7de1}
 #find{display:flex;gap:6px;margin:0 0 5px}
-#building{flex:1;min-width:0;font:inherit;color:inherit;cursor:pointer;padding:5px 8px;background:#fff;border:1px solid #c5ccd6;border-radius:6px}
+#building{flex:1;min-width:0}
+#places{display:block;width:100%;margin-top:6px}
+#building,#places{font:inherit;color:inherit;cursor:pointer;padding:5px 8px;background:#fff;border:1px solid #c5ccd6;border-radius:6px}
 #menu{display:none;margin:0}
 #toggles{margin-top:6px;display:flex;flex-wrap:wrap;gap:2px 10px}#toggles label{font-size:12px;white-space:nowrap;cursor:pointer}#toggles input{margin:0 3px 0 0;vertical-align:-2px}
 #help{font-size:11px;color:#566;margin-top:6px}#stat{margin-top:4px;color:#566;font-size:11px}
@@ -27,7 +29,7 @@ button:hover{background:#eef3f9}button.on{background:#2f7de1;color:#fff;border-c
 #upd{color:#566;font-size:11px}
 @media(max-width:720px),(max-height:600px){
   #ui{inset:8px 8px auto;max-width:none;max-height:calc(100% - 36px);overflow:auto;padding:8px 10px;z-index:2}
-  #find{margin:0}#building{font-size:16px}#menu{display:block;padding:6px 14px}
+  #find{margin:0}#building,#places{font-size:16px}#menu{display:block;padding:6px 14px}
   #controls{display:none;margin-top:6px}#controls.open{display:block}
   #info{top:auto;bottom:26px;right:8px;max-width:calc(100% - 40px);max-height:calc(100% - 150px);overflow:auto}
   #info-x{padding:6px 10px}#info-go{min-height:32px}
@@ -46,6 +48,7 @@ button:hover{background:#eef3f9}button.on{background:#2f7de1;color:#fff;border-c
 </div>
 <div id="controls">
 <div id="views"></div>
+<select id="places" aria-label="수정 구역 바로 보기"><option value="" disabled selected>수정 구역 바로 보기</option></select>
 <div id="toggles"></div>
 <div style="margin-top:6px"><button id="mode">걷기 모드</button><button id="lite">가벼운 모드</button><button id="share" title="지금 보는 시점(과 고른 건물)을 주소로 복사">링크 복사</button></div>
 <div id="help">건물을 누르면 정보 · 궤도: 드래그 회전 · 우클릭 이동 · 휠 확대<br>걷기: 드래그로 둘러보기 · W/A/S/D 이동 · Shift 빠르게</div>

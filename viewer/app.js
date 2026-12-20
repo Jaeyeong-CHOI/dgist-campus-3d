@@ -142,8 +142,9 @@ loader.register(parser => { const orig = parser.loadImageSource;
 const L = idx.layers, sum = a => a.reduce((s, x) => s + (x.bytes || 0), 0);
 const veg = (L.vegetation || []).filter(v => !lite || v.lite !== false);
 const useLandmarks = q.get('landmarks') !== '0' && !lite;
-const forecourtLite = new Set(['r1-stone-sphere', 'o398-r1-forecourt-paving', 'o350-v6-central', 'o350-v6-connector', 'o350-v6-sphere', 'o350-v6-lettering']);
-const loadLandmark = l => useLandmarks || l.id === 'o350-r1-logo-v2' || (lite && q.get('landmarks') !== '0' && forecourtLite.has(l.id));
+const liteLandmarks = new Set(['r1-east-parking', 'r7-kerbs', 'research-roundabout-stone',
+  'r1-stone-sphere', 'o398-r1-forecourt-paving', 'o350-v6-central', 'o350-v6-connector', 'o350-v6-sphere', 'o350-v6-lettering']);
+const loadLandmark = l => useLandmarks || l.id === 'o350-r1-logo-v2' || (lite && q.get('landmarks') !== '0' && liteLandmarks.has(l.id));
 // Some modules use the same file for both LODs. Count and fetch it only once.
 const hasPreview = m => m.lod1 && m.lod1 !== m.lod0;
 let total = (L.terrain.bytes || 0) + (L.terrain.backdrop_bytes || 0) + sum(L.roads) + sum(L.grounds) + sum(L.water || []) + sum(veg) + sum(L.landmarks.filter(loadLandmark))
@@ -187,7 +188,7 @@ function o83share(o, share) { o.traverse(c => { c.updateMatrix(); c.matrixAutoUp
   const cl = mt.clone(); if (GLASS.has(mt)) GLASS.add(cl); o83.key.set(cl, k); o83.mats.set(k, cl); c.material = cl; stat.o83.split++; }); }
 function prep(o, { cast = true, recv = true, offset = 0, env = 1, glass = false, share = true } = {}) {
   o.traverse(m => { if (!m.isMesh) return; m.castShadow = cast; m.receiveShadow = recv;
-    for (const mt of [].concat(m.material)) { if (offset) { mt.polygonOffset = true; mt.polygonOffsetFactor = offset; mt.polygonOffsetUnits = offset * 2; }
+    for (const mt of [].concat(m.material)) { if (offset) { mt.polygonOffset = true; mt.polygonOffsetFactor = 0; mt.polygonOffsetUnits = offset; }
       mt.envMapIntensity = env; if (mt.map) mt.map.anisotropy = 8;
       if (glass && LIGHT.gE > 0 && mt.metalness === 1 && mt.metalnessMap) { GLASS.add(mt); mt.envMap = scene.environment; mt.envMapRotation.copy(scene.environmentRotation); mt.envMapIntensity = LIGHT.gE; } } });   // note: three r163+ ignores envMapIntensity for materials lit by scene.environment (all layers here) — scene.environmentIntensity rules
   o83share(o, share); shadowDirty(); return o;   // o83_perf2
@@ -204,19 +205,27 @@ function heightAt(e, n) {
 }
 
 // ---- views ----
-const vbox = $('views');
-const views = Object.fromEntries(idx.views.map(v => [v.id, v]));
+const reviewViews = idx.reviewViews || [];
+const vbox = $('views'), places = $('places');
+const views = new Map([...idx.views, ...reviewViews].map(v => [v.id, v]));
+for (const v of reviewViews) places.add(new Option(v.name, v.id));
+places.onchange = () => { if (places.value) go(places.value); };
+let shareT = 0;
 function setView(eye, target, fov) { setWalk(false); camera.fov = fov || 45; camera.updateProjectionMatrix(); camera.position.set(...eye); orbit.target.set(...target); orbit.update(); }
 function go(id, share = true) {
-  const v = views[id]; if (!v) return;
+  const v = views.get(id); if (!v) return;
   setView(v.eye, v.target, v.fov); markView(id);
   if (share) {
+    clearTimeout(shareT);
     if (sel) select(null, false);
     closeMenu();
     shareURL({ view: id, b: null });
   }
 }
-function markView(id) { for (const b of vbox.children) b.classList.toggle('on', b.dataset.view === id); }
+function markView(id) {
+  places.value = reviewViews.some(v => v.id === id) ? id : '';
+  for (const b of vbox.children) b.classList.toggle('on', b.dataset.view === id);
+}
 for (const v of idx.views) { const b = document.createElement('button'); b.textContent = v.name; b.dataset.view = v.id; b.onclick = () => go(v.id); vbox.appendChild(b); }
 window.__setView = setView;
 
@@ -235,7 +244,7 @@ for (const v of veg) jobs.push(load(v.glb, v.v).then(o => groups[v.kind === 'for
 // buildings: LOD1 first (light), then LOD0 nearest-first
 const cam0 = (q.get('cam') || '').split(',').map(Number);
 const hasCam = cam0.length >= 6 && cam0.every(Number.isFinite);
-const preset = idx.views.find(v => v.id === q.get('view'));
+const preset = views.get(q.get('view'));
 if (hasCam) setView(cam0.slice(0, 3), cam0.slice(3, 6), cam0[6] || 45); else go(preset?.id || 'overview', false);
 const mods = idx.modules.map(m => ({ ...m, holder: new THREE.Group(), bounds: new THREE.Box3() }));
 const initialBuilding = mods.find(m => m.id === q.get('b')?.toUpperCase());
@@ -367,7 +376,7 @@ function shareCam() {
   markView(null);
   shareURL({ view: null, cam: camString() });
 }
-let camAtStart = '', shareT = 0;   // share only real camera moves (a plain click also fires start/end); wait for damping to settle
+let camAtStart = '';   // share only real camera moves (a plain click also fires start/end); wait for damping to settle
 orbit.addEventListener('start', () => { focusPending = false; camAtStart = camString(); });
 orbit.addEventListener('end', () => { clearTimeout(shareT); shareT = setTimeout(() => { if (camString() !== camAtStart) shareCam(); }, 700); });
 $('share').onclick = async () => { shareCam(); let ok = false; try { await navigator.clipboard.writeText(location.href); ok = true; } catch (e) { }

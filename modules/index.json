@@ -2,7 +2,7 @@
  "spec": "dgist-campus-module/0",
  "version": "0.1.5",
  "count": 37,
- "exported": "2026-12-20T08:22:16+09:00",
+ "exported": "2026-12-20T10:06:59+09:00",
  "viewer_rev": "1150",
  "campus_frame": {
   "origin_wgs84": [
@@ -477,8 +477,8 @@
    "name": "비슬빌리지 H301",
    "path": "H301/",
    "glb": "H301/H301.glb",
-   "sha256": "07b3fe66601bf402bdc15f32b91d6025b0f06d026bdac9b88d3aa43f7aad722f",
-   "bytes": 4299404,
+   "sha256": "ab7c8802525ecd93d94cbcd96828c17316897367dc2b8ce03f4d254dea5842aa",
+   "bytes": 4299400,
    "triangles": 54550,
    "materials": 42,
    "placement_translation": [
@@ -499,8 +499,8 @@
    "name": "비슬빌리지 H302",
    "path": "H302/",
    "glb": "H302/H302.glb",
-   "sha256": "5c77adedcba11a427223a6072fa3ae3e3a3ead0e4d71883e614137b795af0d03",
-   "bytes": 4103444,
+   "sha256": "2a6858fcfd793375f5ddfb8f0b3d3ef0a056635eed8e9f135ad6a30cabb62a72",
+   "bytes": 4103448,
    "triangles": 51130,
    "materials": 42,
    "placement_translation": [
@@ -521,8 +521,8 @@
    "name": "비슬빌리지 H401",
    "path": "H401/",
    "glb": "H401/H401.glb",
-   "sha256": "6291d5d2774f5c2c24e79372d69af5d78645b39ab2012933581fff2f419c09a5",
-   "bytes": 3906736,
+   "sha256": "d3d0ed98c1564c685b96d20fe372ad6943c3af495ab8f4ca9694dae37fd75ac6",
+   "bytes": 3906728,
    "triangles": 49051,
    "materials": 36,
    "placement_translation": [
@@ -631,7 +631,7 @@
    "name": "국제관",
    "path": "H501/",
    "glb": "H501/H501.glb",
-   "sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07",
+   "sha256": "2fe0676f3d79aac285e1984dc81712e29270ee655e31799e4a270ac4237fafd4",
    "bytes": 2248568,
    "triangles": 28920,
    "materials": 50,
