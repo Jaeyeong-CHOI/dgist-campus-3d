@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R7.glb",
-   "sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
-   "bytes": 2045164,
-   "triangles": 15271,
+   "sha256": "b04a63c0a0bfccedb64b0ebbb80b774ef0a36a9ad2856b1c61bdfac6881b01ca",
+   "bytes": 2014244,
+   "triangles": 14127,
    "materials": 43,
    "textures": 13,
    "images": 13,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "R7.lod1.glb",
-   "sha256": "58dcd6e7c1459d663d3f8fc3f6da67e3ae91cbdee1fe0965eceabf9dc5130fe9",
-   "bytes": 304108,
-   "triangles": 10655,
-   "materials": 4,
-   "textures": 2,
-   "images": 2,
-   "primitives": 4,
+   "sha256": "1943f3bef13c19076a75485164a10579c8ade124f316b6833708bdaeb2163e8f",
+   "bytes": 559284,
+   "triangles": 13647,
+   "materials": 10,
+   "textures": 6,
+   "images": 6,
+   "primitives": 10,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored the roof metal posts with the previously restored facade frames intact. Closed 17 frame edges to lower glazing in the western wing. Extended two metal posts and one rooftop unit down to the roof. Connected 44 additional exposed frame edges to recessed glazing. Restored reviewed glazing, roof, cladding and concrete attributes and 546 visible north façade joints. Candidates that overlapped existing surfaces or changed the hull were excluded. Restored ten exact facade joint backing and side triangles from current detail model using same prior vertex-color conversion; existing bounds retained, open edges +16.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4"
+   "source_sha256": "b04a63c0a0bfccedb64b0ebbb80b774ef0a36a9ad2856b1c61bdfac6881b01ca"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,9 +306,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "d70d003f16c3078bf3f3a26e05c87725dc771e17aba36adddeb3e8dea4ae04b4",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T07:24:13+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -329,6 +331,6 @@
    "spandrel": 630.6,
    "stone": 3883.7
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

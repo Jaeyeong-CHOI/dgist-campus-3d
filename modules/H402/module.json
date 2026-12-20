@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H402.glb",
-   "sha256": "18c9d0ab9aab395aaa7d0f51cbe055c65657c33ab246eaf3ccfe26d9758f0452",
-   "bytes": 2844016,
-   "triangles": 33784,
+   "sha256": "09003b198174a3fd6154345ced2e3999c23661c673872561bd68907b9ae1fce6",
+   "bytes": 2899568,
+   "triangles": 33329,
    "materials": 41,
    "textures": 18,
    "images": 18,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "H402.lod1.glb",
-   "sha256": "fd6d7e238356a15053afead834ef625c6f32179446244af0b4e421270fa79edf",
-   "bytes": 278312,
-   "triangles": 13720,
-   "materials": 5,
-   "textures": 2,
-   "images": 2,
-   "primitives": 5,
+   "sha256": "93fbf735d8161f109882422de0df0c922594c172b0152abfc53de97e20a032d5",
+   "bytes": 644040,
+   "triangles": 19867,
+   "materials": 8,
+   "textures": 6,
+   "images": 6,
+   "primitives": 8,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 4 shaft frame faces to LOD0. Restored 4 missing frame triangles. Removed 2 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 6399 uniquely matching faces with a 256px procedural tile from the detail model. Restored procedural roof panel grid, tint and reflectance on 37 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 340 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored 1706 exposed guard rail returns connected to the existing fronts. Matched exposed guard bars and supports to LOD0. Retain the reviewed rail surfaces when rebuilding. Retained exterior bronze louvres over the existing distance window guards. Thin diagonals visible through the louvers also occur in LOD0. Removed 433 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained. Restored 42 exact source window-frame crossbar triangles; existing tint conversion and bounds retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "18c9d0ab9aab395aaa7d0f51cbe055c65657c33ab246eaf3ccfe26d9758f0452"
+   "source_sha256": "09003b198174a3fd6154345ced2e3999c23661c673872561bd68907b9ae1fce6"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -288,9 +288,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "18c9d0ab9aab395aaa7d0f51cbe055c65657c33ab246eaf3ccfe26d9758f0452",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T08:17:18+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -312,6 +314,6 @@
    "roof": 692.9,
    "roofmetal": 66.0
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

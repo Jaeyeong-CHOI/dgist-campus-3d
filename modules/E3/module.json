@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E3.glb",
-   "sha256": "72a0b96047564d3fe2c72391cebf91f218e69d24e8d6d9053694bef91d9c3fa4",
-   "bytes": 5286856,
-   "triangles": 38068,
+   "sha256": "53eea4149d18b83a36aab51f2f7258b61f4f51580cb8f47e802c1fddca81b8b4",
+   "bytes": 4250744,
+   "triangles": 35788,
    "materials": 32,
    "textures": 15,
    "images": 15,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E3.glb",
-   "sha256": "72a0b96047564d3fe2c72391cebf91f218e69d24e8d6d9053694bef91d9c3fa4",
-   "bytes": 5286856,
-   "triangles": 38068,
+   "sha256": "53eea4149d18b83a36aab51f2f7258b61f4f51580cb8f47e802c1fddca81b8b4",
+   "bytes": 4250744,
+   "triangles": 35788,
    "materials": 32,
    "textures": 15,
    "images": 15,
@@ -266,7 +266,7 @@
   "v015_base_lod0_sha256": "9796d6ae5a4443a8b3ad7cea3162f5816683b9d3ffddc1edd9a46db710a2e82e",
   "v015_note": "See SOURCES.md for geometry changes. Original production metadata refers to the source snapshot. Pending independent review."
  },
- "exported": "2026-12-19T21:49:10+09:00",
+ "exported": "2026-12-20T08:16:40+09:00",
  "style": "authored",
  "clean_materials": {
   "generator": "campus/o372_e_activation/act/E3/build.py",

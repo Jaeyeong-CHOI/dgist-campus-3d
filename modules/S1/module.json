@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "S1.glb",
-   "sha256": "0f7590eb0886a74d25fa4df2b11e3e1fa60be9248c5b02ba3df625016ff8e1c0",
-   "bytes": 2112300,
-   "triangles": 23965,
+   "sha256": "f6049a197d860ea855473d4beae7b287925ce0224dc63248e23b9d52ce25dbc4",
+   "bytes": 2108024,
+   "triangles": 23114,
    "materials": 44,
    "textures": 18,
    "images": 18,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "S1.lod1.glb",
-   "sha256": "8ae25a4417ecdf3f6dc1af0037d65ff77955ab6143a6d5e61fe0b06f82b62dbf",
-   "bytes": 456948,
-   "triangles": 20617,
+   "sha256": "9cdbe342d7feeb4176464f44b3bc53252dc3c1f1dd6657029188f4f836eb63ef",
+   "bytes": 494996,
+   "triangles": 22667,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored the omitted r7-rail surfaces. One copy per double-sided face. Closed 60 gaps along the edge of the southeast stairs in both models. Restored six triangles along the north horizontal window frames. Removed 12 fully covered double-sided faces, retaining the stair repair. Restored one visible 55 mm mullion on the lower south-east glazed wall. The original close junction to the horizontal rail remains.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "0f7590eb0886a74d25fa4df2b11e3e1fa60be9248c5b02ba3df625016ff8e1c0"
+   "source_sha256": "f6049a197d860ea855473d4beae7b287925ce0224dc63248e23b9d52ce25dbc4"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -306,7 +306,7 @@
   "v015_base_lod0_sha256": "e5590e6384f038ec7b80565d317107d38ccba1e1d1f1ec83d2d4718cc7720f24",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T21:56:34+09:00",
+ "exported": "2026-12-20T05:26:45+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -329,6 +329,6 @@
    "terracotta": 130.8,
    "wood": 166.9
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

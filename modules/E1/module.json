@@ -24,8 +24,8 @@
  "files": {
   "lod0": {
    "file": "E1.glb",
-   "bytes": 3834136,
-   "triangles": 54548,
+   "bytes": 3801312,
+   "triangles": 54065,
    "materials": 10,
    "primitives": 10,
    "nodes": 10,
@@ -34,15 +34,15 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
+   "sha256": "43ad5ffa9b3585ab3f383415e575aefce0164e09ceab26a428be312cdf0ec22d"
   },
   "lod1": {
    "generator": "tools/build_lod1.py",
-   "source_note": "Welded per primitive. Original node transforms and ten PBR materials retained. Replaces the unused legacy file.",
+   "source_note": "Retained garden paths and planting fixes. Trimmed east and west glazing only where it was coplanar with the stone parapet. Joined the two convention hall bands and removed the enclosed end caps. Removed 3 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
    "file": "E1.lod1.glb",
-   "sha256": "6babfa2dd4a7122e0eb535287ef309fccde10b144fdaa9d41ff05d1ddd5cc0ed",
-   "bytes": 760108,
-   "triangles": 54545,
+   "sha256": "63c620fab17cb221137bbbe655b0e7cd1246e63ef2610fd4b4e002939d461362",
+   "bytes": 752140,
+   "triangles": 54065,
    "materials": 10,
    "textures": 0,
    "images": 0,
@@ -51,7 +51,7 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5"
+   "source_sha256": "43ad5ffa9b3585ab3f383415e575aefce0164e09ceab26a428be312cdf0ec22d"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -224,12 +224,15 @@
   "bake_status": "not-baked",
   "source": "Blender component reconstruction; photo references not textures",
   "integration": "o347_e1_logo_v4",
-  "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f"
+  "normal_input_authority_sha256": "87d63bcc22855467d29106758f70f2d3c5cbc46a92c2de85953d487f1fb7c72f",
+  "v015_base_lod0_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T21:49:10+09:00",
+ "exported": "2026-12-20T07:22:53+09:00",
  "style": "authored",
  "clean_materials": {
-  "status": "E1 authored opaque material preservation after normal clean/export"
+  "status": "E1 authored opaque material preservation after normal clean/export",
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  },
  "o347_e1_logo_v4": {
   "source_sha256": "39b9dcb4032b162ef4be1b0402f5692595c9490c90d18f16bf07faa519066cd5",

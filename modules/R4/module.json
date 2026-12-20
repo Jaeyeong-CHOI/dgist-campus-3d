@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "R4.glb",
-   "sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6",
-   "bytes": 7431164,
-   "triangles": 103042,
+   "sha256": "a43a5e07801c51ba6c682a915247f1fb5c5bec281e78b64e57a4457f668320a3",
+   "bytes": 7431092,
+   "triangles": 103030,
    "materials": 43,
    "textures": 0,
    "images": 0,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "R4.lod1.glb",
-   "sha256": "a24fca649d726b28c4bf5a9ae68b2cdc1cda79d68d58ce47a07f1d60b5de1ee1",
-   "bytes": 349600,
-   "triangles": 20748,
+   "sha256": "7a6da3499df9bdabf2825ee8da7a7defe7868945c5421a984d3232e75ba8e202",
+   "bytes": 831332,
+   "triangles": 49263,
    "materials": 2,
    "textures": 0,
    "images": 0,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Preserve previous same-winding duplicate cleanup. Restored west window returns from 100 mm surviving sections, split overlapping frame fronts and extended pane backs to the wall in LOD1 only. Manual correction. Restored missing front halves on 108 vertical frames and closed exposed returns on the south wing in LOD1 only. Removed one triangle from each of 290 exact reverse duplicates in double-sided distance materials. LOD0 was unavailable for direct comparison. Restored 586 visible mullion return, cap, railing and beam faces from the recovered LOD0. Existing unresolved open edges and other omitted detail remain documented. Removed 12 exact collinear zero-area triangles from the recovered LOD0. Distance geometry remains unchanged. Restored rear window frames and six levels of north balcony railings using detail-model dimensions. Existing surfaces, placement, heights and audit verdicts unchanged. See comparison and 0.1.5 changelog. Rebuilt east tile joints using 59 existing LOD0 strips merged at 490 crossings; restored front/side surfaces only using source modeled dimensions. Wall-facing backs are intentionally open; western joint grid and roof remain unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "4cbf60b40ea9bc860e29ca59d842a1ddb4236c56377ea6871a38487ffebf6da6"
+   "source_sha256": "a43a5e07801c51ba6c682a915247f1fb5c5bec281e78b64e57a4457f668320a3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -328,7 +328,7 @@
   "v015_base_lod0_sha256": "b144f687295dfb979dd8dc37b6ac786de474f3f456e155edd6551a0d4679a055",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T08:22:16+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -350,6 +350,6 @@
    "roof": 1450.2,
    "spandrel": 291.3
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

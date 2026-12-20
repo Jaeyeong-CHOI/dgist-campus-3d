@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "GUEST.glb",
-   "sha256": "5707511a11100ce4135b658c7f4bbeab1a0cc46788fedd9633798e2dc739d912",
-   "bytes": 1483696,
-   "triangles": 6024,
+   "sha256": "a41224a56fbfb7e21719c9ca9439481b505013de60fa6e5431fc6676a0880863",
+   "bytes": 1477572,
+   "triangles": 5916,
    "materials": 33,
    "textures": 16,
    "images": 16,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "GUEST.lod1.glb",
-   "sha256": "08177b225dd0da1f0112862a74f1f9dccbb984dce1a55bc573122aa852aa11f5",
-   "bytes": 115488,
-   "triangles": 5989,
+   "sha256": "166e9e7b7313440ac30013a5c951f28bf19c785d95586a0c519ecd20e7cb0d8c",
+   "bytes": 114000,
+   "triangles": 5890,
    "materials": 4,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Remove coincident west glazing and frame faces and extend the frame backs to the pane as in LOD0. Joined the adjacent five bays and removed one fully covered pane triangle.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "5707511a11100ce4135b658c7f4bbeab1a0cc46788fedd9633798e2dc739d912"
+   "source_sha256": "a41224a56fbfb7e21719c9ca9439481b505013de60fa6e5431fc6676a0880863"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -314,7 +314,7 @@
   "v015_base_lod0_sha256": "b9c06404977cece410c275b75b83b54380bfd3c62830880aa67689ab613519d5",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T05:01:30+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -335,6 +335,6 @@
    "spandrel": 10.1,
    "stone": 299.3
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

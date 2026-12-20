@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H302.glb",
-   "sha256": "b4f91e56b603c6c376d7a1fc045e46bc148504a62505a59b03a99e21ff325b0c",
-   "bytes": 3990152,
-   "triangles": 51275,
+   "sha256": "5c77adedcba11a427223a6072fa3ae3e3a3ead0e4d71883e614137b795af0d03",
+   "bytes": 4103444,
+   "triangles": 51130,
    "materials": 42,
    "textures": 18,
    "images": 18,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "H302.lod1.glb",
-   "sha256": "a1f7b687d1b6b71cab088b4999bc1698947ca02bb57393e25f9c19ef03cc89f5",
-   "bytes": 309384,
-   "triangles": 14915,
-   "materials": 5,
-   "textures": 2,
-   "images": 2,
-   "primitives": 5,
+   "sha256": "52c5d73c42ab80ffd4754144ced0c1b00ffa66d8a2cd92908e07be95fd84bb03",
+   "bytes": 788908,
+   "triangles": 25743,
+   "materials": 8,
+   "textures": 6,
+   "images": 6,
+   "primitives": 8,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored selected window divider seals and front faces of window guard rails. Preserve manually reviewed trim and existing colours when rebuilding. Matched 48 shaft frame faces to LOD0. Restored 48 missing frame triangles. Removed 32 fully covered triangles from double-sided glass. Transferred brick UVs and vertex colors for 5678 uniquely matching faces with a 256px procedural tile from the detail model. Extended the same procedural finish to 826 more faces with unmodulated brick UVs from LOD0. Restored procedural roof panel grid, tint and reflectance on 42 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 607 far triangles, preserving corner tints and UVs. Restored exposed vent-shadow cladding and vent surfaces from the detail model. Restored 3570 exposed guard rail returns connected to the existing fronts. Restored visible bronze vent louvers, silver guard bars and their supports over the retained reviewed railing side faces. Removed 21 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained. Restored eight vertical window dividers (16 exact current detail-model faces) in far matte using existing tint; horizontal edge trial rejected.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "b4f91e56b603c6c376d7a1fc045e46bc148504a62505a59b03a99e21ff325b0c"
+   "source_sha256": "5c77adedcba11a427223a6072fa3ae3e3a3ead0e4d71883e614137b795af0d03"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -354,7 +354,7 @@
   "v015_base_lod0_sha256": "45215bb0d8196e962748ad615235a5b6e6d7ab8ff49ef2aa40b06f89fd1e5e6c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T07:26:15+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -376,6 +376,6 @@
    "roof": 538.8,
    "roofmetal": 95.5
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

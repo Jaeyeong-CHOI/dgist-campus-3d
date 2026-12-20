@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "49e356960934650479a0b104641532846a394ef447b788b44204fc52e71803ea",
-   "bytes": 2256908,
-   "triangles": 29157,
+   "sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07",
+   "bytes": 2248568,
+   "triangles": 28920,
    "materials": 50,
    "textures": 17,
    "images": 17,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "10adff78bc9e5e03b1fcbf6d2b78ef3e4a1f0581da6ee7f677a24a5454de97a9",
-   "bytes": 382984,
-   "triangles": 18271,
-   "materials": 6,
-   "textures": 3,
-   "images": 3,
-   "primitives": 6,
-   "nodes": 1,
+   "sha256": "c020cb9d12776964cae3c1a49928b2b056ec84b351df6ab88170f0282f8d5a8c",
+   "bytes": 542068,
+   "triangles": 22681,
+   "materials": 8,
+   "textures": 8,
+   "images": 8,
+   "primitives": 8,
+   "nodes": 2,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model. Restored 58 exposed lower-storey metal-frame faces and nine aluminium floor-band faces from LOD0. Buried lobby geometry remains unchanged. Restored horizontal terracotta joint fragments clipped from the current detail model on five front wall strips. Official exterior photograph supports horizontal divisions; individual dimensions derive from detail model only. Placement, heights, materials, and audit verdict unchanged. Restored source-authored grille color/normal maps, UV, normals, colors and PBR to 32 matching rooftop VRF grille faces in separate identity mesh. Shape unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "49e356960934650479a0b104641532846a394ef447b788b44204fc52e71803ea"
+   "source_sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T08:19:12+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -240,6 +240,6 @@
    "spandrel": 29.8,
    "terracotta": 3666.6
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

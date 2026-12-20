@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E7.glb",
-   "sha256": "369f8436ebee55ad7c6c54c15df1fed8cac408ab96f92ec9ed287229a850539d",
-   "bytes": 3758832,
-   "triangles": 63272,
+   "sha256": "c26a6ab7342d1bb03f68bfbe3b3f0bc32f837a9c4dd6060893bc1f5ea12e29c5",
+   "bytes": 3745924,
+   "triangles": 62579,
    "materials": 44,
    "textures": 14,
    "images": 14,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E7.lod1.glb",
-   "sha256": "679482df344393ac4d8eb3a0fa9d4b321e39782da98bbec67b5ee29414af12cc",
-   "bytes": 921688,
-   "triangles": 43100,
+   "sha256": "e98f0278d3bfe9d83542dc53ac43449f30f54506081a92c51683f77948adf6b8",
+   "bytes": 1204708,
+   "triangles": 57053,
    "materials": 4,
    "textures": 2,
    "images": 2,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Kept the original courtyard frames and applied the detailed per-vertex tint of the corner glazing. Retained all nonduplicated corner-band frame faces including oblique returns. Corrected ridge cap UVs in LOD0 only. Restored 7,075 visible exterior joint faces. Roof-joint candidates with uncertain support relationships were excluded. Restored 603 clipped exterior-joint faces that resolve the remaining reviewed façade samples. Unsupported roof joints were excluded. Restored two exact detail-model northern facade joint triangles at existing LOD1 vertices. Existing materials and bounds retained; open edges +2.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "369f8436ebee55ad7c6c54c15df1fed8cac408ab96f92ec9ed287229a850539d"
+   "source_sha256": "c26a6ab7342d1bb03f68bfbe3b3f0bc32f837a9c4dd6060893bc1f5ea12e29c5"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -290,7 +290,7 @@
   "v015_base_lod0_sha256": "b1fe732f4539fd8a91c6031e7eebb639fa69bedb8904272da4b78a1419262d5c",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T07:24:13+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -311,6 +311,6 @@
    "roofmetal": 915.9,
    "spandrel": 1083.7
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

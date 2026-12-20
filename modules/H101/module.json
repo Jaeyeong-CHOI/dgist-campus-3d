@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "H101.glb",
-   "sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d",
-   "bytes": 1768948,
-   "triangles": 18504,
+   "sha256": "f4fbf9548e30f3d7843c4c7b2b5a1c1afcffad8f9faa46c92ca7db44140038a1",
+   "bytes": 1793036,
+   "triangles": 18305,
    "materials": 29,
    "textures": 17,
    "images": 17,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "H101.lod1.glb",
-   "sha256": "59eabebad9fa3274de5b6bc214f056b00251f584a61388c8c9e2eec635437d21",
-   "bytes": 293484,
-   "triangles": 14239,
-   "materials": 4,
-   "textures": 1,
-   "images": 1,
-   "primitives": 4,
+   "sha256": "cc4a5e72de1585902954d67fc5d9ad755b5410fe6d6a824b7d4a7a5175cc9866",
+   "bytes": 469320,
+   "triangles": 16607,
+   "materials": 7,
+   "textures": 5,
+   "images": 5,
+   "primitives": 7,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored selected window divider seals and exposed window frames. Preserve manually reviewed trim and existing colours when rebuilding. Transferred brick UVs and vertex colors for 3819 uniquely matching faces with a 256px procedural tile from the detail model. Matched 9 shaft frame triangles, restored 9 missing triangles and kept only the visible glazing. Removed duplicate undersides of double-sided solar modules. Restored procedural roof panel grid, tint and reflectance on 98 far triangles. Carried the authored window colour and metallic-roughness maps at 256 px onto 186 far triangles, preserving corner tints and UVs. Restored 282 visible triangles of the anodized window frames. Removed 19 exact zero-area triangles from detailed model; nonzero corner attributes and positive-area bounds remain unchanged. Existing audit verdict retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d"
+   "source_sha256": "f4fbf9548e30f3d7843c4c7b2b5a1c1afcffad8f9faa46c92ca7db44140038a1"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -300,9 +300,11 @@
    }
   ],
   "license_class": "A",
-  "license_class_ko": "재배포 가능(출처 표시)"
+  "license_class_ko": "재배포 가능(출처 표시)",
+  "v015_base_lod0_sha256": "04f95c1f5a77c0e25fb17b6d48222183b57baee98dc28cae35661a9501e7441d",
+  "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T07:22:53+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -324,6 +326,6 @@
    "roof": 835.8,
    "roofmetal": 84.7
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

@@ -16,9 +16,9 @@
  "files": {
   "lod0": {
    "file": "E16.glb",
-   "sha256": "a6bbb4505e7705e43c2444a7b550ef86a34246d772becd3fdfd81357f62fd950",
-   "bytes": 1853064,
-   "triangles": 15979,
+   "sha256": "f025082bdff5a96c63927878ace873e86ef2c61d2f300d60064c4600b0961bd3",
+   "bytes": 1850192,
+   "triangles": 15863,
    "materials": 42,
    "textures": 14,
    "images": 14,
@@ -30,9 +30,9 @@
   },
   "lod1": {
    "file": "E16.lod1.glb",
-   "sha256": "6902fd578b2694aa9a43922123afcd8714df3746b4073552b23117fcae76b2ee",
-   "bytes": 369072,
-   "triangles": 15764,
+   "sha256": "143408702f9018d27c30f79bc27d2e1f6575435ccfdd2f20f19287f87256d5ec",
+   "bytes": 373408,
+   "triangles": 15751,
    "materials": 3,
    "textures": 1,
    "images": 1,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Restored per-vertex glass tint from detailed baseColorFactor and COLOR_0. Position and UV unchanged. Detailed south fin normals and UVs corrected. Existing far file retained. Oriented 90 white panel faces consistently in both models. Recomputed corner panel hard-fold normals on LOD0 only; unchanged geometry, textures, material and UV.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "a6bbb4505e7705e43c2444a7b550ef86a34246d772becd3fdfd81357f62fd950"
+   "source_sha256": "f025082bdff5a96c63927878ace873e86ef2c61d2f300d60064c4600b0961bd3"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -270,7 +270,7 @@
   "v015_base_lod0_sha256": "669bbf7ef6744a8f20670f1631deaeda4a345ca11ea75ee9fbf9177766dbf8d6",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T21:56:34+09:00",
+ "exported": "2026-12-20T08:11:25+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -291,6 +291,6 @@
    "spandrel": 145.8,
    "stone": 515.4
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }

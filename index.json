@@ -1,8 +1,8 @@
 {
  "name": "DGIST campus 3D — interim snapshot",
  "version": "0.1.5",
- "build": "c9a3def668e3",
- "generated": "2026-12-19T21:56:34+09:00",
+ "build": "f3d26f5c76d8",
+ "generated": "2026-12-20T08:22:16+09:00",
  "frame": {
   "origin_wgs84": [
    128.457,
@@ -22,8 +22,8 @@
    "name": "대학본부",
    "lod0": "modules/E1/E1.glb",
    "lod1": "modules/E1/E1.lod1.glb",
-   "bytes": 3834136,
-   "triangles": 54548,
+   "bytes": 3801312,
+   "triangles": 54065,
    "translation": [
     0,
     0,
@@ -34,7 +34,7 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 53.69995628914566,
-   "v": "39b9dcb4032b",
+   "v": "43ad5ffa9b35",
    "style": "authored",
    "stages": [
     [
@@ -58,18 +58,18 @@
      false
     ]
    ],
-   "updated": "2026-11-29T09:09:54+09:00",
-   "lod1_v": "6babfa2dd4a7",
-   "lod1_bytes": 760108,
-   "lod1_updated": "2026-12-19T21:49:10+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_v": "63c620fab17c",
+   "lod1_bytes": 752140,
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E14",
    "name": "유리온실",
    "lod0": "modules/E14/E14.glb",
    "lod1": "modules/E14/E14.lod1.glb",
-   "bytes": 327096,
-   "triangles": 1852,
+   "bytes": 316296,
+   "triangles": 1732,
    "translation": [
     213.95,
     80.266,
@@ -80,9 +80,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 7.6,
-   "v": "87dba71ef7cd",
-   "lod1_bytes": 68052,
-   "lod1_v": "9691dd8a66a7",
+   "v": "f4f6e4b59f7e",
+   "lod1_bytes": 66052,
+   "lod1_v": "b171ca1f00a9",
    "style": "clean",
    "stages": [
     [
@@ -106,15 +106,15 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_updated": "2026-12-20T05:05:17+09:00"
   },
   {
    "id": "E15",
    "name": "야외음악당",
    "lod0": "modules/E15/E15.glb",
    "lod1": "modules/E15/E15.lod1.glb",
-   "bytes": 781948,
+   "bytes": 641556,
    "triangles": 2992,
    "translation": [
     239.68,
@@ -126,9 +126,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 5.35,
-   "v": "09b6350e6f3c",
-   "lod1_bytes": 47044,
-   "lod1_v": "0ed00f3e4a49",
+   "v": "6faaffdd9646",
+   "lod1_bytes": 62720,
+   "lod1_v": "8c1c9b20a540",
    "style": "clean",
    "stages": [
     [
@@ -152,16 +152,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:05:17+09:00",
+   "lod1_updated": "2026-12-20T04:17:43+09:00"
   },
   {
    "id": "E16",
    "name": "비슬창의융합관",
    "lod0": "modules/E16/E16.glb",
    "lod1": "modules/E16/E16.lod1.glb",
-   "bytes": 1853064,
-   "triangles": 15979,
+   "bytes": 1850192,
+   "triangles": 15863,
    "translation": [
     104.36,
     80.926,
@@ -172,9 +172,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 21.1,
-   "v": "a6bbb4505e77",
-   "lod1_bytes": 369072,
-   "lod1_v": "6902fd578b26",
+   "v": "f025082bdff5",
+   "lod1_bytes": 373408,
+   "lod1_v": "143408702f90",
    "style": "clean",
    "stages": [
     [
@@ -198,16 +198,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T08:11:25+09:00",
+   "lod1_updated": "2026-12-20T04:57:38+09:00"
   },
   {
    "id": "E2",
    "name": "화학물리학관",
    "lod0": "modules/E2/E2.glb",
    "lod1": "modules/E2/E2.glb",
-   "bytes": 1669264,
-   "triangles": 23922,
+   "bytes": 1668408,
+   "triangles": 23907,
    "translation": [
     -369.94,
     76.737,
@@ -218,9 +218,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.9630012512207,
-   "v": "2d3f13f1a3a6",
-   "lod1_bytes": 1669264,
-   "lod1_v": "2d3f13f1a3a6",
+   "v": "09de26a7a5d1",
+   "lod1_bytes": 1668408,
+   "lod1_v": "09de26a7a5d1",
    "style": "clean",
    "stages": [
     [
@@ -244,16 +244,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:49:10+09:00",
-   "lod1_updated": "2026-12-19T21:49:10+09:00"
+   "updated": "2026-12-20T08:22:16+09:00",
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "E3",
    "name": "전기전자컴퓨터공학관",
    "lod0": "modules/E3/E3.glb",
    "lod1": "modules/E3/E3.glb",
-   "bytes": 5286856,
-   "triangles": 38068,
+   "bytes": 4250744,
+   "triangles": 35788,
    "translation": [
     -351.77,
     76.298,
@@ -264,9 +264,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 38.59059524536133,
-   "v": "72a0b9604756",
-   "lod1_bytes": 5286856,
-   "lod1_v": "72a0b9604756",
+   "v": "53eea4149d18",
+   "lod1_bytes": 4250744,
+   "lod1_v": "53eea4149d18",
    "style": "authored",
    "stages": [
     [
@@ -290,16 +290,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:49:10+09:00",
-   "lod1_updated": "2026-12-19T21:49:10+09:00"
+   "updated": "2026-12-20T08:16:40+09:00",
+   "lod1_updated": "2026-12-20T08:16:40+09:00"
   },
   {
    "id": "E4",
    "name": "뇌과학관",
    "lod0": "modules/E4/E4.glb",
    "lod1": "modules/E4/E4.lod1.glb",
-   "bytes": 4164712,
-   "triangles": 42580,
+   "bytes": 3637884,
+   "triangles": 42428,
    "translation": [
     -346.57,
     78.937,
@@ -310,9 +310,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 34.66,
-   "v": "14baa3b0acd1",
-   "lod1_bytes": 458168,
-   "lod1_v": "bc74dd3a55e8",
+   "v": "b8f5529eb2e4",
+   "lod1_bytes": 925052,
+   "lod1_v": "761b161a99a6",
    "style": "clean",
    "stages": [
     [
@@ -336,16 +336,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:49:10+09:00",
-   "lod1_updated": "2026-12-19T21:49:10+09:00"
+   "updated": "2026-12-20T04:18:55+09:00",
+   "lod1_updated": "2026-12-20T08:16:40+09:00"
   },
   {
    "id": "E5",
    "name": "로봇및기계전자공학관",
    "lod0": "modules/E5/E5.glb",
    "lod1": "modules/E5/E5.lod1.glb",
-   "bytes": 4902104,
-   "triangles": 41167,
+   "bytes": 3645616,
+   "triangles": 41005,
    "translation": [
     -321.11,
     82.984,
@@ -356,9 +356,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 28.62,
-   "v": "5a4caab82fed",
-   "lod1_bytes": 420104,
-   "lod1_v": "b91e27bcec56",
+   "v": "b8bc0eb650aa",
+   "lod1_bytes": 788292,
+   "lod1_v": "e63c57b39c75",
    "style": "clean",
    "stages": [
     [
@@ -382,16 +382,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T03:21:35+09:00",
+   "lod1_updated": "2026-12-20T08:16:40+09:00"
   },
   {
    "id": "E6",
    "name": "에너지시스템공학관",
    "lod0": "modules/E6/E6.glb",
    "lod1": "modules/E6/E6.lod1.glb",
-   "bytes": 3914728,
-   "triangles": 40754,
+   "bytes": 3597200,
+   "triangles": 34676,
    "translation": [
     -296.12,
     87.998,
@@ -402,9 +402,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 29.8,
-   "v": "75ae0fe7fe4f",
-   "lod1_bytes": 366232,
-   "lod1_v": "64191e4e9861",
+   "v": "021703bf3ce6",
+   "lod1_bytes": 810664,
+   "lod1_v": "890b2c436ec6",
    "style": "clean",
    "stages": [
     [
@@ -428,16 +428,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T02:20:56+09:00",
+   "lod1_updated": "2026-12-20T08:16:40+09:00"
   },
   {
    "id": "E7",
    "name": "컨실리언스홀",
    "lod0": "modules/E7/E7.glb",
    "lod1": "modules/E7/E7.lod1.glb",
-   "bytes": 3758832,
-   "triangles": 63272,
+   "bytes": 3745924,
+   "triangles": 62579,
    "translation": [
     -288.59,
     73.96,
@@ -448,9 +448,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 22.4,
-   "v": "369f8436ebee",
-   "lod1_bytes": 921688,
-   "lod1_v": "679482df3443",
+   "v": "c26a6ab7342d",
+   "lod1_bytes": 1204708,
+   "lod1_v": "e98f0278d3bf",
    "style": "clean",
    "stages": [
     [
@@ -474,16 +474,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T04:57:38+09:00",
+   "lod1_updated": "2026-12-20T07:24:13+09:00"
   },
   {
    "id": "E8",
    "name": "학술정보관",
    "lod0": "modules/E8/E8.glb",
    "lod1": "modules/E8/E8.lod1.glb",
-   "bytes": 4420024,
-   "triangles": 46760,
+   "bytes": 4396232,
+   "triangles": 46401,
    "translation": [
     -166.5,
     80.009,
@@ -494,9 +494,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 25.39,
-   "v": "e737363e06f8",
-   "lod1_bytes": 677196,
-   "lod1_v": "4b9c07924a5e",
+   "v": "487327ff66fa",
+   "lod1_bytes": 859684,
+   "lod1_v": "f5256de22c32",
    "style": "clean",
    "stages": [
     [
@@ -520,16 +520,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T04:57:38+09:00",
+   "lod1_updated": "2026-12-20T08:16:40+09:00"
   },
   {
    "id": "GUEST",
    "name": "영빈관",
    "lod0": "modules/GUEST/GUEST.glb",
    "lod1": "modules/GUEST/GUEST.lod1.glb",
-   "bytes": 1483696,
-   "triangles": 6024,
+   "bytes": 1477572,
+   "triangles": 5916,
    "translation": [
     -145.26,
     95.14,
@@ -540,9 +540,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 8.12,
-   "v": "5707511a1110",
-   "lod1_bytes": 115488,
-   "lod1_v": "08177b225dd0",
+   "v": "a41224a56fbf",
+   "lod1_bytes": 114000,
+   "lod1_v": "166e9e7b7313",
    "style": "clean",
    "stages": [
     [
@@ -566,16 +566,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:01:30+09:00",
+   "lod1_updated": "2026-12-20T05:01:30+09:00"
   },
   {
    "id": "H101",
    "name": "비슬빌리지 H101",
    "lod0": "modules/H101/H101.glb",
    "lod1": "modules/H101/H101.lod1.glb",
-   "bytes": 1768948,
-   "triangles": 18504,
+   "bytes": 1793036,
+   "triangles": 18305,
    "translation": [
     406.77,
     77.455,
@@ -586,9 +586,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 10.1,
-   "v": "04f95c1f5a77",
-   "lod1_bytes": 293484,
-   "lod1_v": "59eabebad9fa",
+   "v": "f4fbf9548e30",
+   "lod1_bytes": 469320,
+   "lod1_v": "cc4a5e72de15",
    "style": "clean",
    "stages": [
     [
@@ -612,16 +612,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:52:04+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T05:06:22+09:00"
   },
   {
    "id": "H201",
    "name": "학생생활관 H201",
    "lod0": "modules/H201/H201.glb",
    "lod1": "modules/H201/H201.lod1.glb",
-   "bytes": 2686364,
-   "triangles": 33531,
+   "bytes": 2759500,
+   "triangles": 32869,
    "translation": [
     414.79,
     78.836,
@@ -632,9 +632,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "a0f20b658487",
-   "lod1_bytes": 417516,
-   "lod1_v": "6d66a1e1f407",
+   "v": "aa18439fdcb5",
+   "lod1_bytes": 924184,
+   "lod1_v": "b86e0370621d",
    "style": "clean",
    "stages": [
     [
@@ -658,16 +658,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:26:15+09:00",
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H202",
    "name": "학생생활관 H202",
    "lod0": "modules/H202/H202.glb",
    "lod1": "modules/H202/H202.lod1.glb",
-   "bytes": 2648756,
-   "triangles": 35097,
+   "bytes": 2778252,
+   "triangles": 35041,
    "translation": [
     467.54,
     82.753,
@@ -678,9 +678,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "e01c6e2bc333",
-   "lod1_bytes": 315700,
-   "lod1_v": "b9a088126fb3",
+   "v": "29bca716fead",
+   "lod1_bytes": 889284,
+   "lod1_v": "72ac01dc4255",
    "style": "clean",
    "stages": [
     [
@@ -704,16 +704,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:47+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H203",
    "name": "학생생활관 H203",
    "lod0": "modules/H203/H203.glb",
    "lod1": "modules/H203/H203.lod1.glb",
-   "bytes": 2687000,
-   "triangles": 35243,
+   "bytes": 2805316,
+   "triangles": 35156,
    "translation": [
     470.0,
     77.419,
@@ -724,9 +724,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "c81116ee0146",
-   "lod1_bytes": 333676,
-   "lod1_v": "939c87642767",
+   "v": "7935886342a0",
+   "lod1_bytes": 894756,
+   "lod1_v": "5a0770561f33",
    "style": "clean",
    "stages": [
     [
@@ -750,16 +750,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:13:38+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H204",
    "name": "학생생활관 H204",
    "lod0": "modules/H204/H204.glb",
    "lod1": "modules/H204/H204.lod1.glb",
-   "bytes": 2588808,
-   "triangles": 33745,
+   "bytes": 2675840,
+   "triangles": 33641,
    "translation": [
     419.23,
     75.84,
@@ -770,9 +770,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.2,
-   "v": "dac4a2b1de20",
-   "lod1_bytes": 302940,
-   "lod1_v": "46201118cd23",
+   "v": "36cfd44f617b",
+   "lod1_bytes": 844556,
+   "lod1_v": "66f8fb4cfbb6",
    "style": "clean",
    "stages": [
     [
@@ -796,16 +796,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:49+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H205",
    "name": "학생생활관 H205",
    "lod0": "modules/H205/H205.glb",
    "lod1": "modules/H205/H205.lod1.glb",
-   "bytes": 2939204,
-   "triangles": 37306,
+   "bytes": 3072016,
+   "triangles": 36929,
    "translation": [
     529.02,
     85.302,
@@ -816,9 +816,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "9ac4a4307a14",
-   "lod1_bytes": 519904,
-   "lod1_v": "008d50e97872",
+   "v": "37b12b405f45",
+   "lod1_bytes": 924864,
+   "lod1_v": "a054632a2ff3",
    "style": "clean",
    "stages": [
     [
@@ -842,16 +842,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H206",
    "name": "학생생활관 H206",
    "lod0": "modules/H206/H206.glb",
    "lod1": "modules/H206/H206.lod1.glb",
-   "bytes": 3051352,
-   "triangles": 39612,
+   "bytes": 3161984,
+   "triangles": 39139,
    "translation": [
     569.31,
     86.83,
@@ -862,9 +862,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "2fe0356fa223",
-   "lod1_bytes": 542220,
-   "lod1_v": "296122749f0b",
+   "v": "214f61abfe2d",
+   "lod1_bytes": 963688,
+   "lod1_v": "8b29415b4e94",
    "style": "clean",
    "stages": [
     [
@@ -888,16 +888,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T07:19:12+09:00",
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H207",
    "name": "학생생활관 H207",
    "lod0": "modules/H207/H207.glb",
    "lod1": "modules/H207/H207.lod1.glb",
-   "bytes": 3026568,
-   "triangles": 41521,
+   "bytes": 3165584,
+   "triangles": 40812,
    "translation": [
     534.18,
     81.321,
@@ -908,9 +908,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 31.3,
-   "v": "5067973d44ee",
-   "lod1_bytes": 605740,
-   "lod1_v": "77402aec48c4",
+   "v": "4c37924dcd9e",
+   "lod1_bytes": 1007904,
+   "lod1_v": "120b61594616",
    "style": "clean",
    "stages": [
     [
@@ -934,16 +934,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:11:25+09:00"
   },
   {
    "id": "H301",
    "name": "비슬빌리지 H301",
    "lod0": "modules/H301/H301.glb",
    "lod1": "modules/H301/H301.lod1.glb",
-   "bytes": 4161688,
-   "triangles": 54697,
+   "bytes": 4299404,
+   "triangles": 54550,
    "translation": [
     407.17,
     71.699,
@@ -954,9 +954,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "08eb7454099f",
-   "lod1_bytes": 304564,
-   "lod1_v": "ef9aa9450d9f",
+   "v": "07b3fe66601b",
+   "lod1_bytes": 822732,
+   "lod1_v": "033dbcfd44b0",
    "style": "clean",
    "stages": [
     [
@@ -980,16 +980,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H302",
    "name": "비슬빌리지 H302",
    "lod0": "modules/H302/H302.glb",
    "lod1": "modules/H302/H302.lod1.glb",
-   "bytes": 3990152,
-   "triangles": 51275,
+   "bytes": 4103444,
+   "triangles": 51130,
    "translation": [
     502.68,
     73.383,
@@ -1000,9 +1000,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "b4f91e56b603",
-   "lod1_bytes": 309384,
-   "lod1_v": "a1f7b687d1b6",
+   "v": "5c77adedcba1",
+   "lod1_bytes": 788908,
+   "lod1_v": "52c5d73c42ab",
    "style": "clean",
    "stages": [
     [
@@ -1026,16 +1026,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T07:26:15+09:00"
   },
   {
    "id": "H401",
    "name": "비슬빌리지 H401",
    "lod0": "modules/H401/H401.glb",
    "lod1": "modules/H401/H401.lod1.glb",
-   "bytes": 3799520,
-   "triangles": 49210,
+   "bytes": 3906736,
+   "triangles": 49051,
    "translation": [
     393.86,
     69.198,
@@ -1046,9 +1046,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 36.0,
-   "v": "9f3920cf8812",
-   "lod1_bytes": 304396,
-   "lod1_v": "1001c24dd19a",
+   "v": "6291d5d2774f",
+   "lod1_bytes": 843944,
+   "lod1_v": "0255b57b592b",
    "style": "clean",
    "stages": [
     [
@@ -1072,16 +1072,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:50+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H402",
    "name": "비슬빌리지 H402",
    "lod0": "modules/H402/H402.glb",
    "lod1": "modules/H402/H402.lod1.glb",
-   "bytes": 2844016,
-   "triangles": 33784,
+   "bytes": 2899568,
+   "triangles": 33329,
    "translation": [
     457.36,
     69.735,
@@ -1092,9 +1092,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 35.08,
-   "v": "18c9d0ab9aab",
-   "lod1_bytes": 278312,
-   "lod1_v": "fd6d7e238356",
+   "v": "09003b198174",
+   "lod1_bytes": 644040,
+   "lod1_v": "93fbf735d816",
    "style": "clean",
    "stages": [
     [
@@ -1118,16 +1118,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:52+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H403",
    "name": "비슬빌리지 H403",
    "lod0": "modules/H403/H403.glb",
    "lod1": "modules/H403/H403.lod1.glb",
-   "bytes": 2939932,
-   "triangles": 42871,
+   "bytes": 3144796,
+   "triangles": 42250,
    "translation": [
     359.93,
     77.306,
@@ -1138,9 +1138,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.14,
-   "v": "c97e3236bc37",
-   "lod1_bytes": 548832,
-   "lod1_v": "406a1269944b",
+   "v": "54920f472aae",
+   "lod1_bytes": 977384,
+   "lod1_v": "c5e0b1d6c9dc",
    "style": "clean",
    "stages": [
     [
@@ -1164,16 +1164,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:53+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:19:12+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H404",
    "name": "비슬빌리지 H404",
    "lod0": "modules/H404/H404.glb",
    "lod1": "modules/H404/H404.lod1.glb",
-   "bytes": 2582884,
-   "triangles": 34400,
+   "bytes": 2741788,
+   "triangles": 33734,
    "translation": [
     356.86,
     74.311,
@@ -1184,9 +1184,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.14,
-   "v": "4b7d6b3a3313",
-   "lod1_bytes": 454384,
-   "lod1_v": "2adc0ec2f9fb",
+   "v": "0f54bd4f834e",
+   "lod1_bytes": 787208,
+   "lod1_v": "008ea11528d5",
    "style": "clean",
    "stages": [
     [
@@ -1210,16 +1210,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:05:45+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:19:12+09:00",
+   "lod1_updated": "2026-12-20T08:17:18+09:00"
   },
   {
    "id": "H405",
    "name": "비슬빌리지 H405",
    "lod0": "modules/H405/H405.glb",
    "lod1": "modules/H405/H405.lod1.glb",
-   "bytes": 2019280,
-   "triangles": 27053,
+   "bytes": 2176600,
+   "triangles": 26479,
    "translation": [
     343.79,
     73.441,
@@ -1230,9 +1230,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.14,
-   "v": "d2fd6eb40b4e",
-   "lod1_bytes": 347004,
-   "lod1_v": "f1d181afc502",
+   "v": "2f5a05be27f7",
+   "lod1_bytes": 630524,
+   "lod1_v": "e8e7d477307a",
    "style": "clean",
    "stages": [
     [
@@ -1256,16 +1256,16 @@
      false
     ]
    ],
-   "updated": "2026-11-28T13:04:56+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T07:27:21+09:00"
   },
   {
    "id": "H501",
    "name": "국제관",
    "lod0": "modules/H501/H501.glb",
    "lod1": "modules/H501/H501.lod1.glb",
-   "bytes": 2256908,
-   "triangles": 29157,
+   "bytes": 2248568,
+   "triangles": 28920,
    "translation": [
     348.23,
     65.178,
@@ -1276,9 +1276,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.08,
-   "v": "49e356960934",
-   "lod1_bytes": 382984,
-   "lod1_v": "10adff78bc9e",
+   "v": "e80675ff2655",
+   "lod1_bytes": 542068,
+   "lod1_v": "c020cb9d1277",
    "style": "clean",
    "stages": [
     [
@@ -1302,16 +1302,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:01:30+09:00",
+   "lod1_updated": "2026-12-20T08:19:12+09:00"
   },
   {
    "id": "POND-SMALL",
    "name": "상동지 동측 소형 부속동",
    "lod0": "modules/POND-SMALL/POND-SMALL.glb",
    "lod1": "modules/POND-SMALL/POND-SMALL.lod1.glb",
-   "bytes": 497360,
-   "triangles": 1144,
+   "bytes": 479968,
+   "triangles": 619,
    "translation": [
     197.56,
     108.509,
@@ -1322,9 +1322,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 3.2,
-   "v": "44bcf0ff69f7",
-   "lod1_bytes": 15588,
-   "lod1_v": "e67aa3880998",
+   "v": "ef158f6366f6",
+   "lod1_bytes": 15592,
+   "lod1_v": "40e1358e6b8f",
    "style": "clean",
    "stages": [
     [
@@ -1348,16 +1348,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T16:51:45+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:19:49+09:00",
+   "lod1_updated": "2026-12-20T05:19:49+09:00"
   },
   {
    "id": "R1",
    "name": "연구행정동",
    "lod0": "modules/R1/R1.glb",
-   "lod1": null,
-   "bytes": 2262992,
-   "triangles": 28522,
+   "lod1": "modules/R1/R1.lod1.glb",
+   "bytes": 2222440,
+   "triangles": 27857,
    "translation": [
     28.65,
     73.104,
@@ -1368,7 +1368,7 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.2,
-   "v": "3f8790fc450f",
+   "v": "4ec4c1e5b896",
    "style": "clean",
    "stages": [
     [
@@ -1392,15 +1392,18 @@
      false
     ]
    ],
-   "updated": "2026-11-27T19:05:33+09:00"
+   "updated": "2026-12-20T07:19:12+09:00",
+   "lod1_updated": "2026-12-20T08:19:12+09:00",
+   "lod1_v": "a05d0921f7d5",
+   "lod1_bytes": 1658316
   },
   {
    "id": "R2",
    "name": "나노바이오연구동",
    "lod0": "modules/R2/R2.glb",
    "lod1": "modules/R2/R2.lod1.glb",
-   "bytes": 3394268,
-   "triangles": 37105,
+   "bytes": 3410988,
+   "triangles": 37028,
    "translation": [
     -66.21,
     74.104,
@@ -1411,9 +1414,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 30.1,
-   "v": "e91d908e306e",
-   "lod1_bytes": 508080,
-   "lod1_v": "97097be16ab6",
+   "v": "16ef083d2b4c",
+   "lod1_bytes": 704176,
+   "lod1_v": "5f592b71dd41",
    "style": "clean",
    "stages": [
     [
@@ -1437,16 +1440,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:13:38+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:14:50+09:00"
   },
   {
    "id": "R3",
    "name": "에너지연구동",
    "lod0": "modules/R3/R3.glb",
    "lod1": "modules/R3/R3.lod1.glb",
-   "bytes": 3307360,
-   "triangles": 41161,
+   "bytes": 3329016,
+   "triangles": 41440,
    "translation": [
     -52.57,
     76.164,
@@ -1457,9 +1460,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 38.44,
-   "v": "43e3b9b08d2f",
-   "lod1_bytes": 482424,
-   "lod1_v": "ff8add46b458",
+   "v": "fe6d1a4d7123",
+   "lod1_bytes": 765224,
+   "lod1_v": "ecf01da403aa",
    "style": "clean",
    "stages": [
     [
@@ -1483,16 +1486,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T16:51:45+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:02:46+09:00",
+   "lod1_updated": "2026-12-20T08:14:50+09:00"
   },
   {
    "id": "R4",
    "name": "로봇시스템·IT융합연구동",
    "lod0": "modules/R4/R4.glb",
    "lod1": "modules/R4/R4.lod1.glb",
-   "bytes": 7431164,
-   "triangles": 103042,
+   "bytes": 7431092,
+   "triangles": 103030,
    "translation": [
     27.65,
     76.427,
@@ -1503,9 +1506,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 37.77,
-   "v": "4cbf60b40ea9",
-   "lod1_bytes": 349600,
-   "lod1_v": "a24fca649d72",
+   "v": "a43a5e07801c",
+   "lod1_bytes": 831332,
+   "lod1_v": "7a6da3499df9",
    "style": "clean",
    "stages": [
     [
@@ -1529,16 +1532,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:19:12+09:00",
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "R5",
    "name": "차세대융복합연구센터",
    "lod0": "modules/R5/R5.glb",
    "lod1": "modules/R5/R5.lod1.glb",
-   "bytes": 2304792,
-   "triangles": 21165,
+   "bytes": 2311700,
+   "triangles": 21052,
    "translation": [
     90.44,
     77.957,
@@ -1549,9 +1552,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 25.0,
-   "v": "cfddcf030143",
-   "lod1_bytes": 363672,
-   "lod1_v": "5aa6c9c2ffd0",
+   "v": "3dfe7610ac80",
+   "lod1_bytes": 486192,
+   "lod1_v": "60dbcc151ad7",
    "style": "clean",
    "stages": [
     [
@@ -1575,16 +1578,16 @@
      false
     ]
    ],
-   "updated": "2026-12-19T20:29:11+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T07:22:53+09:00",
+   "lod1_updated": "2026-12-20T08:14:50+09:00"
   },
   {
    "id": "R6",
    "name": "차세대반도체융합연구소",
    "lod0": "modules/R6/R6.glb",
    "lod1": "modules/R6/R6.glb",
-   "bytes": 772656,
-   "triangles": 11756,
+   "bytes": 747272,
+   "triangles": 11472,
    "translation": [
     -47.58,
     77.829,
@@ -1595,9 +1598,9 @@
    "license_class": "A",
    "bake_status": "lagging",
    "height_m": 17.4,
-   "v": "feed1e21fed2",
-   "lod1_bytes": 772656,
-   "lod1_v": "feed1e21fed2",
+   "v": "8d17af090d4f",
+   "lod1_bytes": 747272,
+   "lod1_v": "8d17af090d4f",
    "style": "authored",
    "stages": [
     [
@@ -1621,15 +1624,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T17:13:38+09:00"
+   "updated": "2026-12-20T08:22:16+09:00",
+   "lod1_updated": "2026-12-20T08:22:16+09:00"
   },
   {
    "id": "R7",
    "name": "산학협력관",
    "lod0": "modules/R7/R7.glb",
    "lod1": "modules/R7/R7.lod1.glb",
-   "bytes": 2045164,
-   "triangles": 15271,
+   "bytes": 2014244,
+   "triangles": 14127,
    "translation": [
     -45.17,
     66.167,
@@ -1640,9 +1644,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 26.2,
-   "v": "d70d003f16c3",
-   "lod1_bytes": 304108,
-   "lod1_v": "58dcd6e7c145",
+   "v": "b04a63c0a0bf",
+   "lod1_bytes": 559284,
+   "lod1_v": "1943f3bef13c",
    "style": "clean",
    "stages": [
     [
@@ -1666,16 +1670,16 @@
      false
     ]
    ],
-   "updated": "2026-11-27T16:51:45+09:00",
-   "lod1_updated": "2026-12-19T20:29:11+09:00"
+   "updated": "2026-12-20T05:02:46+09:00",
+   "lod1_updated": "2026-12-20T07:24:13+09:00"
   },
   {
    "id": "S1",
    "name": "종합체육관",
    "lod0": "modules/S1/S1.glb",
    "lod1": "modules/S1/S1.lod1.glb",
-   "bytes": 2112300,
-   "triangles": 23965,
+   "bytes": 2108024,
+   "triangles": 23114,
    "translation": [
     229.22,
     50.377,
@@ -1686,9 +1690,9 @@
    "license_class": "A",
    "bake_status": "n/a",
    "height_m": 17.4,
-   "v": "0f7590eb0886",
-   "lod1_bytes": 456948,
-   "lod1_v": "8ae25a4417ec",
+   "v": "f6049a197d86",
+   "lod1_bytes": 494996,
+   "lod1_v": "9cdbe342d7fe",
    "style": "clean",
    "stages": [
     [
@@ -1712,8 +1716,8 @@
      false
     ]
    ],
-   "updated": "2026-12-19T21:56:34+09:00",
-   "lod1_updated": "2026-12-19T21:56:34+09:00"
+   "updated": "2026-12-20T05:01:30+09:00",
+   "lod1_updated": "2026-12-20T05:26:45+09:00"
   }
  ],
  "layers": {
@@ -1778,8 +1782,8 @@
    {
     "id": "grounds-housing-gardens",
     "glb": "grounds/grounds-housing-gardens.glb",
-    "bytes": 110296,
-    "v": "802e5a3735d8"
+    "bytes": 162300,
+    "v": "75c82f823889"
    },
    {
     "id": "grounds-parking-marks",
@@ -2004,19 +2008,19 @@
     "id": "H302",
     "glb": "grounds/building-aprons/H302.glb",
     "bytes": 2072,
-    "v": "15f820a611fe"
+    "v": "6b9885777106"
    },
    {
     "id": "H402",
     "glb": "grounds/building-aprons/H402.glb",
     "bytes": 2072,
-    "v": "a5ec4765fbef"
+    "v": "34951240d32f"
    },
    {
     "id": "H501",
     "glb": "grounds/building-aprons/H501.glb",
-      "bytes": 39092,
-      "v": "8ca2a4f53a81"
+    "bytes": 39092,
+    "v": "8ca2a4f53a81"
    }
   ],
   "water": [

@@ -16,8 +16,8 @@
  "files": {
   "lod0": {
    "file": "E15.glb",
-   "sha256": "09b6350e6f3ca7af9917d1b1f6c400b49d4f5b121685ced72fd8c03f40949057",
-   "bytes": 781948,
+   "sha256": "6faaffdd9646728485949aa3d82c40d8af70a46a2a048366cb8446bdb6f7d901",
+   "bytes": 641556,
    "triangles": 2992,
    "materials": 9,
    "textures": 9,
@@ -30,20 +30,20 @@
   },
   "lod1": {
    "file": "E15.lod1.glb",
-   "sha256": "0ed00f3e4a494a41dbfedbcc9bfdd1c311515cca2ca49eb6318c8fdfd9dfcedc",
-   "bytes": 47044,
+   "sha256": "8c1c9b20a540037efe9893c4ae901d5fa44ed425364fa92b511ec4d714163ddc",
+   "bytes": 62720,
    "triangles": 2992,
    "materials": 2,
    "textures": 0,
    "images": 0,
-   "primitives": 2,
+   "primitives": 3,
    "nodes": 1,
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Derived from the detailed GLB with welded vertices and grouped surface finishes. No external images.",
+   "source_note": "Continuous timber arch and soffit normals from the detailed model. Corner colors preserved. Continuous detail edge UVs. Existing distance model retained.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "09b6350e6f3ca7af9917d1b1f6c400b49d4f5b121685ced72fd8c03f40949057"
+   "source_sha256": "6faaffdd9646728485949aa3d82c40d8af70a46a2a048366cb8446bdb6f7d901"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -316,7 +316,7 @@
   "v015_base_lod0_sha256": "45fd2f72e5a016d5b86036f873e71d80e1293d586468564d24de01bd0ffa6c09",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-19T20:29:11+09:00",
+ "exported": "2026-12-20T05:05:17+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",
@@ -331,6 +331,6 @@
    "roofmetal": 148.8,
    "wood": 190.1
   },
-  "lod1_note": "Rebuilt from the current LOD0 by tools/build_lod1.py. Source material statistics above describe the original export."
+  "lod1_note": "See files.lod1.source_note. Material statistics describe the original export."
  }
 }
