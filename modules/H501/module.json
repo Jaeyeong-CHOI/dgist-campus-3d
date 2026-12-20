@@ -16,7 +16,7 @@
  "files": {
   "lod0": {
    "file": "H501.glb",
-   "sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07",
+   "sha256": "2fe0676f3d79aac285e1984dc81712e29270ee655e31799e4a270ac4237fafd4",
    "bytes": 2248568,
    "triangles": 28920,
    "materials": 50,
@@ -30,7 +30,7 @@
   },
   "lod1": {
    "file": "H501.lod1.glb",
-   "sha256": "c020cb9d12776964cae3c1a49928b2b056ec84b351df6ab88170f0282f8d5a8c",
+   "sha256": "787b5e2a4c83df4f2a7fa4ec74ddc3a5864ffff7209f5797db936c86dfe8da6e",
    "bytes": 542068,
    "triangles": 22681,
    "materials": 8,
@@ -41,9 +41,9 @@
    "external_uris": [],
    "extensionsUsed": [],
    "extensionsRequired": [],
-   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model. Restored 58 exposed lower-storey metal-frame faces and nine aluminium floor-band faces from LOD0. Buried lobby geometry remains unchanged. Restored horizontal terracotta joint fragments clipped from the current detail model on five front wall strips. Official exterior photograph supports horizontal divisions; individual dimensions derive from detail model only. Placement, heights, materials, and audit verdict unchanged. Restored source-authored grille color/normal maps, UV, normals, colors and PBR to 32 matching rooftop VRF grille faces in separate identity mesh. Shape unchanged.",
+   "source_note": "Entrance trim backs extended to existing cladding at both levels of detail. Model-derived. Restored vent stripes, frame and curtain wall returns from the detailed model. Restored procedural roof panel grid, tint and reflectance on 10 far triangles. Extended 36 existing horizontal frame backs to the second floor glazing. Restored the reviewed window tint and roughness from the detailed model. Restored 58 exposed lower-storey metal-frame faces and nine aluminium floor-band faces from LOD0. Buried lobby geometry remains unchanged. Restored horizontal terracotta joint fragments clipped from the current detail model on five front wall strips. Official exterior photograph supports horizontal divisions; individual dimensions derive from detail model only. Placement, heights, materials, and audit verdict unchanged. Restored source-authored grille color/normal maps, UV, normals, colors and PBR to 32 matching rooftop VRF grille faces in separate identity mesh. Shape unchanged. Moved two building numbers clear of windows onto the wall in both LODs. Building placement and height are unchanged.",
    "generator": "tools/build_lod1.py",
-   "source_sha256": "e80675ff2655c95990fc131a20f75ef46c5d122b267c9331ed42997094b5ca07"
+   "source_sha256": "2fe0676f3d79aac285e1984dc81712e29270ee655e31799e4a270ac4237fafd4"
   },
   "preview": "preview.jpg",
   "grounds_layer": null
@@ -219,7 +219,7 @@
   "v015_base_lod0_sha256": "529de041a77dbe80773da550b42469fea916a850c8365f6a894aab0ee8d7e590",
   "v015_note": "See CHANGELOG.md (0.1.5). Existing audit verdicts and bake/clean-material metadata describe the source snapshot. Changes pending independent review."
  },
- "exported": "2026-12-20T08:19:12+09:00",
+ "exported": "2026-12-20T09:50:14+09:00",
  "style": "clean",
  "clean_materials": {
   "generator": "scripts/release/clean_materials.py",

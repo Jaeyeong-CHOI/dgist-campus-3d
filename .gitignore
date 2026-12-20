@@ -2,3 +2,4 @@ _*_FROM_JAEYEONG.md
 .DS_Store
 __pycache__/
 *.tmp
+/dist/DGIST-Campus-3D.html

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DGIST · 캠퍼스 3D · 현장 대조판</title>
+<link rel="icon" href="data:,">
+<style>{{style}}</style>
+</head>
+<body>
+<canvas id="c" aria-label="DGIST 캠퍼스 3D 지도"></canvas>
+<div id="load"><div id="bar"></div></div>
+<div id="splash"><div class="intro"><span class="word">DGIST</span><span>캠퍼스 3D</span></div><div id="bartext" role="status">캠퍼스 파일을 여는 중…</div><noscript>이 파일을 실행하려면 JavaScript를 켜 주세요.</noscript></div>
+<div id="ui">
+ <header><b class="word">DGIST</b><b>캠퍼스 3D</b><button class="icon" id="help" aria-label="사용법 및 출처" title="사용법 및 출처" aria-haspopup="dialog">?</button></header>
+ <div id="find">
+ <span class="lens" aria-hidden="true"></span>
+ <input id="query" type="search" placeholder="건물명 또는 코드 검색" autocomplete="off" aria-label="건물 검색" aria-controls="results" aria-expanded="false" spellcheck="false" disabled>
+ <button id="list" title="건물 목록" aria-label="건물 목록" aria-expanded="false" disabled>⌄</button>
+ <select id="building" aria-label="건물" hidden disabled><option value="">건물 찾기</option></select>
+ <div id="results" hidden></div>
+ </div>
+ <label id="review"><span>바로 보기</span><select id="places" aria-label="수정 구역 바로 보기"><option value="">수정 구역 선택</option></select></label>
+ <div id="info"></div>
+</div>
+<nav id="shortcuts" aria-label="추천 시점">
+ <div id="views"></div>
+</nav>
+<div id="tools">
+ <div class="rail">
+ <button id="north" title="북쪽을 위로 정렬" aria-label="북쪽을 위로 정렬"><span id="needle">N</span></button>
+ <button id="plus" title="확대" aria-label="확대">+</button><button id="minus" title="축소" aria-label="축소">−</button>
+ <button id="home" title="캠퍼스 전경 (Home)" aria-label="캠퍼스 전경">⌂</button>
+ </div>
+</div>
+<div id="right">
+ <button id="mode" title="걷기 전환 (G)">걷기 모드</button>
+ <button id="menu" aria-expanded="false" aria-controls="controls">표시 설정</button>
+ <button id="save" title="현재 3D 장면만 PNG로 저장">PNG 저장</button>
+ <button class="icon" id="full" title="전체 화면" aria-label="전체 화면"><span class="corners"></span></button>
+ <section id="controls" aria-label="표시 설정">
+ <strong>지도 표시</strong><div id="toggles"></div>
+ <div id="quality"></div><button id="lite"></button>
+ <div id="stat"></div><div id="upd"></div>
+ </section>
+</div>
+<div id="walkhelp" hidden>드래그로 둘러보기　 W A S D 이동　 Shift 빠르게　 Esc 나가기</div>
+<div id="hint"><button id="low">화면이 느리면 가벼운 모드로 전환</button><button id="dismiss" aria-label="닫기">×</button></div>
+<div id="notice" role="status" hidden></div>
+<button id="credit" title="사용법 및 출처">개인 연구 모델 · © OpenStreetMap contributors</button>
+<dialog id="about"><button class="icon" id="dismissHelp" aria-label="닫기">×</button>
+<h2>DGIST 캠퍼스 3D</h2>
+<p>v{{version}} · 현장 대조판 · 비공식 개인 연구 프로젝트</p>
+<dl>
+<dt>장면 회전 / 이동</dt><dd>왼쪽 / 오른쪽 드래그</dd>
+<dt>확대 / 축소</dt><dd>마우스 휠 또는 + / −</dd>
+<dt>수정 구역</dt><dd>바로 보기에서 장소 또는 도로 시점 선택</dd>
+<dt>건물 찾기</dt><dd>검색창에 이름이나 코드 입력 후 Enter</dd>
+<dt>건물 살펴보기</dt><dd>건물 클릭 후 ‘가까이 보기’ 선택</dd>
+<dt>걷기</dt><dd>G로 전환, W A S D로 이동, Shift로 가속</dd>
+<dt>전경 / 선택 해제</dt><dd>Home / Esc</dd>
+<dt>이미지 저장</dt><dd>PNG 저장으로 화면의 3D 장면만 저장</dd>
+</dl>
+<p>가벼운 모드에서도 건물을 선택하면 상세 모델을 엽니다. 전체 품질에서는 모든 건물과 조형물, 그림자를 함께 표시합니다. 걷기는 지형 높이를 따르며 건물 내부나 충돌을 계산하지 않습니다.</p>
+<details><summary>현장 대조판 변경 기록 · 2026년 12월 20일</summary>
+<p>카카오맵 스카이뷰와 2025년 9월 로드뷰에서 E8 동쪽 주차장, 3·4주차장, R6 앞 광장과 횡단보도, 연구동 회전교차로를 대조했습니다. 이 세 곳의 포장과 주차 열을 다시 그렸습니다. 3·4주차장의 서쪽 진입로를 차도에 연결하고, 3주차장에는 사진에서 식별한 장애인 전용 주차면 두 곳과 승하차 공간을 표시했습니다. 사진은 형상과 색을 판단하는 데만 사용했습니다.</p>
+<p>주차면 수와 폭, 도색 치수, 수목 배치는 모델에 맞춘 추정값입니다. 실제 주차 가능 대수나 길 안내는 학교의 현장 표지를 확인해 주세요.</p>
+<p>회전교차로의 교통섬 세 곳과 중앙 식재, R1·R7 주변 주차선과 연석, 운동장 코트, E7–E8 보행로, 비슬빌리지 터널 입구의 도로와 보도를 보정했습니다. H301·H302·H401·H501의 외벽 표지는 창을 피해 배치했습니다. 현장 실측과 공식 검수는 별도입니다.</p></details>
+<details><summary>모델 출처와 라이선스</summary><pre>DGIST Campus 3D · Jaeyeong-CHOI/dgist-campus-3d
+원본을 바탕으로 캠퍼스 모델 일부를 수정하고 오프라인 로더와 데스크톱 도구를 추가했습니다.
+모델 빌드 {{build}}
+
+{{credits}}</pre></details>
+</dialog>
+<script>
+window.desktopError=function(e){
+ const box=document.getElementById('splash');box.hidden=false;
+ document.getElementById('bartext').textContent='장면을 열지 못했습니다. 파일을 내려받은 뒤 최신 Chrome 또는 Edge에서 열고 그래픽 가속을 확인해 주세요. '+String(e?.message||e||'').slice(0,155);
+}
+window.addEventListener('error',e=>{if(!window.desktopReady)desktopError(e.error||e.message)});
+window.addEventListener('unhandledrejection',e=>{if(!window.desktopReady)desktopError(e.reason)});
+if(!('DecompressionStream' in window) || !HTMLScriptElement.supports?.('importmap')) desktopError('이 브라우저는 오프라인 압축 파일 또는 모듈을 지원하지 않습니다.');
+</script>
+<script type="importmap">{{importmap}}</script>
+<script id="bootstrap">window.campusIndex={{index}};
+{
+ const packed={{manifest}};
+{{loader}}}
+</script>
+{{assets}}
+<script type="module">import('campus-desktop').catch(e=>window.desktopError(e))</script>
+</body></html>

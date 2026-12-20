@@ -22,4 +22,7 @@
 
 ## 참고만 하고 산출물에 화소를 넣지 않은 자료 (재배포하지 않음)
 DGIST 공식 사이버투어 사진·VR, 캠퍼스 안내·브로슈어·모집요강 PDF, DGIST 공식 유튜브 영상, 언론·블로그 사진, 국토교통부 브이월드 항공사진(실시간 육안 대조, 저장 없음), Esri 웹맵, 카카오맵 로드뷰. 이 자료들은 형태·색 판단의 참고로만 썼고, 텍스처·파일로 들어가지 않았습니다(PRECHECK.md 참조).
+
+2026년 12월 20일 보정에서는 [카카오맵](https://map.kakao.com/) 스카이뷰와 2025년 9월 로드뷰를 보고 E8 동쪽과 3·4주차장, R6 앞 광장, 연구동 회전교차로의 배치와 마감색을 대조했습니다. 주차장 포장석은 절차적으로 제작했습니다. 사진이나 지도 화소는 포함하지 않았습니다. 주차면 수, 포장 치수, 식재와 교통섬 위치는 모델에 맞춘 추정값입니다.
+
 - viewer/lib/three/examples/jsm/libs/basis/ (o55_texmem): Basis Universal transcoder (Apache-2.0, Binomial LLC) as shipped with three.js r180; KTX2Loader·ktx-parse·zstddec·WorkerPool (MIT) — 미리보기 KTX2 텍스처 해독용.
